@@ -3271,11 +3271,32 @@ Samsung Galaxy E7 (SM-E7000)
 Samsung Galaxy E7 (SM-E7009)
 
 25. Samsung Galaxy Pocket Series
-Samsung Galaxy Pocket
-Samsung Galaxy Pocket Duos
-Samsung Galaxy Pocket Plus
-Samsung Galaxy Pocket Neo (S5310/S5312)
-Samsung Galaxy Pocket 2
+Samsung Galaxy Pocket (GT-S5300)
+Samsung Galaxy Pocket (GT-S5300L)
+Samsung Galaxy Pocket (GT-S5300B)
+Samsung Galaxy Pocket Duos (GT-S5302)
+Samsung Galaxy Pocket Duos (GT-S5302B)
+Samsung Galaxy Pocket Plus (GT-S5301)
+Samsung Galaxy Pocket Plus (GT-S5301L)
+Samsung Galaxy Pocket Plus (GT-S5301B)
+Samsung Galaxy Pocket Neo (GT-S5310)
+Samsung Galaxy Pocket Neo (GT-S5310B)
+Samsung Galaxy Pocket Neo (GT-S5310C)
+Samsung Galaxy Pocket Neo (GT-S5310E)
+Samsung Galaxy Pocket Neo (GT-S5310G)
+Samsung Galaxy Pocket Neo (GT-S5310I)
+Samsung Galaxy Pocket Neo (GT-S5310L)
+Samsung Galaxy Pocket Neo (GT-S5310M)
+Samsung Galaxy Pocket Neo (GT-S5310T)
+Samsung Galaxy Pocket Neo Duos (GT-S5312)
+Samsung Galaxy Pocket Neo Duos (GT-S5312B)
+Samsung Galaxy Pocket Neo Duos (GT-S5312L)
+Samsung Galaxy Pocket Neo Duos (GT-S5312C)
+Samsung Galaxy Pocket Neo Duos (GT-S5312M)
+Samsung Galaxy Pocket 2 (SM-G110H)
+Samsung Galaxy Pocket 2 (SM-G110M)
+Samsung Galaxy Pocket 2 (SM-G110B)
+Samsung Galaxy Pocket 2 (SM-G110B/DS)
 
 26. Samsung Galaxy Y Series
 Samsung Galaxy Y
