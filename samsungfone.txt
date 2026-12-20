@@ -3299,14 +3299,27 @@ Samsung Galaxy Pocket 2 (SM-G110B)
 Samsung Galaxy Pocket 2 (SM-G110B/DS)
 
 26. Samsung Galaxy Y Series
-Samsung Galaxy Y
-Samsung Galaxy Y Duos
-Samsung Galaxy Y Plus
-Samsung Galaxy Y Pro
-Samsung Galaxy Y Pro Duos
-Samsung Galaxy Y Pop
-Samsung Galaxy Y TV
-Samsung Galaxy Y Hello Kitty Edition
+Samsung Galaxy Y (GT-S5360)
+Samsung Galaxy Y (GT-S5360L)
+Samsung Galaxy Y (GT-S5360B)
+Samsung Galaxy Y (GT-S5360T)
+Samsung Galaxy Y (GT-S5363)
+Samsung Galaxy Y (GT-S5368)
+Samsung Galaxy Y (GT-S5369)
+Samsung Galaxy Y TV (GT-S5367)
+Samsung Galaxy Y Hello Kitty Edition (GT-S5360)
+Samsung Galaxy Y Duos (GT-S6102)
+Samsung Galaxy Y Duos (GT-S6102B)
+Samsung Galaxy Y Duos (GT-S6102E)
+Samsung Galaxy Y Duos (GT-S6102Z)
+Samsung Galaxy Y Plus (GT-S5303)
+Samsung Galaxy Y Plus (GT-S5303B)
+Samsung Galaxy Y Pro (GT-B5510)
+Samsung Galaxy Y Pro (GT-B5510L)
+Samsung Galaxy Y Pro (GT-B5510B)
+Samsung Galaxy Y Pro Duos (GT-B5512)
+Samsung Galaxy Y Pro Duos (GT-B5512B)
+Samsung Galaxy Y Pop (GT-S6108)
 
 27. Samsung Galaxy Young Series
 Samsung Galaxy Young
