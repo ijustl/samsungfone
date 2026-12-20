@@ -1,0 +1,5565 @@
+1. Samsung Galaxy Beam Series
+Samsung Haptic Beam (SPH-W7900)
+Samsung GT-I7410
+Samsung AMOLED Beam (SPH-W9600)
+Samsung Galaxy Beam (GT-I8520)
+Samsung Galaxy Beam (GT-I8530)
+Samsung Galaxy Beam 2 (SM-G3858)
+
+2. Samsung Galaxy Ace Series
+Samsung Galaxy Ace (GT-S5830)
+Samsung Galaxy Ace (GT-S5830L)
+Samsung Galaxy Ace (GT-S5830T)
+Samsung Galaxy Ace (GT-S5830i)
+Samsung Galaxy Ace (GT-S5830F)
+Samsung Galaxy Ace (GT-S5830M)
+Samsung Galaxy Ace (GT-S5830C)
+Samsung Galaxy Ace (GT-S5830D)
+Samsung Galaxy Ace (GT-S5830G)
+Samsung Galaxy Ace (GT-S5830V)
+Samsung Galaxy Ace (GT-S5830Z)
+Samsung Galaxy Ace (GT-S5830B)
+Samsung Galaxy Ace (GT-S5831)
+Samsung Galaxy Ace (GT-S5831i)
+Samsung Galaxy Ace (GT-S5838)
+Samsung Galaxy Ace (GT-S5839i)
+Samsung Galaxy Ace (GT-S6538)
+Samsung Galaxy Ace (SHW-M240S)
+Samsung Galaxy Ace Duos (SCH-i579)
+Samsung Galaxy Ace Duos (SCH-i589)
+Samsung Galaxy Ace Duos (GT-S6802)
+Samsung Galaxy Ace Duos (GT-S6802B)
+Samsung Galaxy Ace Duos (GT-S6352)
+Samsung Galaxy Ace Duos La Fleur (GT-S6802)
+Samsung Galaxy Ace La Fleur (GT-S5830)
+Samsung Galaxy Ace Hugo Boss Edition (GT-S5830)
+Samsung Galaxy Ace Q (SGH-I827D)
+Samsung Galaxy Ace Plus (GT-S7500)
+Samsung Galaxy Ace Plus (GT-S7500L)
+Samsung Galaxy Ace Plus (GT-S7500T)
+Samsung Galaxy Ace Plus (GT-S7500W)
+Samsung Galaxy Ace Plus (GT-S7508)
+Samsung Galaxy Ace Plus (SHW-M460D)
+Samsung Galaxy Ace Dear (SCH-I619)
+Samsung Galaxy Ace Advance (GT-S6800)
+Samsung Galaxy Ace 2 (GT-I8160)
+Samsung Galaxy Ace 2 (GT-I8160P)
+Samsung Galaxy Ace 2 (GT-I8160L)
+Samsung Galaxy Ace 2 (GT-I8160CHN)
+Samsung Galaxy Ace 2 (GT-I8160I)
+Samsung Galaxy Ace 2 La Fleur (GT-I8160)
+Samsung Galaxy Ace II x (GT-S7560M)
+Samsung Galaxy Ace 3 (GT-S7270)
+Samsung Galaxy Ace 3 (GT-S7272)
+Samsung Galaxy Ace 3 (GT-S7270L)
+Samsung Galaxy Ace 3 (GT-S7278)
+Samsung Galaxy Ace 3 (GT-S7278U)
+Samsung Galaxy Ace 3 (SCH-I679)
+Samsung Galaxy Ace 3 LTE (GT-S7275)
+Samsung Galaxy Ace 3 LTE (GT-S7275R)
+Samsung Galaxy Ace 3 LTE (GT-S7275B)
+Samsung Galaxy Ace 3 LTE (GT-S7275T)
+Samsung Galaxy Ace 3 LTE (GT-S7275Y)
+Samsung Galaxy Ace 4 (SM-G313)
+Samsung Galaxy Ace 4 (SM-G313HN)
+Samsung Galaxy Ace 4 (SM-G313ML)
+Samsung Galaxy Ace 4 (SM-G313HU)
+Samsung Galaxy Ace 4 (SM-G313HR)
+Samsung Galaxy Ace 4 (SM-G3139)
+Samsung Galaxy Ace 4 (SM-G313U)
+Samsung Galaxy Ace 4 (SM-G313F)
+Samsung Galaxy Ace 4 (SM-G313M)
+Samsung Galaxy Ace 4 (SM-G313M/DS)
+Samsung Galaxy Ace Style (SM-G310H)
+Samsung Galaxy Ace Style (SM-G310HN)
+Samsung Galaxy Ace Style (SM-G310A)
+Samsung Galaxy Ace Style (SM-S765C)
+Samsung Galaxy Ace Style LTE (SM-G357FZ)
+Samsung Galaxy Ace Style LTE (SM-G357M)
+Samsung Galaxy Ace Style LTE (SM-G357F)
+Samsung Galaxy Ace 4 Neo (SM-G318)
+Samsung Galaxy Ace 4 Neo (SM-G318H)
+Samsung Galaxy Ace 4 Neo (SM-G318H/DS)
+Samsung Galaxy Ace 4 Neo (SM-G318ML)
+Samsung Galaxy Ace 4 Neo (SM-G318HZ)
+Samsung Galaxy Ace 4 Neo (SM-G318MZ)
+
+3. Samsung Galaxy Trend Series
+Samsung Galaxy Trend (GT-S7560)
+Samsung Galaxy Trend (GT-S7560M)
+Samsung Galaxy Trend (GT-S7568)
+Samsung Galaxy Trend (GT-S7568I)
+Samsung Galaxy Trend (SCH-I699)
+Samsung Galaxy Trend (SCH-I699I)
+Samsung Galaxy Trend Plus (GT-S7580)
+Samsung Galaxy Trend Plus (GT-S7580L)
+Samsung Galaxy Trend Plus (GT-S7580E)
+Samsung Galaxy Trend Plus (GT-S7582)
+Samsung Galaxy Trend Plus (GT-S7582L)
+Samsung Galaxy Trend Plus (GT-S7583T)
+Samsung Galaxy Trend Lite (GT-S7390)
+Samsung Galaxy Trend Lite (GT-S7390G)
+Samsung Galaxy Trend Lite (GT-S7390L)
+Samsung Galaxy Trend Lite (GT-S7390E)
+Samsung Galaxy Trend Lite (GT-S7392)
+Samsung Galaxy Trend II (GT-S7570)
+Samsung Galaxy Trend II Duos (GT-S7572)
+Samsung Galaxy Trend II (SCH-I739)
+Samsung Galaxy Trend Neo (SM-G313H)
+Samsung Galaxy Trend Neo (SM-G313HZ)
+Samsung Galaxy Trend Neo (SM-G313HR)
+Samsung Galaxy Trend 2 Lite (SM-G318H)
+Samsung Galaxy Trend 2 Lite (SM-G318H/DS)
+Samsung Galaxy Trend 2 Lite (SM-G318HZ)
+Samsung Galaxy Trend 2 Lite (SM-G318ML)
+Samsung Galaxy Trend 2 Lite (SM-G318MZ)
+Samsung Galaxy Trend 3 (SM-G3502)
+Samsung Galaxy Trend 3 (SM-G3502U)
+Samsung Galaxy Trend 3 (SM-G3502C)
+Samsung Galaxy Trend 3 (SM-G3502I)
+Samsung Galaxy Trend 3 (SM-G3508)
+Samsung Galaxy Trend 3 (SM-G3508I)
+Samsung Galaxy Trend 3 (SM-G3508J)
+Samsung Galaxy Trend 3 (SM-G3508C)
+Samsung Galaxy Trend 3 (SM-G3508L)
+Samsung Galaxy Trend 3 (SM-G3509)
+Samsung Galaxy Trend 3 (SM-G3509I)
+
+4. Samsung Galaxy Prevail Series
+Samsung Galaxy Prevail (SPH-M820)
+Samsung Galaxy Prevail 2 (SPH-M840)
+Samsung Galaxy Prevail LTE (SM-G360P)
+
+5. Samsung Galaxy S Series
+Samsung Galaxy S (GT-I9000)
+Samsung Galaxy S (GT-I9000B)
+Samsung Galaxy S Vibrant (GT-I9000M)
+Samsung Galaxy S (GT-I9000T)
+Samsung Galaxy S (GT-I9000L)
+Samsung Galaxy S (GT-I9000/M8)
+Samsung Galaxy S (GT-I9000/M4)
+Samsung Galaxy SL (GT-I9003)
+Samsung Galaxy SL (GT-I9003L)
+Samsung Galaxy SL (GT-I9003B)
+Samsung Galaxy SL (SCH-I809)
+Samsung Galaxy S Giorgio Armani (GT-I9010)
+Samsung Galaxy S Captivate (SGH-I897)
+Samsung Galaxy S Captivate (SGH-I896)
+Samsung Galaxy S Vibrant (SGH-T959)
+Samsung Galaxy S 4G (SGH-T959V)
+Samsung Galaxy S 4G (SGH-T959W)
+Samsung Galaxy S Fascinate 3G+ (SGH-T959D)
+Samsung Galaxy S Fascinate 4G (SGH-T959P)
+Samsung Galaxy S Fascinate/Showcase/Mesmerize (SCH-I500)
+Samsung Galaxy S Showcase (SCH-S950C)
+Samsung Galaxy S Continuum (SCH-I400)
+Samsung Epic 4G (SPH-D700)
+Samsung Epic 4G 2 (SPH-D705)
+Samsung Galaxy Indulge (SCH-R910)
+Samsung Galaxy Indulge (SCH-R915)
+Samsung Infuse 4G (SGH-I997)
+Samsung Infuse 4G (SGH-I997R)
+Samsung Galaxy S Aviator (SCH-R930)
+Samsung Galaxy Proclaim (SCH-S720C)
+Samsung Galaxy S (SHW-M110S)
+Samsung Galaxy S Femme Aveda Special Edition (SHW-M110S)
+Samsung Galaxy K (SHW-M130K)
+Samsung Galaxy U (SHW-M130L)
+Samsung Galaxy S Hoppin (SHW-M190S)
+Samsung Galaxy S Stratosphere (SCH-I405)
+Samsung Galaxy Metrix 4G (SCH-I405U)
+Samsung Galaxy Stratosphere II (SCH-I415)
+Samsung Galaxy S Lightray 4G (SCH-R940)
+Samsung Droid Charge (SCH-I510)
+Samsung Galaxy S (SC-02B)
+Samsung Galaxy S (SCH-I909)
+Samsung Galaxy S (GT-I9008)
+Samsung Galaxy S (GT-I9008L)
+Samsung Galaxy S (GT-I9088)
+Samsung Galaxy S (GT-I9018)
+Samsung Galaxy S Glide (SGH-I927R)
+Samsung Galaxy S Plus (GT-I9001)
+Samsung Galaxy S Advance (GT-I9070)
+Samsung Galaxy S Advance (GT-I9070P)
+Samsung Galaxy S Duos (GT-S7562)
+Samsung Galaxy S Duos (GT-S7562C)
+Samsung Galaxy S Duos (GT-S7562i)
+Samsung Galaxy S Duos (GT-S7562L)
+Samsung Galaxy S Duos (GT-S7566)
+Samsung Galaxy S Duos (SCH-I919)
+Samsung Galaxy S Duos (SCH-I919U)
+Samsung Galaxy S Duos 2 (GT-S7582)
+Samsung Galaxy S Duos 2 (GT-S7582L)
+Samsung Galaxy S Duos 3 (SM-G313HU)
+Samsung Galaxy S Duos 3 (SM-G313HZ)
+Samsung Galaxy S Duos 3 (SM-G313HU/DS)
+Samsung Galaxy S Duos 3 VE (SM-G316HU)
+Samsung Galaxy S II (GT-I9100)
+Samsung Galaxy S II (GT-I9100P)
+Samsung Galaxy S II (GT-I9100G)
+Samsung Galaxy S II (GT-I9100/M16)
+Samsung Galaxy S II (SGH-I777)
+Samsung Galaxy Attain 4G (SGH-R920)
+Samsung Galaxy S II Skyrocket (SGH-I727)
+Samsung Galaxy S II Skyrocket HD (SGH-I757)
+Samsung Galaxy S II (SGH-T989)
+Samsung Galaxy S II (SCH-R760)
+Samsung Captivate Glide (SGH-I927)
+Samsung Galaxy S II (GT-I9100M)
+Samsung Galaxy S II LTE (SGH-I727R)
+Samsung Galaxy S II LTE (GT-I9210)
+Samsung Galaxy S II LTE (GT-I9210T)
+Samsung Galaxy S II LTE (SC-03D)
+Samsung Galaxy S II (SGH-T989D)
+Samsung Galaxy S II HD LTE (SGH-I757M)
+Samsung Galaxy S II (SHW-M250S)
+Samsung Galaxy S II (SHW-M250K)
+Samsung Galaxy S II (SHW-M250L)
+Samsung Galaxy S II Epic 4G Touch (SPH-D710)
+Samsung Galaxy S II (SHV-E110S)
+Samsung Galaxy S Relay 4G (SGH-T699)
+Samsung Galaxy S Blaze 4G (SGH-T769)
+Samsung Galaxy S II HD LTE (SHV-E120S)
+Samsung Galaxy S II HD LTE (SHV-E120K)
+Samsung Galaxy S II HD LTE (SHV-E120L)
+Samsung Galaxy S II (GT-I9108)
+Samsung Galaxy S II (SCH-I929)
+Samsung Galaxy S II (SC-02C)
+Samsung Galaxy S II WiMAX (ISW11SC)
+Samsung Galaxy S II (GT-I9100T)
+Samsung Galaxy S II (SGH-K603)
+Samsung Galaxy S II (GT-I9310)
+Samsung Galaxy S II Plus (GT-I9105)
+Samsung Galaxy S II Plus (GT-I9105P)
+Samsung Galaxy S II TV (GT-S7273T)
+Samsung Galaxy S III (GT-I9300)
+Samsung Galaxy S III (GT-I9300T)
+Samsung Galaxy S III LTE (GT-I9305)
+Samsung Galaxy S III LTE (GT-I9305T)
+Samsung Galaxy S III (SGH-I747)
+Samsung Galaxy S III (SGH-I747M)
+Samsung Galaxy S III (SPH-L710)
+Samsung Galaxy S III (SPH-L710T)
+Samsung Galaxy S III (SCH-I535)
+Samsung Galaxy S III (SGH-T999)
+Samsung Galaxy S III (SGH-T999V)
+Samsung Galaxy S III (SGH-T999L)
+Samsung Galaxy S III (SGH-T999N)
+Samsung Galaxy S III (SCH-R530)
+Samsung Galaxy S III (SCH-R530M)
+Samsung Galaxy S III (SCH-R530U)
+Samsung Galaxy S III (SCH-R530X)
+Samsung Galaxy S III (SHW-M440S)
+Samsung Galaxy S III LTE (SHV-E210S)
+Samsung Galaxy S III LTE (SHV-E210K)
+Samsung Galaxy S III LTE (SHV-E210L)
+Samsung Galaxy S III (SC-06D)
+Samsung Galaxy S III α (SC-03E)
+Samsung Galaxy S III Progre (SCL21)
+Samsung Galaxy S III (GT-I9308)
+Samsung Galaxy S III (SCH-I939)
+Samsung Galaxy S III (SCH-I939D)
+Samsung Galaxy S III (GT-I9300A)
+Samsung Galaxy S III (SCH-S960L)
+Samsung Galaxy S III (SCH-S968C)
+Samsung Galaxy Premier (GT-I9260)
+Samsung Galaxy Premier (GT-I9268)
+Samsung Galaxy Premier (GT-I9299)
+Samsung Galaxy S III mini (GT-I8190)
+Samsung Galaxy S III mini (GT-I8190N)
+Samsung Galaxy S III mini (GT-I8190L)
+Samsung Galaxy S III mini (GT-I8190T)
+Samsung Galaxy S III mini (SM-G730A)
+Samsung Galaxy S III mini (SM-G730V)
+Samsung Galaxy S III mini (SM-G730W8)
+Samsung Galaxy S III mini VE (GT-I8200)
+Samsung Galaxy S III mini La Fleur (GT-I8190)
+Samsung Galaxy Exhibit (SGH-T599)
+Samsung Galaxy Exhibit (SGH-T599N)
+Samsung Galaxy S III mini VE (GT-I8200N)
+Samsung Galaxy S III mini VE (GT-I8200L)
+Samsung Galaxy S III Neo (GT-I9301I)
+Samsung Galaxy S III Neo (GT-I9301Q)
+Samsung Galaxy S III Neo (GT-I9300I)
+Samsung Galaxy S III Neo (GT-I9308I)
+Samsung Galaxy S III Neo (SCH-I939I)
+Samsung Galaxy S III Neo (GT-I9300RWI)
+Samsung Galaxy S3 Slim (SM-G3812B)
+Samsung Galaxy S III Developer Edition (SCH-I535)
+Samsung Galaxy S4 (GT-I9500)
+Samsung Galaxy S4 (GT-I9505)
+Samsung Galaxy S4 VE (GT-I9515)
+Samsung Galaxy S4 VE (GT-I9515L)
+Samsung Galaxy S4 Google Play Edition (GT-I9505G)
+Samsung Galaxy S4 (GT-I9502)
+Samsung Galaxy S4 (GT-I9508)
+Samsung Galaxy S4 (GT-I9508V)
+Samsung Galaxy S4 (GT-I9508C)
+Samsung Galaxy S4 (SCH-I959)
+Samsung Galaxy S4 (SCH-I959D)
+Samsung Galaxy S4 (SHV-E300S)
+Samsung Galaxy S4 (SHV-E300K)
+Samsung Galaxy S4 (SHV-E300L)
+Samsung Galaxy S4 (SGH-I337)
+Samsung Galaxy S4 (SGH-I337M)
+Samsung Galaxy S4 (SGH-I337Z)
+Samsung Galaxy S4 (SGH-M919)
+Samsung Galaxy S4 (SGH-M919N)
+Samsung Galaxy S4 (SGH-M919V)
+Samsung Galaxy S4 (SCH-I545)
+Samsung Galaxy S4 (SCH-I545L)
+Samsung Galaxy S4 (SCH-I545PP)
+Samsung Galaxy S4 (SPH-L720)
+Samsung Galaxy S4 (SPH-L720T)
+Samsung Galaxy S4 (SGH-S970G)
+Samsung Galaxy S4 (SCH-R970)
+Samsung Galaxy S4 (SCH-R970C)
+Samsung Galaxy S4 (SCH-R970X)
+Samsung Galaxy S4 (SM-S975L)
+Samsung Galaxy S4 (SC-04E)
+Samsung Galaxy S4 4G (GT-I9507)
+Samsung Galaxy S4 4G (GT-I9507V)
+Samsung Galaxy S4 LTE-A (GT-I9506)
+Samsung Galaxy S4 LTE-A (SHV-E330S)
+Samsung Galaxy S4 LTE-A (SHV-E330K)
+Samsung Galaxy S4 LTE-A (SHV-E330L)
+Samsung Galaxy S4 Black Edition (GT-I9505)
+Samsung Galaxy S4 Active (GT-I9295)
+Samsung Galaxy S4 Active (SGH-I537)
+Samsung Galaxy S4 Active LTE-A (SHV-E470S)
+Samsung Galaxy S4 mini (GT-I9190)
+Samsung Galaxy S4 mini (GT-I9192)
+Samsung Galaxy S4 mini (GT-I9195)
+Samsung Galaxy S4 mini (GT-I9195L)
+Samsung Galaxy S4 mini (GT-I9195T)
+Samsung Galaxy S4 mini (GT-I9197)
+Samsung Galaxy S4 mini (GT-I9198)
+Samsung Galaxy S4 mini (SGH-I257)
+Samsung Galaxy S4 mini (SGH-I257M)
+Samsung Galaxy S4 mini (SGH-I435)
+Samsung Galaxy S4 mini (SPH-L520)
+Samsung Galaxy S4 mini Black Edition (GT-I9195)
+Samsung Galaxy S4 mini Black Edition (GT-I9190)
+Samsung Galaxy S4 mini Black Edition (GT-I9192)
+Samsung Galaxy S4 mini VE (GT-I9195I)
+Samsung Galaxy S4 mini VE (GT-I9192I)
+Samsung Galaxy S4 zoom (SM-C101)
+Samsung Galaxy S4 zoom (SM-C1010)
+Samsung Galaxy S4 zoom (SM-C105)
+Samsung Galaxy S4 zoom (SM-C1050)
+Samsung Galaxy S4 zoom (SM-C105A)
+Samsung Galaxy S4 Developer Edition (SCH-I545)
+Samsung Galaxy S4 Developer Edition (SGH-I337)
+Samsung Galaxy S5 (SM-G900F)
+Samsung Galaxy S5 (SM-G900H)
+Samsung Galaxy S5 (SM-G900I)
+Samsung Galaxy S5 (SM-G900M)
+Samsung Galaxy S5 (SM-G900A)
+Samsung Galaxy S5 (SM-G900V)
+Samsung Galaxy S5 (SM-G900T)
+Samsung Galaxy S5 (SM-G900T1)
+Samsung Galaxy S5 (SM-G900T3)
+Samsung Galaxy S5 (SM-G900P)
+Samsung Galaxy S5 (SM-G900R4)
+Samsung Galaxy S5 (SM-G900R7)
+Samsung Galaxy S5 (SM-G900W8)
+Samsung Galaxy S5 (SM-G900S)
+Samsung Galaxy S5 (SM-G900K)
+Samsung Galaxy S5 (SM-G900L)
+Samsung Galaxy S5 (SM-G9006V)
+Samsung Galaxy S5 (SM-G9008V)
+Samsung Galaxy S5 (SM-G900FQ)
+Samsung Galaxy S5 (SC-04F)
+Samsung Galaxy S5 (SCL23)
+Samsung Galaxy S5 Duos (SM-G900FD)
+Samsung Galaxy S5 Duos (SM-G900MD)
+Samsung Galaxy S5 Duos (SM-G9006W)
+Samsung Galaxy S5 Duos (SM-G9008W)
+Samsung Galaxy S5 Duos (SM-G9009D)
+Samsung Galaxy S5 Duos (SM-G9009W)
+Samsung Galaxy S5 mini (SM-G800F)
+Samsung Galaxy S5 mini (SM-G800M)
+Samsung Galaxy S5 mini (SM-G800Y)
+Samsung Galaxy S5 mini (SM-G800A)
+Samsung Galaxy S5 mini (SM-G800R4)
+Samsung Galaxy S5 mini (SM-G800X)
+Samsung Galaxy S5 mini Duos (SM-G800H)
+Samsung Galaxy S5 mini Duos (SM-G800HQ)
+Samsung Galaxy S5 Active (SM-G870)
+Samsung Galaxy S5 Active (SM-G870A)
+Samsung Galaxy S5 Active (SM-G870W)
+Samsung Galaxy S5 Active (SM-G870F)
+Samsung Galaxy S5 Active (SC-02G)
+Samsung Galaxy S5 Sport (SM-G860P)
+Samsung Galaxy S5 Plus (SM-G901F)
+Samsung Galaxy S5 LTE-A (SM-G906S)
+Samsung Galaxy S5 LTE-A (SM-G906K)
+Samsung Galaxy S5 LTE-A (SM-G906L)
+Samsung Galaxy S5 Neo (SM-G903F)
+Samsung Galaxy S5 Neo (SM-G903W)
+Samsung Galaxy S5 Neo (SM-G903M)
+Samsung Galaxy S5 Neo (SM-G903FD)
+Samsung Galaxy S5 Developer Edition (ET-G900VMKA)
+Samsung Galaxy K zoom (SM-C115)
+Samsung Galaxy K zoom (SM-C111)
+Samsung Galaxy K zoom (SM-C115L)
+Samsung Galaxy K zoom (SM-C115M)
+Samsung Galaxy K zoom (SM-C1158)
+Samsung Galaxy K zoom (SM-C1116)
+Samsung Galaxy S6 (SM-G920F)
+Samsung Galaxy S6 (SM-G920I)
+Samsung Galaxy S6 (SM-G920FQ)
+Samsung Galaxy S6 (SM-G920A)
+Samsung Galaxy S6 (SM-G920AZ)
+Samsung Galaxy S6 (SM-G920T)
+Samsung Galaxy S6 (SM-G920T1)
+Samsung Galaxy S6 (SM-G920V)
+Samsung Galaxy S6 (SM-G920P)
+Samsung Galaxy S6 (SM-G920R4)
+Samsung Galaxy S6 (SM-G920R6)
+Samsung Galaxy S6 (SM-G920R7)
+Samsung Galaxy S6 (SM-G920W8)
+Samsung Galaxy S6 (SM-G920S)
+Samsung Galaxy S6 (SM-G920K)
+Samsung Galaxy S6 (SM-G920L)
+Samsung Galaxy S6 (SC-05G)
+Samsung Galaxy S6 (SM-S906L)
+Samsung Galaxy S6 (SM-S907VL)
+Samsung Galaxy S6 Duos (SM-G920FD)
+Samsung Galaxy S6 Duos (SM-G9200)
+Samsung Galaxy S6 Duos (SM-G9208)
+Samsung Galaxy S6 Duos (SM-G9208/SS)
+Samsung Galaxy S6 Duos (SM-G9209)
+Samsung Galaxy S6 Duos (SM-G920F/DS)
+Samsung Galaxy S6 edge (SM-G925F)
+Samsung Galaxy S6 edge (SM-G925I)
+Samsung Galaxy S6 edge (SM-G925FQ)
+Samsung Galaxy S6 edge (SM-G925W8)
+Samsung Galaxy S6 edge (SM-G925A)
+Samsung Galaxy S6 edge (SM-G925T)
+Samsung Galaxy S6 edge (SM-G925V)
+Samsung Galaxy S6 edge (SM-G925P)
+Samsung Galaxy S6 edge (SM-G925R4)
+Samsung Galaxy S6 edge (SM-G925R6)
+Samsung Galaxy S6 edge (SM-G925R7)
+Samsung Galaxy S6 edge (SC-04G)
+Samsung Galaxy S6 edge (404SC)
+Samsung Galaxy S6 edge (SCV31)
+Samsung Galaxy S6 edge (SM-G925S)
+Samsung Galaxy S6 edge (SM-G925K)
+Samsung Galaxy S6 edge (SM-G925L)
+Samsung Galaxy S6 edge (SM-G9250)
+Samsung Galaxy S6 edge (SM-G9258)
+Samsung Galaxy S6 edge (SM-G9259)
+Samsung Galaxy S6 edge (SM-G925X)
+Samsung Galaxy S6 edge Iron Man Edition (SM-G925S)
+Samsung Galaxy S6 edge+ (SM-G928F)
+Samsung Galaxy S6 edge+ (SM-G928I)
+Samsung Galaxy S6 edge+ (SM-G928G)
+Samsung Galaxy S6 edge+ (SM-G928C)
+Samsung Galaxy S6 edge+ (SM-G928A)
+Samsung Galaxy S6 edge+ (SM-G928T)
+Samsung Galaxy S6 edge+ (SM-G928V)
+Samsung Galaxy S6 edge+ (SM-G928P)
+Samsung Galaxy S6 edge+ (SM-G928R4)
+Samsung Galaxy S6 edge+ (SM-G928W8)
+Samsung Galaxy S6 edge+ (SM-G928S)
+Samsung Galaxy S6 edge+ (SM-G928K)
+Samsung Galaxy S6 edge+ (SM-G928L)
+Samsung Galaxy S6 edge+ (SM-G928X)
+Samsung Galaxy S6 edge+ Duos (SM-G928FD)
+Samsung Galaxy S6 edge+ Duos (SM-G9287C)
+Samsung Galaxy S6 edge+ Duos (SM-G9280)
+Samsung Galaxy S6 edge+ Duos (SM-G9287)
+Samsung Galaxy S6 active (SM-G890A)
+Samsung Galaxy S7 (SM-G930F)
+Samsung Galaxy S7 (SM-G930FD)
+Samsung Galaxy S7 (SM-G930W8)
+Samsung Galaxy S7 (SM-G930U)
+Samsung Galaxy S7 (SM-G930A)
+Samsung Galaxy S7 (SM-G930V)
+Samsung Galaxy S7 (SM-G930VL)
+Samsung Galaxy S7 (SM-G930T)
+Samsung Galaxy S7 (SM-G930P)
+Samsung Galaxy S7 (SM-G930R4)
+Samsung Galaxy S7 (SM-G9300)
+Samsung Galaxy S7 (SM-G930S)
+Samsung Galaxy S7 (SM-G930K)
+Samsung Galaxy S7 (SM-G930L)
+Samsung Galaxy S7 edge (SM-G935F)
+Samsung Galaxy S7 edge (SM-G935FD)
+Samsung Galaxy S7 edge (SM-G935X)
+Samsung Galaxy S7 edge (SM-G935W8)
+Samsung Galaxy S7 edge (SM-G935U)
+Samsung Galaxy S7 edge (SM-G935A)
+Samsung Galaxy S7 edge (SM-G935T)
+Samsung Galaxy S7 edge (SM-G935T1)
+Samsung Galaxy S7 edge (SM-G935V)
+Samsung Galaxy S7 edge (SM-G935P)
+Samsung Galaxy S7 edge (SM-G935R4)
+Samsung Galaxy S7 edge (SM-G935R6)
+Samsung Galaxy S7 edge (SM-G935R7)
+Samsung Galaxy S7 edge (SM-G935VL)
+Samsung Galaxy S7 edge (SM-G935AZ)
+Samsung Galaxy S7 edge (SM-G9350)
+Samsung Galaxy S7 edge (SM-G9358)
+Samsung Galaxy S7 edge (SM-G935S)
+Samsung Galaxy S7 edge (SM-G935K)
+Samsung Galaxy S7 edge (SM-G935L)
+Samsung Galaxy S7 edge (SC-02H)
+Samsung Galaxy S7 edge (SCV33)
+Samsung Galaxy S7 edge Injustice Edition (SM-G935F)
+Samsung Galaxy S7 edge Olympic Games Edition (SM-G935F)
+Samsung Galaxy S7 active (SM-G891A)
+Samsung Galaxy S8 (SM-G950F)
+Samsung Galaxy S8 (SM-G950FD)
+Samsung Galaxy S8 (SM-G950U)
+Samsung Galaxy S8 (SM-G950U1)
+Samsung Galaxy S8 (SM-G950V)
+Samsung Galaxy S8 (SM-G950T)
+Samsung Galaxy S8 (SM-G950A)
+Samsung Galaxy S8 (SM-G950R4)
+Samsung Galaxy S8 (SM-G950P)
+Samsung Galaxy S8 (SM-G950W)
+Samsung Galaxy S8 (SM-G9500)
+Samsung Galaxy S8 (SM-G9508)
+Samsung Galaxy S8 (SM-G950N)
+Samsung Galaxy S8 (SM-G950S)
+Samsung Galaxy S8 (SM-G950K)
+Samsung Galaxy S8 (SM-G950L)
+Samsung Galaxy S8 (SC-02J)
+Samsung Galaxy S8 (SCV36)
+Samsung Galaxy S8+ (SM-G955F)
+Samsung Galaxy S8+ (SM-G955FD)
+Samsung Galaxy S8+ (SM-G955U)
+Samsung Galaxy S8+ (SM-G955U1)
+Samsung Galaxy S8+ (SM-G955W)
+Samsung Galaxy S8+ (SM-G955N)
+Samsung Galaxy S8+ (SM-G9550)
+Samsung Galaxy S8+ (SM-G9558)
+Samsung Galaxy S8+ (SC-03J)
+Samsung Galaxy S8+ (SCV35)
+Samsung Galaxy S8+ (SM-G955X)
+Samsung Galaxy S8 Active (SM-G892A)
+Samsung Galaxy S8 Active (SM-G892U)
+Samsung Galaxy S Light Luxury (SM-G8750)
+Samsung Galaxy S9 (SM-G960F)
+Samsung Galaxy S9 (SM-G960F/DS)
+Samsung Galaxy S9 (SM-G960U)
+Samsung Galaxy S9 (SM-G960U1)
+Samsung Galaxy S9 (SM-G960W)
+Samsung Galaxy S9 (SM-G9600)
+Samsung Galaxy S9 (SM-G960N)
+Samsung Galaxy S9 (SCV38)
+Samsung Galaxy S9 (SC-02K)
+Samsung Galaxy S9 (SM-G960X)
+Samsung Galaxy S9+ (SM-G965F)
+Samsung Galaxy S9+ (SM-G965F/DS)
+Samsung Galaxy S9+ (SM-G965N)
+Samsung Galaxy S9+ (SM-G965U)
+Samsung Galaxy S9+ (SM-G965U1)
+Samsung Galaxy S9+ (SM-G965W)
+Samsung Galaxy S9+ (SM-G9650)
+Samsung Galaxy S9+ (SM-G9658)
+Samsung Galaxy S9+ (SC-03K)
+Samsung Galaxy S9+ (SCV39)
+Samsung Galaxy S9 Enterprise Edition (SM-G960F/DS)
+Samsung Galaxy S9 Enterprise Edition (SM-G960U1)
+Samsung Galaxy S10 (SM-G973F)
+Samsung Galaxy S10 (SM-G973F/DS)
+Samsung Galaxy S10 (SM-G973N)
+Samsung Galaxy S10 (SM-G973U)
+Samsung Galaxy S10 (SM-G973U1)
+Samsung Galaxy S10 (SM-G973W)
+Samsung Galaxy S10 (SM-G9730)
+Samsung Galaxy S10 (SC-03L)
+Samsung Galaxy S10 (SCV41)
+Samsung Galaxy S10 (SM-G973C)
+Samsung Galaxy S10 (SM-G9738)
+Samsung Galaxy S10 (SM-G973X)
+Samsung Galaxy S10+ (SM-G975F)
+Samsung Galaxy S10+ (SM-G975F/DS)
+Samsung Galaxy S10+ (SM-G975U)
+Samsung Galaxy S10+ (SM-G975U1)
+Samsung Galaxy S10+ (SM-G975W)
+Samsung Galaxy S10+ (SM-G975N)
+Samsung Galaxy S10+ (SM-G9758)
+Samsung Galaxy S10+ (SM-G9750)
+Samsung Galaxy S10+ (SC-04L)
+Samsung Galaxy S10+ (SCV42)
+Samsung Galaxy S10+ (SM-G975X)
+Samsung Galaxy S10+ Olympic Games Edition (SC-05L)
+Samsung Galaxy S10e (SM-G970F)
+Samsung Galaxy S10e (SM-G970F/DS)
+Samsung Galaxy S10e (SM-G970N)
+Samsung Galaxy S10e (SM-G970U)
+Samsung Galaxy S10e (SM-G970U1)
+Samsung Galaxy S10e (SM-G970W)
+Samsung Galaxy S10e (SM-G9700)
+Samsung Galaxy S10e (SM-G9708)
+Samsung Galaxy S10 5G (SM-G977B)
+Samsung Galaxy S10 5G (SM-G977U)
+Samsung Galaxy S10 5G (SM-G977N)
+Samsung Galaxy S10 5G (SM-G9770)
+Samsung Galaxy S10 Lite (SM-G770F)
+Samsung Galaxy S10 Lite (SM-G770F/DS)
+Samsung Galaxy S10 Lite (SM-G770F/DSM)
+Samsung Galaxy S10 Lite (SM-G770U)
+Samsung Galaxy S10 Lite (SM-G770U1)
+Samsung Galaxy S10 Lite (SM-G770W)
+Samsung Galaxy S10 Lite (SM-G7700)
+Samsung Galaxy S20 (SM-G980F)
+Samsung Galaxy S20 (SM-G980F/DS)
+Samsung Galaxy S20 5G (SC-51A)
+Samsung Galaxy S20 5G (SCG01)
+Samsung Galaxy S20 5G (SM-G9810)
+Samsung Galaxy S20 5G (SM-G981B)
+Samsung Galaxy S20 5G (SM-G981B/DS)
+Samsung Galaxy S20 5G (SM-G981N)
+Samsung Galaxy S20 5G (SM-G981U)
+Samsung Galaxy S20 5G (SM-G981U1)
+Samsung Galaxy S20 5G (SM-G981W)
+Samsung Galaxy S20 5G UW (SM-G981V)
+Samsung Galaxy S20+ (SM-G985F)
+Samsung Galaxy S20+ (SM-G985F/DS)
+Samsung Galaxy S20+ BTS (SM-G985F/DS)
+Samsung Galaxy S20+ 5G (SCG02)
+Samsung Galaxy S20+ 5G (SM-G9860)
+Samsung Galaxy S20+ 5G (SM-G986B)
+Samsung Galaxy S20+ 5G (SM-G986B/DS)
+Samsung Galaxy S20+ 5G (SM-G986N)
+Samsung Galaxy S20+ 5G (SM-G986U)
+Samsung Galaxy S20+ 5G (SM-G986U1)
+Samsung Galaxy S20+ 5G (SM-G986W)
+Samsung Galaxy S20+ 5G BTS (SM-G986B/DS)
+Samsung Galaxy S20+ 5G (SC-52A)
+Samsung Galaxy S20 Ultra (SM-G988F)
+Samsung Galaxy S20 Ultra (SM-G988F/DS)
+Samsung Galaxy S20 Ultra (SM-G988U)
+Samsung Galaxy S20 Ultra (SM-G988U1)
+Samsung Galaxy S20 Ultra (SM-G988W)
+Samsung Galaxy S20 Ultra (SM-G9880)
+Samsung Galaxy S20 Ultra (SM-G988N)
+Samsung Galaxy S20 Ultra (SM-G988B)
+Samsung Galaxy S20 Ultra (SM-G988B/DS)
+Samsung Galaxy S20 Ultra (SCG03)
+Samsung Galaxy S20 FE (SM-G780F)
+Samsung Galaxy S20 FE (SM-G780F/DSM)
+Samsung Galaxy S20 FE (SM-G780G)
+Samsung Galaxy S20 FE (SM-G780G/DS)
+Samsung Galaxy S20 FE 5G (SM-G781B)
+Samsung Galaxy S20 FE 5G (SM-G781B/DS)
+Samsung Galaxy S20 FE 5G (SM-G781U)
+Samsung Galaxy S20 FE 5G (SM-G781U1)
+Samsung Galaxy S20 FE 5G (SM-G781N)
+Samsung Galaxy S20 FE 5G (SM-G7810)
+Samsung Galaxy S20 FE 5G (SM-G781V)
+Samsung Galaxy S20 FE 5G (SM-G781W)
+Samsung Galaxy S20 FE 2022 (SM-G781NK)
+Samsung Galaxy S20 FE 2022 (SM-G781NK22)
+Samsung Galaxy S20 Tactical Edition (SM-G981U1)
+Samsung Galaxy S21 (SM-G991B)
+Samsung Galaxy S21 (SM-G991B/DS)
+Samsung Galaxy S21 (SM-G991N)
+Samsung Galaxy S21 (SM-G991U)
+Samsung Galaxy S21 (SM-G991U1)
+Samsung Galaxy S21 (SM-G991W)
+Samsung Galaxy S21 (SM-G9910)
+Samsung Galaxy S21 (SCG09)
+Samsung Galaxy S21 (SC-51B)
+Samsung Galaxy S21+ (SM-G996U)
+Samsung Galaxy S21+ (SM-G996U1)
+Samsung Galaxy S21+ (SM-G996W)
+Samsung Galaxy S21+ (SM-G9960)
+Samsung Galaxy S21+ (SM-G996B)
+Samsung Galaxy S21+ (SM-G996N)
+Samsung Galaxy S21+ (SCG10)
+Samsung Galaxy S21 Ultra (SM-G998B)
+Samsung Galaxy S21 Ultra (SM-G998U)
+Samsung Galaxy S21 Ultra (SM-G998U1)
+Samsung Galaxy S21 Ultra (SM-G998W)
+Samsung Galaxy S21 Ultra (SM-G9980)
+Samsung Galaxy S21 Ultra (SM-G998N)
+Samsung Galaxy S21 Ultra (SC-52B)
+Samsung Galaxy S21 FE (SM-G990U)
+Samsung Galaxy S21 FE (SM-G990U1)
+Samsung Galaxy S21 FE (SM-G990U2)
+Samsung Galaxy S21 FE (SM-G990U3)
+Samsung Galaxy S21 FE (SM-G990W)
+Samsung Galaxy S21 FE (SM-G990W2)
+Samsung Galaxy S21 FE (SM-G990B)
+Samsung Galaxy S21 FE (SM-G990B/DS)
+Samsung Galaxy S21 FE (SM-G990B2)
+Samsung Galaxy S21 FE (SM-G990B2/DS)
+Samsung Galaxy S21 FE (SM-G9900)
+Samsung Galaxy S21 FE (SM-G990B4)
+Samsung Galaxy S21 FE (SM-G990E)
+Samsung Galaxy S21 FE (SM-G990E/DS)
+Samsung Galaxy S21 FE (SM-G990N)
+Samsung Galaxy S22 (SM-S901B)
+Samsung Galaxy S22 (SM-S901B/DS)
+Samsung Galaxy S22 (SM-S901U)
+Samsung Galaxy S22 (SM-S901U1)
+Samsung Galaxy S22 (SM-S901E)
+Samsung Galaxy S22 (SM-S901E/DS)
+Samsung Galaxy S22 (SM-S901W)
+Samsung Galaxy S22 (SM-S901N)
+Samsung Galaxy S22 (SM-S9010)
+Samsung Galaxy S22 (SC-51C)
+Samsung Galaxy S22 (SCG13)
+Samsung Galaxy S22+ (SM-S906B)
+Samsung Galaxy S22+ (SM-S906B/DS)
+Samsung Galaxy S22+ (SM-S906U)
+Samsung Galaxy S22+ (SM-S906U1)
+Samsung Galaxy S22+ (SM-S906W)
+Samsung Galaxy S22+ (SM-S906N)
+Samsung Galaxy S22+ (SM-S9060)
+Samsung Galaxy S22+ (SM-S906E)
+Samsung Galaxy S22+ (SM-S906E/DS)
+Samsung Galaxy S22 Ultra (SM-S908B)
+Samsung Galaxy S22 Ultra (SM-S908B/DS)
+Samsung Galaxy S22 Ultra (SM-S908U)
+Samsung Galaxy S22 Ultra (SM-S908U1)
+Samsung Galaxy S22 Ultra (SM-S908W)
+Samsung Galaxy S22 Ultra (SM-S908N)
+Samsung Galaxy S22 Ultra (SM-S9080)
+Samsung Galaxy S22 Ultra (SM-S908E)
+Samsung Galaxy S22 Ultra (SCG14)
+Samsung Galaxy S22 Ultra (SC-52C)
+Samsung Galaxy S23 (SM-S911B)
+Samsung Galaxy S23 (SM-S911B/DS)
+Samsung Galaxy S23 (SM-S911U)
+Samsung Galaxy S23 (SM-S911U1)
+Samsung Galaxy S23 (SM-S911W)
+Samsung Galaxy S23 (SM-S911N)
+Samsung Galaxy S23 (SM-S9110)
+Samsung Galaxy S23 (SM-S911E)
+Samsung Galaxy S23 (SM-S911E/DS)
+Samsung Galaxy S23 (SC-51D)
+Samsung Galaxy S23 (SCG19)
+Samsung Galaxy S23+ (SM-S916B)
+Samsung Galaxy S23+ (SM-S916B/DS)
+Samsung Galaxy S23+ (SM-S916U)
+Samsung Galaxy S23+ (SM-S916U1)
+Samsung Galaxy S23+ (SM-S916W)
+Samsung Galaxy S23+ (SM-S916N)
+Samsung Galaxy S23+ (SM-S9160)
+Samsung Galaxy S23+ (SM-S916E)
+Samsung Galaxy S23+ (SM-S916E/DS)
+Samsung Galaxy S23 Ultra (SM-S918B)
+Samsung Galaxy S23 Ultra (SM-S918B/DS)
+Samsung Galaxy S23 Ultra (SM-S918U)
+Samsung Galaxy S23 Ultra (SM-S918U1)
+Samsung Galaxy S23 Ultra (SM-S918W)
+Samsung Galaxy S23 Ultra (SM-S918N)
+Samsung Galaxy S23 Ultra (SM-S9180)
+Samsung Galaxy S23 Ultra (SM-S918E)
+Samsung Galaxy S23 Ultra (SM-S918E/DS)
+Samsung Galaxy S23 Ultra (SC-52D)
+Samsung Galaxy S23 Ultra (SCG20)
+Samsung Galaxy S23 FE (SM-S711B)
+Samsung Galaxy S23 FE (SM-S711B/DS)
+Samsung Galaxy S23 FE (SM-S711U)
+Samsung Galaxy S23 FE (SM-S711U1)
+Samsung Galaxy S23 FE (SM-S711W)
+Samsung Galaxy S23 FE (SM-S711N)
+Samsung Galaxy S23 FE (SM-S7110)
+Samsung Galaxy S23 FE (SCG24)
+Samsung Galaxy S23 Tactical Edition (SM-S911U)
+Samsung Galaxy S23 Tactical Edition (SM-S911U1)
+Samsung Galaxy S24 (SM-S921B)
+Samsung Galaxy S24 (SM-S921B/DS)
+Samsung Galaxy S24 (SM-S921U)
+Samsung Galaxy S24 (SM-S921U1)
+Samsung Galaxy S24 (SM-S921W)
+Samsung Galaxy S24 (SM-S921N)
+Samsung Galaxy S24 (SM-S9210)
+Samsung Galaxy S24 (SM-S921E)
+Samsung Galaxy S24 (SM-S921E/DS)
+Samsung Galaxy S24 (SC-51E)
+Samsung Galaxy S24 (SCG25)
+Samsung Galaxy S24+ (SM-S926B)
+Samsung Galaxy S24+ (SM-S926B/DS)
+Samsung Galaxy S24+ (SM-S926U)
+Samsung Galaxy S24+ (SM-S926U1)
+Samsung Galaxy S24+ (SM-S926W)
+Samsung Galaxy S24+ (SM-S926N)
+Samsung Galaxy S24+ (SM-S9260)
+Samsung Galaxy S24+ (SM-S926E)
+Samsung Galaxy S24+ (SM-S926E/DS)
+Samsung Galaxy S24 Ultra (SM-S928B)
+Samsung Galaxy S24 Ultra (SM-S928B/DS)
+Samsung Galaxy S24 Ultra (SM-S928U)
+Samsung Galaxy S24 Ultra (SM-S928U1)
+Samsung Galaxy S24 Ultra (SM-S928W)
+Samsung Galaxy S24 Ultra (SM-S928N)
+Samsung Galaxy S24 Ultra (SM-S9280)
+Samsung Galaxy S24 Ultra (SM-S928E)
+Samsung Galaxy S24 Ultra (SM-S928E/DS)
+Samsung Galaxy S24 Ultra (SM-S928Q)
+Samsung Galaxy S24 Ultra (SCG26)
+Samsung Galaxy S24 Ultra (SC-52E)
+Samsung Galaxy S24 FE (SM-S721B)
+Samsung Galaxy S24 FE (SM-S721B/DS)
+Samsung Galaxy S24 FE (SM-S721U)
+Samsung Galaxy S24 FE (SM-S721U1)
+Samsung Galaxy S24 FE (SM-S721W)
+Samsung Galaxy S24 FE (SM-S721N)
+Samsung Galaxy S24 FE (SM-S7210)
+Samsung Galaxy S25 (SM-S931B)
+Samsung Galaxy S25 (SM-S931B/DS)
+Samsung Galaxy S25 (SM-S931U)
+Samsung Galaxy S25 (SM-S931U1)
+Samsung Galaxy S25 (SM-S931W)
+Samsung Galaxy S25 (SM-S931N)
+Samsung Galaxy S25 (SM-S9310)
+Samsung Galaxy S25 (SM-S931Q)
+Samsung Galaxy S25 (SM-S931Z)
+Samsung Galaxy S25 (SC-51F)
+Samsung Galaxy S25 (SCG31)
+Samsung Galaxy S25 (SM-S931E)
+Samsung Galaxy S25 (SM-S931E/DS)
+Samsung Galaxy S25+ (SM-S936B)
+Samsung Galaxy S25+ (SM-S936B/DS)
+Samsung Galaxy S25+ (SM-S936U)
+Samsung Galaxy S25+ (SM-S936U1)
+Samsung Galaxy S25+ (SM-S936W)
+Samsung Galaxy S25+ (SM-S936N)
+Samsung Galaxy S25+ (SM-S9360)
+Samsung Galaxy S25+ (SM-S936E)
+Samsung Galaxy S25+ (SM-S936E/DS)
+Samsung Galaxy S25 Ultra (SM-S938B)
+Samsung Galaxy S25 Ultra (SM-S938B/DS)
+Samsung Galaxy S25 Ultra (SM-S938U)
+Samsung Galaxy S25 Ultra (SM-S938U1)
+Samsung Galaxy S25 Ultra (SM-S938W)
+Samsung Galaxy S25 Ultra (SM-S938N)
+Samsung Galaxy S25 Ultra (SM-S9380)
+Samsung Galaxy S25 Ultra (SM-S938E)
+Samsung Galaxy S25 Ultra (SM-S938E/DS)
+Samsung Galaxy S25 Ultra (SM-S938Z)
+Samsung Galaxy S25 Ultra (SCG32)
+Samsung Galaxy S25 Ultra (SC-52F)
+Samsung Galaxy S25 FE (SM-S731B)
+Samsung Galaxy S25 FE (SM-S731U)
+Samsung Galaxy S25 FE (SM-S731U1)
+Samsung Galaxy S25 FE (SM-S731W)
+Samsung Galaxy S25 FE (SM-S731N)
+Samsung Galaxy S25 FE (SM-S7310)
+Samsung Galaxy S25 Edge (SM-S937B)
+Samsung Galaxy S25 Edge (SM-S937B/DS)
+Samsung Galaxy S25 Edge (SM-S937U)
+Samsung Galaxy S25 Edge (SM-S937U1)
+Samsung Galaxy S25 Edge (SM-S937W)
+Samsung Galaxy S25 Edge (SM-S9370)
+Samsung Galaxy S25 Edge (SM-S937N)
+Samsung Galaxy S26 (SM-S942B)
+Samsung Galaxy S26 (SM-S942B/DS)
+Samsung Galaxy S26 (SM-S942U)
+Samsung Galaxy S26 (SM-S942U1)
+Samsung Galaxy S26 (SM-S942W)
+Samsung Galaxy S26 (SM-S942N)
+Samsung Galaxy S26 (SM-S9420)
+Samsung Galaxy S26 (SM-S942E)
+Samsung Galaxy S26 (SM-S942E/DS)
+Samsung Galaxy S26 (SM-S942Z)
+Samsung Galaxy S26 (SC-51G)
+Samsung Galaxy S26 (SCG36)
+Samsung Galaxy S26+ (SM-S947B)
+Samsung Galaxy S26+ (SM-S947B/DS)
+Samsung Galaxy S26+ (SM-S947U)
+Samsung Galaxy S26+ (SM-S947U1)
+Samsung Galaxy S26+ (SM-S947W)
+Samsung Galaxy S26+ (SM-S947N)
+Samsung Galaxy S26+ (SM-S9470)
+Samsung Galaxy S26+ (SM-S947E)
+Samsung Galaxy S26+ (SM-S947E/DS)
+Samsung Galaxy S26+ (SM-S947Z)
+Samsung Galaxy S26+ (SCG38)
+Samsung Galaxy S26+ (SC-52G)
+Samsung Galaxy S26 Ultra (SM-S948B)
+Samsung Galaxy S26 Ultra (SM-S948B/DS)
+Samsung Galaxy S26 Ultra (SM-S948B/DSN)
+Samsung Galaxy S26 Ultra (SM-S948U)
+Samsung Galaxy S26 Ultra (SM-S948U1)
+Samsung Galaxy S26 Ultra (SM-S948W)
+Samsung Galaxy S26 Ultra (SM-S948N)
+Samsung Galaxy S26 Ultra (SM-S9480)
+Samsung Galaxy S26 Ultra (SM-S948E)
+Samsung Galaxy S26 Ultra (SM-S948E/DS)
+Samsung Galaxy S26 Ultra (SM-S948Z)
+Samsung Galaxy S26 Ultra (SCG37)
+Samsung Galaxy S26 Ultra (SC-53G)
+Samsung Galaxy S26 FE (SM-S741B)
+Samsung Galaxy S26 FE (SM-S741B/DS)
+Samsung Galaxy S26 FE (SM-S741U)
+Samsung Galaxy S26 FE (SM-S741U1)
+Samsung Galaxy S26 FE (SM-S741W)
+Samsung Galaxy S26 FE (SM-S741N)
+Samsung Galaxy S26 FE (SM-S7410)
+
+6. Samsung Galaxy Note Series
+Samsung Galaxy Note (GT-N7000)
+Samsung Galaxy Note (GT-N7000B)
+Samsung Galaxy Note (GT-N7005)
+Samsung Galaxy Note (GT-I9220)
+Samsung Galaxy Note (GT-I9228)
+Samsung Galaxy Note (SCH-I889)
+Samsung Galaxy Note (SGH-I717)
+Samsung Galaxy Note (SGH-I717D)
+Samsung Galaxy Note (SGH-I717M)
+Samsung Galaxy Note (SGH-I717R)
+Samsung Galaxy Note (SGH-T879)
+Samsung Galaxy Note (SHV-E160S)
+Samsung Galaxy Note (SHV-E160K)
+Samsung Galaxy Note (SHV-E160L)
+Samsung Galaxy Note (SC-05D)
+Samsung Galaxy Note (SGH-I717i)
+Samsung Galaxy Note II (GT-N7100)
+Samsung Galaxy Note II (GT-N7105)
+Samsung Galaxy Note II (GT-N7100T)
+Samsung Galaxy Note II (GT-N7105T)
+Samsung Galaxy Note II (GT-N7100X)
+Samsung Galaxy Note II (SCH-I605)
+Samsung Galaxy Note II (SGH-I317)
+Samsung Galaxy Note II (SGH-T889)
+Samsung Galaxy Note II (SPH-L900)
+Samsung Galaxy Note II (SCH-R950)
+Samsung Galaxy Note II (SGH-I317M)
+Samsung Galaxy Note II (SGH-T889V)
+Samsung Galaxy Note II (SHV-E250S)
+Samsung Galaxy Note II (SHV-E250K)
+Samsung Galaxy Note II (SHV-E250L)
+Samsung Galaxy Note II (SC-02E)
+Samsung Galaxy Note II (GT-N7102)
+Samsung Galaxy Note II (GT-N7108)
+Samsung Galaxy Note II (GT-N7108D)
+Samsung Galaxy Note II (SCH-N719)
+Samsung Galaxy Note 3 (SM-N900)
+Samsung Galaxy Note 3 (SM-N9000)
+Samsung Galaxy Note 3 (SM-N9000Q)
+Samsung Galaxy Note 3 (SM-N9005)
+Samsung Galaxy Note 3 (SM-N900W8)
+Samsung Galaxy Note 3 (SM-N9002)
+Samsung Galaxy Note 3 (SM-N9006)
+Samsung Galaxy Note 3 (SM-N9008)
+Samsung Galaxy Note 3 (SM-N9008V)
+Samsung Galaxy Note 3 (SM-N9008S)
+Samsung Galaxy Note 3 (SM-N9009)
+Samsung Galaxy Note 3 (SM-N9009V)
+Samsung Galaxy Note 3 (SM-N9007)
+Samsung Galaxy Note 3 (SM-N900U)
+Samsung Galaxy Note 3 (SM-N900S)
+Samsung Galaxy Note 3 (SM-N900K)
+Samsung Galaxy Note 3 (SM-N900L)
+Samsung Galaxy Note 3 (SC-01F)
+Samsung Galaxy Note 3 (SCL22)
+Samsung Galaxy Note 3 (SM-N900A)
+Samsung Galaxy Note 3 (SM-N900T)
+Samsung Galaxy Note 3 (SM-N900P)
+Samsung Galaxy Note 3 (SM-N900V)
+Samsung Galaxy Note 3 (SM-N900R4)
+Samsung Galaxy Note 3 (SM-N900X)
+Samsung Galaxy Note 3 Neo (SM-N750)
+Samsung Galaxy Note 3 Neo (SM-N7505)
+Samsung Galaxy Note 3 Neo (SM-N7502)
+Samsung Galaxy Note 3 Neo (SM-N7505L)
+Samsung Galaxy Note 3 Neo (SM-N7500Q)
+Samsung Galaxy Note 3 Neo (SM-N7507)
+Samsung Galaxy Note 3 Neo (SM-N7506V)
+Samsung Galaxy Note 3 Neo (SM-N7508V)
+Samsung Galaxy Note 3 Neo (SM-N7509V)
+Samsung Galaxy Note 3 Neo (SM-N750S)
+Samsung Galaxy Note 3 Neo (SM-N750K)
+Samsung Galaxy Note 3 Neo (SM-N750L)
+Samsung Galaxy Note 3 Neo (SHV-E510S)
+Samsung Galaxy Note 3 Developer Edition (SM-N900V)
+Samsung Galaxy Note 3 Olympic Edition (SM-N9005)
+Samsung Galaxy Note 4 (SM-N910A)
+Samsung Galaxy Note 4 (SM-N910P)
+Samsung Galaxy Note 4 (SM-N910V)
+Samsung Galaxy Note 4 (SM-N910T)
+Samsung Galaxy Note 4 (SM-N910R4)
+Samsung Galaxy Note 4 (SM-N910W8)
+Samsung Galaxy Note 4 (SM-N910T1)
+Samsung Galaxy Note 4 (SM-N910T2)
+Samsung Galaxy Note 4 (SM-N910T3)
+Samsung Galaxy Note 4 (SM-N910C)
+Samsung Galaxy Note 4 (SM-N910F)
+Samsung Galaxy Note 4 (SM-N910FD)
+Samsung Galaxy Note 4 (SM-N910FQ)
+Samsung Galaxy Note 4 (SM-N910CQ)
+Samsung Galaxy Note 4 (SM-N910G)
+Samsung Galaxy Note 4 (SM-N910H)
+Samsung Galaxy Note 4 (SM-N910U)
+Samsung Galaxy Note 4 (SM-N910S)
+Samsung Galaxy Note 4 (SM-N910K)
+Samsung Galaxy Note 4 (SM-N910L)
+Samsung Galaxy Note 4 (SM-N916S)
+Samsung Galaxy Note 4 (SM-N916K)
+Samsung Galaxy Note 4 (SM-N916L)
+Samsung Galaxy Note 4 (SM-N9100)
+Samsung Galaxy Note 4 (SM-N9106W)
+Samsung Galaxy Note 4 (SM-N9109W)
+Samsung Galaxy Note 4 (SM-N9108V)
+Samsung Galaxy Note 4 (SM-N910X)
+Samsung Galaxy Note 4 Developer Edition (SM-N910V)
+Samsung Galaxy Note Edge (SM-N915F)
+Samsung Galaxy Note Edge (SM-N915FY)
+Samsung Galaxy Note Edge (SM-N915G)
+Samsung Galaxy Note Edge (SM-N9150)
+Samsung Galaxy Note Edge (SM-N915A)
+Samsung Galaxy Note Edge (SM-N915T)
+Samsung Galaxy Note Edge (SM-N915V)
+Samsung Galaxy Note Edge (SM-N915P)
+Samsung Galaxy Note Edge (SM-N915R4)
+Samsung Galaxy Note Edge (SM-N915W8)
+Samsung Galaxy Note Edge (SM-N915S)
+Samsung Galaxy Note Edge (SM-N915K)
+Samsung Galaxy Note Edge (SM-N915L)
+Samsung Galaxy Note Edge (SC-01G)
+Samsung Galaxy Note Edge (SCL24)
+Samsung Galaxy Note Edge (SM-N915C)
+Samsung Galaxy Note Edge (SM-N915X)
+Samsung Galaxy Note Edge Premium Edition (SM-N915FY)
+Samsung Galaxy Note 5 (SM-N920)
+Samsung Galaxy Note 5 (SM-N920A)
+Samsung Galaxy Note 5 (SM-N920T)
+Samsung Galaxy Note 5 (SM-N920V)
+Samsung Galaxy Note 5 (SM-N920P)
+Samsung Galaxy Note 5 (SM-N920R4)
+Samsung Galaxy Note 5 (SM-N920R6)
+Samsung Galaxy Note 5 (SM-N920R7)
+Samsung Galaxy Note 5 (SM-N920W8)
+Samsung Galaxy Note 5 (SM-N9200)
+Samsung Galaxy Note 5 (SM-N9208)
+Samsung Galaxy Note 5 (SM-N9209)
+Samsung Galaxy Note 5 (SM-N920I)
+Samsung Galaxy Note 5 (SM-N920K)
+Samsung Galaxy Note 5 (SM-N920S)
+Samsung Galaxy Note 5 (SM-N920L)
+Samsung Galaxy Note 5 (SM-N920C)
+Samsung Galaxy Note 5 (SM-N920CD)
+Samsung Galaxy Note 5 (SM-N920G)
+Samsung Galaxy Note 5 (SM-N920F)
+Samsung Galaxy Note 5 (SM-N920X)
+Samsung Galaxy Note 7 (SM-N930F)
+Samsung Galaxy Note 7 (SM-N930FD)
+Samsung Galaxy Note 7 (SM-N930G)
+Samsung Galaxy Note 7 (SM-N930K)
+Samsung Galaxy Note 7 (SM-N930L)
+Samsung Galaxy Note 7 (SM-N930S)
+Samsung Galaxy Note 7 (SM-N9300)
+Samsung Galaxy Note 7 (SM-N9308)
+Samsung Galaxy Note 7 (SM-N930A)
+Samsung Galaxy Note 7 (SM-N930T)
+Samsung Galaxy Note 7 (SM-N930T1)
+Samsung Galaxy Note 7 (SM-N930P)
+Samsung Galaxy Note 7 (SM-N930V)
+Samsung Galaxy Note 7 (SM-N930U)
+Samsung Galaxy Note 7 (SM-N930AZ)
+Samsung Galaxy Note 7 (SM-N930R4)
+Samsung Galaxy Note 7 (SM-N930R6)
+Samsung Galaxy Note 7 (SM-N930R7)
+Samsung Galaxy Note 7 (SM-N930W8)
+Samsung Galaxy Note 7 (SM-N930J)
+Samsung Galaxy Note 7 (SM-N930D)
+Samsung Galaxy Note FE (SM-N935F)
+Samsung Galaxy Note FE (SM-N935F/DS)
+Samsung Galaxy Note FE (SM-N935S)
+Samsung Galaxy Note FE (SM-N935K)
+Samsung Galaxy Note FE (SM-N935L)
+Samsung Galaxy Note 8 (SM-N950F)
+Samsung Galaxy Note 8 (SM-N950F/DS)
+Samsung Galaxy Note 8 (SM-N950N)
+Samsung Galaxy Note 8 (SM-N950U)
+Samsung Galaxy Note 8 (SM-N950U1)
+Samsung Galaxy Note 8 (SM-N950W)
+Samsung Galaxy Note 8 (SM-N9500)
+Samsung Galaxy Note 8 (SM-N9508)
+Samsung Galaxy Note 8 (SCV37)
+Samsung Galaxy Note 8 (SC-01K)
+Samsung Galaxy Note 8 PyeongChang 2018 Olympic Games Edition (SM-N950NKPC)
+Samsung Galaxy Note 8 X 99 AVANT (SM-N950N)
+Samsung Galaxy Note 9 (SM-N960F)
+Samsung Galaxy Note 9 (SM-N960F/DS)
+Samsung Galaxy Note 9 (SM-N960N)
+Samsung Galaxy Note 9 (SM-N9600)
+Samsung Galaxy Note 9 (SM-N9600/DS)
+Samsung Galaxy Note 9 (SM-N9608)
+Samsung Galaxy Note 9 (SM-N960U)
+Samsung Galaxy Note 9 (SM-N960U1)
+Samsung Galaxy Note 9 (SM-N960W)
+Samsung Galaxy Note 9 (SM-N960D)
+Samsung Galaxy Note 9 (SM-N960J)
+Samsung Galaxy Note 9 (SM-N960XU)
+Samsung Galaxy Note 9 (SM-N960X)
+Samsung Galaxy Note 9 (SM-N960XC)
+Samsung Galaxy Note 9 (SM-N960XN)
+Samsung Galaxy Note 10 (SM-N970F)
+Samsung Galaxy Note 10 (SM-N970F/DS)
+Samsung Galaxy Note 10 (SM-N970N)
+Samsung Galaxy Note 10 (SM-N9708)
+Samsung Galaxy Note 10 (SM-N9700/DS)
+Samsung Galaxy Note 10 (SM-N970W)
+Samsung Galaxy Note 10 (SM-N970U)
+Samsung Galaxy Note 10 (SM-N970U1)
+Samsung Galaxy Note 10 5G (SM-N971N)
+Samsung Galaxy Note 10 5G (SM-N971U)
+Samsung Galaxy Note 10+ (SM-N975F)
+Samsung Galaxy Note 10+ (SM-N975F/DS)
+Samsung Galaxy Note 10+ (SM-N975N)
+Samsung Galaxy Note 10+ (SM-N9750/DS)
+Samsung Galaxy Note 10+ (SM-N9758)
+Samsung Galaxy Note 10+ (SM-N975W)
+Samsung Galaxy Note 10+ (SM-N975U)
+Samsung Galaxy Note 10+ (SM-N975U1)
+Samsung Galaxy Note 10+ (SM-N975XU)
+Samsung Galaxy Note 10+ (SM-N975J)
+Samsung Galaxy Note 10+ (SM-N975D)
+Samsung Galaxy Note 10+ (SM-N975C)
+Samsung Galaxy Note 10+ Star Wars Special Edition (SM-N975U)
+Samsung Galaxy Note 10+ 5G (SM-N976N)
+Samsung Galaxy Note 10+ 5G (SM-N976B)
+Samsung Galaxy Note 10+ 5G (SM-N976V)
+Samsung Galaxy Note 10+ 5G (SM-N976U)
+Samsung Galaxy Note 10+ 5G (SM-N976Q)
+Samsung Galaxy Note 10+ 5G (SM-N9760)
+Samsung Galaxy Note 10+ 5G (SM-N976F)
+Samsung Galaxy Note 10 Enterprise Edition (SM-N970F)
+Samsung Galaxy Note 10 Lite (SM-N770F/DS)
+Samsung Galaxy Note 10 Lite (SM-N770F/DSM)
+Samsung Galaxy Note 20 (SM-N980F)
+Samsung Galaxy Note 20 (SM-N980F/DS)
+Samsung Galaxy Note 20 5G (SM-N981B)
+Samsung Galaxy Note 20 5G (SM-N981B/DS)
+Samsung Galaxy Note 20 5G (SM-N981U)
+Samsung Galaxy Note 20 5G (SM-N981U1)
+Samsung Galaxy Note 20 5G (SM-N981W)
+Samsung Galaxy Note 20 5G (SM-N9810)
+Samsung Galaxy Note 20 5G (SM-N981N)
+Samsung Galaxy Note 20 5G (SM-N981BR)
+Samsung Galaxy Note 20 5G (SM-N981F)
+Samsung Galaxy Note 20 Enterprise Edition (SM-N981B)
+Samsung Galaxy Note 20 Ultra (SM-N985F)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986B)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986B/DS)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986U)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986U1)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986W)
+Samsung Galaxy Note 20 Ultra 5G (SM-N9860)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986N)
+Samsung Galaxy Note 20 Ultra 5G (SCG06)
+Samsung Galaxy Note 20 Ultra 5G (SC-53A)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986C)
+Samsung Galaxy Note 20 Ultra 5G (SM-N986BR)
+
+7. Samsung Galaxy A Series
+Samsung Galaxy Alpha (SM-G850F)
+Samsung Galaxy Alpha (SM-G850FQ)
+Samsung Galaxy Alpha (SM-G850M)
+Samsung Galaxy Alpha (SM-G850A)
+Samsung Galaxy Alpha (SM-G850W)
+Samsung Galaxy Alpha (SM-G8508S)
+Samsung Galaxy Alpha (SM-G850Y)
+Samsung Galaxy Alpha (SM-G850S)
+Samsung Galaxy Alpha (SM-G850K)
+Samsung Galaxy Alpha (SM-G850L)
+Samsung Galaxy Alpha (SM-G850T)
+Samsung Galaxy Alpha (SM-G850H)
+Samsung Galaxy Alpha (SM-G850X)
+Samsung Galaxy A3 (SM-A300F)
+Samsung Galaxy A3 (SM-A300F/DS)
+Samsung Galaxy A3 (SM-A300FU)
+Samsung Galaxy A3 (SM-A300G)
+Samsung Galaxy A3 (SM-A300H)
+Samsung Galaxy A3 (SM-A300H/DS)
+Samsung Galaxy A3 (SM-A300HQ)
+Samsung Galaxy A3 (SM-A300M)
+Samsung Galaxy A3 (SM-A300M/DS)
+Samsung Galaxy A3 (SM-A300X)
+Samsung Galaxy A3 (SM-A300XU)
+Samsung Galaxy A3 (SM-A300XZ)
+Samsung Galaxy A3 (SM-A300Y)
+Samsung Galaxy A3 (SM-A300YZ)
+Samsung Galaxy A3 (SM-A3000)
+Samsung Galaxy A3 (SM-A3009)
+Samsung Galaxy A5 (SM-A500F)
+Samsung Galaxy A5 (SM-A500F/DS)
+Samsung Galaxy A5 (SM-A500F1)
+Samsung Galaxy A5 (SM-A500FQ)
+Samsung Galaxy A5 (SM-A500FU)
+Samsung Galaxy A5 (SM-A500G)
+Samsung Galaxy A5 (SM-A500G/DS)
+Samsung Galaxy A5 (SM-A500H)
+Samsung Galaxy A5 (SM-A500H/DS)
+Samsung Galaxy A5 (SM-A500HQ)
+Samsung Galaxy A5 (SM-A500K)
+Samsung Galaxy A5 (SM-A500L)
+Samsung Galaxy A5 (SM-A500M)
+Samsung Galaxy A5 (SM-A500M/DS)
+Samsung Galaxy A5 (SM-A500S)
+Samsung Galaxy A5 (SM-A500W)
+Samsung Galaxy A5 (SM-A500X)
+Samsung Galaxy A5 (SM-A500XZ)
+Samsung Galaxy A5 (SM-A500Y)
+Samsung Galaxy A5 (SM-A500YZ)
+Samsung Galaxy A5 (SM-A5000)
+Samsung Galaxy A5 (SM-A5009)
+Samsung Galaxy A5 (SM-A5009W)
+Samsung Galaxy A7 (SM-A700F)
+Samsung Galaxy A7 (SM-A700FD)
+Samsung Galaxy A7 (SM-A700H)
+Samsung Galaxy A7 (SM-A700YD)
+Samsung Galaxy A7 (SM-A7000)
+Samsung Galaxy A7 (SM-A7009)
+Samsung Galaxy A7 (SM-A700K)
+Samsung Galaxy A7 (SM-A700L)
+Samsung Galaxy A7 (SM-A700S)
+Samsung Galaxy A8 (SM-A800F)
+Samsung Galaxy A8 (SM-A800I)
+Samsung Galaxy A8 (SM-A800IZ)
+Samsung Galaxy A8 (SM-A800YZ)
+Samsung Galaxy A8 (SM-A800S)
+Samsung Galaxy A8 (SM-A8000)
+Samsung Galaxy A8 (SM-A800J)
+Samsung Galaxy A8 (SM-A8009)
+Samsung Galaxy A3 (2016) (SM-A310F)
+Samsung Galaxy A3 (2016) (SM-A310F/DS)
+Samsung Galaxy A3 (2016) (SM-A310FD)
+Samsung Galaxy A3 (2016) (SM-A310M)
+Samsung Galaxy A3 (2016) (SM-A310M/DS)
+Samsung Galaxy A3 (2016) (SM-A310MD)
+Samsung Galaxy A3 (2016) (SM-A310Y)
+Samsung Galaxy A3 (2016) (SM-A310N0)
+Samsung Galaxy A3 (2016) (SM-A310N)
+Samsung Galaxy A3 (2016) (SM-A310S)
+Samsung Galaxy A3 (2016) (SM-A310K)
+Samsung Galaxy A3 (2016) (SM-A310L)
+Samsung Galaxy A3 (2016) (SM-A3100)
+Samsung Galaxy A3 (2016) (SM-A310X)
+Samsung Galaxy A5 (2016) (SM-A510F)
+Samsung Galaxy A5 (2016) (SM-A510F/DS)
+Samsung Galaxy A5 (2016) (SM-A510FD)
+Samsung Galaxy A5 (2016) (SM-A510M)
+Samsung Galaxy A5 (2016) (SM-A510M/DS)
+Samsung Galaxy A5 (2016) (SM-A510Y)
+Samsung Galaxy A5 (2016) (SM-A510Y/DS)
+Samsung Galaxy A5 (2016) (SM-A5100)
+Samsung Galaxy A5 (2016) (SM-A5108)
+Samsung Galaxy A5 (2016) (SM-A510K)
+Samsung Galaxy A5 (2016) (SM-A510S)
+Samsung Galaxy A5 (2016) (SM-A510L)
+Samsung Galaxy A7 (2016) (SM-A710F)
+Samsung Galaxy A7 (2016) (SM-A710F/DS)
+Samsung Galaxy A7 (2016) (SM-A710FD)
+Samsung Galaxy A7 (2016) (SM-A710Y)
+Samsung Galaxy A7 (2016) (SM-A710Y/DS)
+Samsung Galaxy A7 (2016) (SM-A710M)
+Samsung Galaxy A7 (2016) (SM-A710M/DS)
+Samsung Galaxy A7 (2016) (SM-A7100)
+Samsung Galaxy A7 (2016) (SM-A7108)
+Samsung Galaxy A7 (2016) (SM-A710S)
+Samsung Galaxy A7 (2016) (SM-A710K)
+Samsung Galaxy A7 (2016) (SM-A710L)
+Samsung Galaxy A8 (2016) (SM-A810F)
+Samsung Galaxy A8 (2016) (SM-A810FD)
+Samsung Galaxy A8 (2016) (SM-A810F/DS)
+Samsung Galaxy A8 (2016) (SM-A810S)
+Samsung Galaxy A8 (2016) (SM-A810YZ)
+Samsung Galaxy A8 (2016) (SM-A8100)
+Samsung Galaxy A9 (2016) (SM-A9000)
+Samsung Galaxy A9 (2016) (SM-A900F)
+Samsung Galaxy A9 Pro (2016) (SM-A9100)
+Samsung Galaxy A9 Pro (2016) (SM-A910F)
+Samsung Galaxy A9 Pro (2016) (SM-A910F/DS)
+Samsung Galaxy A3 (2017) (SM-A320F)
+Samsung Galaxy A3 (2017) (SM-A320F/DS)
+Samsung Galaxy A3 (2017) (SM-A320FL)
+Samsung Galaxy A3 (2017) (SM-A320Y)
+Samsung Galaxy A3 (2017) (SM-A320Y/DS)
+Samsung Galaxy A3 (2017) (SM-A320U)
+Samsung Galaxy A3 (2017) (SM-A320X)
+Samsung Galaxy A5 (2017) (SM-A520F)
+Samsung Galaxy A5 (2017) (SM-A520F/DS)
+Samsung Galaxy A5 (2017) (SM-A520FD)
+Samsung Galaxy A5 (2017) (SM-A520K)
+Samsung Galaxy A5 (2017) (SM-A520L)
+Samsung Galaxy A5 (2017) (SM-A520S)
+Samsung Galaxy A5 (2017) (SM-A520W)
+Samsung Galaxy A5 (2017) (SM-A520U)
+Samsung Galaxy A5 (2017) (SM-A520X)
+Samsung Galaxy A7 (2017) (SM-A720F)
+Samsung Galaxy A7 (2017) (SM-A720F/DS)
+Samsung Galaxy A7 (2017) (SM-A720S)
+Samsung Galaxy A7 (2017) (SM-A720N)
+Samsung Galaxy A7 (2017) (SM-A7200)
+Samsung Galaxy A7 (2017) (SM-A720FD)
+Samsung Galaxy A7 (2017) (SM-A720M)
+Samsung Galaxy A6 (2018) (SM-A600F)
+Samsung Galaxy A6 (2018) (SM-A600FN)
+Samsung Galaxy A6 (2018) (SM-A600FN/DS)
+Samsung Galaxy A6 (2018) (SM-A600G)
+Samsung Galaxy A6 (2018) (SM-A600G/DS)
+Samsung Galaxy A6 (2018) (SM-A600GN)
+Samsung Galaxy A6 (2018) (SM-A600A)
+Samsung Galaxy A6 (2018) (SM-A600AZ)
+Samsung Galaxy A6 (2018) (SM-A600P)
+Samsung Galaxy A6 (2018) (SM-A600T)
+Samsung Galaxy A6 (2018) (SM-A600T1)
+Samsung Galaxy A6 (2018) (SM-A600U)
+Samsung Galaxy A6 (2018) (SM-A600N)
+Samsung Galaxy A6 (2018) (SM-A600K)
+Samsung Galaxy A6 (2018) (SM-A600L)
+Samsung Galaxy A6 (2018) (SM-A600S)
+Samsung Galaxy A6+ (2018) (SM-A605F)
+Samsung Galaxy A6+ (2018) (SM-A605FN)
+Samsung Galaxy A6+ (2018) (SM-A605G)
+Samsung Galaxy A6+ (2018) (SM-A605GN)
+Samsung Galaxy A6+ (2018) (SM-A6050)
+Samsung Galaxy A6+ (2018) (SM-A6058)
+Samsung Galaxy A6+ (2018) (SM-A6059)
+Samsung Galaxy A6+ (2018) (SM-A605X)
+Samsung Galaxy A6+ (2018) (SM-A605XC)
+Samsung Galaxy A6s (2018) (SM-G6200)
+Samsung Galaxy A7 (2018) (SM-A750F)
+Samsung Galaxy A7 (2018) (SM-A750F/DS)
+Samsung Galaxy A7 (2018) (SM-A750FN)
+Samsung Galaxy A7 (2018) (SM-A750FN/DS)
+Samsung Galaxy A7 (2018) (SM-A750G)
+Samsung Galaxy A7 (2018) (SM-A750G/DS)
+Samsung Galaxy A7 (2018) (SM-A750GN)
+Samsung Galaxy A7 (2018) (SM-A750GN/DS)
+Samsung Galaxy A7 (2018) (SM-A750N)
+Samsung Galaxy A7 (2018) (SM-A750C)
+Samsung Galaxy A7 (2018) (SM-A750X)
+Samsung Galaxy A8 (2018) (SM-A530F)
+Samsung Galaxy A8 (2018) (SM-A530F/DS)
+Samsung Galaxy A8 (2018) (SM-A530FN)
+Samsung Galaxy A8 (2018) (SM-A530X)
+Samsung Galaxy A8 (2018) (SM-A530N)
+Samsung Galaxy A8 (2018) (SM-A530S)
+Samsung Galaxy A8 (2018) (SM-A530K)
+Samsung Galaxy A8 (2018) (SM-A530L)
+Samsung Galaxy A8 (2018) (SM-A530W)
+Samsung Galaxy A8 (2018) (SM-A530U)
+Samsung Galaxy A8 (2018) (SM-A530M)
+Samsung Galaxy A8 (2018) (SM-A5300)
+Samsung Galaxy A8 (2018) (SM-A530D)
+Samsung Galaxy A8+ (2018) (SM-A730F)
+Samsung Galaxy A8+ (2018) (SM-A730F/DS)
+Samsung Galaxy A8s (SM-G8870)
+Samsung Galaxy A8s (SM-G887N)
+Samsung Galaxy A8s (SM-G887F)
+Samsung Galaxy A8 Star (SM-G885F)
+Samsung Galaxy A8 Star (SM-G885F/DS)
+Samsung Galaxy A8 Star (SM-G885Y)
+Samsung Galaxy A8 Star (SM-G885S)
+Samsung Galaxy A8 Star (SM-G8850)
+Samsung Galaxy A8 Star (SM-G8850Z)
+Samsung Galaxy A8 Star (SM-G8858)
+Samsung Galaxy A9 (2018) (SM-A920F)
+Samsung Galaxy A9 (2018) (SM-A920F/DS)
+Samsung Galaxy A9 (2018) (SM-A9200)
+Samsung Galaxy A9 (2018) (SM-A920N)
+Samsung Galaxy A9 (2018) (SM-A920X)
+Samsung Galaxy A01 (SM-A015F)
+Samsung Galaxy A01 (SM-A015F/DS)
+Samsung Galaxy A01 (SM-A015G)
+Samsung Galaxy A01 (SM-A015G/DS)
+Samsung Galaxy A01 (SM-A015M)
+Samsung Galaxy A01 (SM-A015M/DS)
+Samsung Galaxy A01 (SM-A015A)
+Samsung Galaxy A01 (SM-A015AZ)
+Samsung Galaxy A01 (SM-A015T)
+Samsung Galaxy A01 (SM-A015T1)
+Samsung Galaxy A01 (SM-A015U)
+Samsung Galaxy A01 (SM-A015U1)
+Samsung Galaxy A01 (SM-A015V)
+Samsung Galaxy A01 (SM-S111DL)
+Samsung Galaxy A01 Core (SM-A013F)
+Samsung Galaxy A01 Core (SM-A013F/DS)
+Samsung Galaxy A01 Core (SM-A013G)
+Samsung Galaxy A01 Core (SM-A013G/DS)
+Samsung Galaxy A01 Core (SM-A013M)
+Samsung Galaxy A01 Core (SM-A013M/DS)
+Samsung Galaxy A02 (SM-A022F)
+Samsung Galaxy A02 (SM-A022F/DS)
+Samsung Galaxy A02 (SM-A022G)
+Samsung Galaxy A02 (SM-A022G/DS)
+Samsung Galaxy A02 (SM-A022M)
+Samsung Galaxy A02 (SM-A022M/DS)
+Samsung Galaxy A02s (SM-A025F)
+Samsung Galaxy A02s (SM-A025F/DS)
+Samsung Galaxy A02s (SM-A025G)
+Samsung Galaxy A02s (SM-A025G/DS)
+Samsung Galaxy A02s (SM-A025G/DSN)
+Samsung Galaxy A02s (SM-A025M)
+Samsung Galaxy A02s (SM-A025M/DS)
+Samsung Galaxy A02s (SM-A025A)
+Samsung Galaxy A02s (SM-A025AZ)
+Samsung Galaxy A02s (SM-A025U)
+Samsung Galaxy A02s (SM-A025U1)
+Samsung Galaxy A02s (SM-A025V)
+Samsung Galaxy A02s (SM-S124DL)
+Samsung Galaxy A2 Core (SM-A260F)
+Samsung Galaxy A2 Core (SM-A260F/DS)
+Samsung Galaxy A2 Core (SM-A260G)
+Samsung Galaxy A2 Core (SM-A260G/DS)
+Samsung Galaxy A03 (SM-A035F)
+Samsung Galaxy A03 (SM-A035F/DS)
+Samsung Galaxy A03 (SM-A035G)
+Samsung Galaxy A03 (SM-A035G/DSN)
+Samsung Galaxy A03 (SM-A035M)
+Samsung Galaxy A03 (SM-A035M/DS)
+Samsung Galaxy A03s (SM-A037F)
+Samsung Galaxy A03s (SM-A037F/DS)
+Samsung Galaxy A03s (SM-A037G)
+Samsung Galaxy A03s (SM-A037G/DSN)
+Samsung Galaxy A03s (SM-A037M)
+Samsung Galaxy A03s (SM-A037M/DS)
+Samsung Galaxy A03s (SM-A037U)
+Samsung Galaxy A03s (SM-A037U1)
+Samsung Galaxy A03s (SM-A037W)
+Samsung Galaxy A03s (SM-S134DL)
+Samsung Galaxy A03s (SM-S135DL)
+Samsung Galaxy A03 Core (SM-A032F)
+Samsung Galaxy A03 Core (SM-A032F/DS)
+Samsung Galaxy A03 Core (SM-A032M)
+Samsung Galaxy A03 Core (SM-A032M/DS)
+Samsung Galaxy A04 (SM-A045F)
+Samsung Galaxy A04 (SM-A045F/DS)
+Samsung Galaxy A04 (SM-A045M)
+Samsung Galaxy A04 (SM-A045M/DS)
+Samsung Galaxy A04s (SM-A047F)
+Samsung Galaxy A04s (SM-A047F/DS)
+Samsung Galaxy A04s (SM-A047F/DSN)
+Samsung Galaxy A04s (SM-A047M)
+Samsung Galaxy A04s (SM-A047M/DS)
+Samsung Galaxy A04e (SM-A042F)
+Samsung Galaxy A04e (SM-A042F/DS)
+Samsung Galaxy A04e (SM-A042M)
+Samsung Galaxy A04e (SM-A042M/DS)
+Samsung Galaxy A05 (SM-A055F)
+Samsung Galaxy A05 (SM-A055F/DS)
+Samsung Galaxy A05 (SM-A055M)
+Samsung Galaxy A05 (SM-A055M/DS)
+Samsung Galaxy A05s (SM-A057F)
+Samsung Galaxy A05s (SM-A057F/DS)
+Samsung Galaxy A05s (SM-A057G)
+Samsung Galaxy A05s (SM-A057G/DSN)
+Samsung Galaxy A05s (SM-A057M)
+Samsung Galaxy A05s (SM-A057M/DS)
+Samsung Galaxy A06 (SM-A065F)
+Samsung Galaxy A06 (SM-A065F/DS)
+Samsung Galaxy A06 (SM-A065M)
+Samsung Galaxy A06 (SM-A065M/DS)
+Samsung Galaxy A06 5G (SM-A066B)
+Samsung Galaxy A06 5G (SM-A066B/DS)
+Samsung Galaxy A06 5G (SM-A066E)
+Samsung Galaxy A06 5G (SM-A066E/DS)
+Samsung Galaxy A07 4G (SM-A075F)
+Samsung Galaxy A07 4G (SM-A075FZ)
+Samsung Galaxy A07 4G (SM-A075M)
+Samsung Galaxy A07 4G (SM-A075MZ)
+Samsung Galaxy A07 4G (SM-A075N)
+Samsung Galaxy A07 5G (SM-A076B)
+Samsung Galaxy A07 5G (SM-A076B/DS)
+Samsung Galaxy A07 5G (SM-A076E)
+Samsung Galaxy A07 5G (SM-A076E/DS)
+Samsung Galaxy A07s (SM-A077F)
+Samsung Galaxy A07s (SM-A077F/DS)
+Samsung Galaxy A07s (SM-A077M)
+Samsung Galaxy A07s (SM-A077M/DS)
+Samsung Galaxy A08 4G (SM-A085F)
+Samsung Galaxy A08 4G (SM-A085F/DS)
+Samsung Galaxy A08 4G (SM-A085M)
+Samsung Galaxy A08 4G (SM-A085M/DS)
+Samsung Galaxy A10 (SM-A105F)
+Samsung Galaxy A10 (SM-A105F/DS)
+Samsung Galaxy A10 (SM-A105FN)
+Samsung Galaxy A10 (SM-A105FN/DS)
+Samsung Galaxy A10 (SM-A105G)
+Samsung Galaxy A10 (SM-A105G/DS)
+Samsung Galaxy A10 (SM-A105M)
+Samsung Galaxy A10 (SM-A105N)
+Samsung Galaxy A10 (SM-A105W)
+Samsung Galaxy A10e (SM-A102U)
+Samsung Galaxy A10e (SM-A102U1)
+Samsung Galaxy A10e (SM-S102DL)
+Samsung Galaxy A10e (SM-A102W)
+Samsung Galaxy A10e (SM-A102N)
+Samsung Galaxy A10s (SM-A107F)
+Samsung Galaxy A10s (SM-A107F/DS)
+Samsung Galaxy A10s (SM-A107M)
+Samsung Galaxy A10s (SM-A107M/DS)
+Samsung Galaxy A11 (SM-A115F)
+Samsung Galaxy A11 (SM-A115F/DS)
+Samsung Galaxy A11 (SM-A115F/DSN)
+Samsung Galaxy A11 (SM-A115M)
+Samsung Galaxy A11 (SM-A115M/DS)
+Samsung Galaxy A11 (SM-A115U)
+Samsung Galaxy A11 (SM-A115U1)
+Samsung Galaxy A11 (SM-A115A)
+Samsung Galaxy A11 (SM-A115AP)
+Samsung Galaxy A11 (SM-A115AZ)
+Samsung Galaxy A11 (SM-A115W)
+Samsung Galaxy A11 (SM-S115DL)
+Samsung Galaxy A12 (SM-A125F)
+Samsung Galaxy A12 (SM-A125F/DS)
+Samsung Galaxy A12 (SM-A125F/DSN)
+Samsung Galaxy A12 (SM-A125M)
+Samsung Galaxy A12 (SM-A125M/DS)
+Samsung Galaxy A12 (SM-A125M/DSN)
+Samsung Galaxy A12 (SM-A125N)
+Samsung Galaxy A12 (SM-A125U)
+Samsung Galaxy A12 (SM-A125U1)
+Samsung Galaxy A12 (SM-A125W)
+Samsung Galaxy A12 (SM-S127DL)
+Samsung Galaxy A12 Nacho (SM-A127F)
+Samsung Galaxy A12 Nacho (SM-A127F/DS)
+Samsung Galaxy A12 Nacho (SM-A127F/DSN)
+Samsung Galaxy A12 Nacho (SM-A127M)
+Samsung Galaxy A12 Nacho (SM-A127U)
+Samsung Galaxy A12 Nacho (SM-A127M/DS)
+Samsung Galaxy A13 (SM-A135F)
+Samsung Galaxy A13 (SM-A135F/DS)
+Samsung Galaxy A13 (SM-A135F/DSN)
+Samsung Galaxy A13 (SM-A135M)
+Samsung Galaxy A13 (SM-A135U)
+Samsung Galaxy A13 (SM-A135U1)
+Samsung Galaxy A13 (SM-A135N)
+Samsung Galaxy A13 New Edition (SM-A137F)
+Samsung Galaxy A13 New Edition (SM-A137F/DS)
+Samsung Galaxy A13 New Edition (SM-A137F/DSN)
+Samsung Galaxy A13 5G (SM-A136B)
+Samsung Galaxy A13 5G (SM-A136B/DSN)
+Samsung Galaxy A13 5G (SM-A136M)
+Samsung Galaxy A13 5G (SM-A136M/DS)
+Samsung Galaxy A13 5G (SM-A136U)
+Samsung Galaxy A13 5G (SM-A136U1)
+Samsung Galaxy A13 5G (SM-A136W)
+Samsung Galaxy A13 5G (SM-A136S)
+Samsung Galaxy A13 5G (SM-S136DL)
+Samsung Galaxy A14 (SM-A145F)
+Samsung Galaxy A14 (SM-A145F/DS)
+Samsung Galaxy A14 (SM-A145F/DSN)
+Samsung Galaxy A14 (SM-A145FB)
+Samsung Galaxy A14 (SM-A145M)
+Samsung Galaxy A14 (SM-A145M/DS)
+Samsung Galaxy A14 (SM-A145MB)
+Samsung Galaxy A14 (SM-A145MB/DS)
+Samsung Galaxy A14 (SM-A145P)
+Samsung Galaxy A14 (SM-A145P/DS)
+Samsung Galaxy A14 (SM-A145R)
+Samsung Galaxy A14 (SM-A145R/DSN)
+Samsung Galaxy A14 5G (SM-A146B)
+Samsung Galaxy A14 5G (SM-A146B/DS)
+Samsung Galaxy A14 5G (SM-A146M)
+Samsung Galaxy A14 5G (SM-A146M/DS)
+Samsung Galaxy A14 5G (SM-A146P)
+Samsung Galaxy A14 5G (SM-A146P/DS)
+Samsung Galaxy A14 5G (SM-A146P/N)
+Samsung Galaxy A14 5G (SM-A146P/DSN)
+Samsung Galaxy A14 5G (SM-A146U)
+Samsung Galaxy A14 5G (SM-A146U1)
+Samsung Galaxy A14 5G (SM-A146U1/DS)
+Samsung Galaxy A14 5G (SM-A146W)
+Samsung Galaxy A14 5G (SM-S146VL)
+Samsung Galaxy A15 (SM-A155F)
+Samsung Galaxy A15 (SM-A155F/DS)
+Samsung Galaxy A15 (SM-A155F/N)
+Samsung Galaxy A15 (SM-A155F/DSN)
+Samsung Galaxy A15 (SM-A155M)
+Samsung Galaxy A15 (SM-A155M/DS)
+Samsung Galaxy A15 (SM-A155M/N)
+Samsung Galaxy A15 (SM-A155M/DSN)
+Samsung Galaxy A15 (SM-A155N)
+Samsung Galaxy A15 (SM-A155P)
+Samsung Galaxy A15 (SM-A155R)
+Samsung Galaxy A15 5G (SM-A156B)
+Samsung Galaxy A15 5G (SM-A156B/DS)
+Samsung Galaxy A15 5G (SM-A156B/DSN)
+Samsung Galaxy A15 5G (SM-A156E)
+Samsung Galaxy A15 5G (SM-A156E/DS)
+Samsung Galaxy A15 5G (SM-A156E/DSN)
+Samsung Galaxy A15 5G (SM-A156M)
+Samsung Galaxy A15 5G (SM-A156M/DSN)
+Samsung Galaxy A15 5G (SM-A156M/N)
+Samsung Galaxy A15 5G (SM-A156U)
+Samsung Galaxy A15 5G (SM-A156U1)
+Samsung Galaxy A15 5G (SM-A156U1/DS)
+Samsung Galaxy A15 5G (SM-A156W)
+Samsung Galaxy A15 5G (SM-A1560)
+Samsung Galaxy A15 5G (SM-S156V)
+Samsung Galaxy A16 (SM-A165F)
+Samsung Galaxy A16 (SM-A165F/DS)
+Samsung Galaxy A16 (SM-A165F/DSB)
+Samsung Galaxy A16 (SM-A165F/DSN)
+Samsung Galaxy A16 (SM-A165M)
+Samsung Galaxy A16 (SM-A165M/DS)
+Samsung Galaxy A16 (SM-A165M/DSN)
+Samsung Galaxy A16 (SM-A165N)
+Samsung Galaxy A16 5G (SM-A166B)
+Samsung Galaxy A16 5G (SM-A166B/DS)
+Samsung Galaxy A16 5G (SM-A166P)
+Samsung Galaxy A16 5G (SM-A166P/DS)
+Samsung Galaxy A16 5G (SM-A166E)
+Samsung Galaxy A16 5G (SM-A166E/DS)
+Samsung Galaxy A16 5G (SM-A1660)
+Samsung Galaxy A16 5G (SM-A166M)
+Samsung Galaxy A16 5G (SM-A166M/DS)
+Samsung Galaxy A16 5G (SM-A166U)
+Samsung Galaxy A16 5G (SM-A166U1)
+Samsung Galaxy A16 5G (SM-A166V)
+Samsung Galaxy A16 5G (SM-A166W)
+Samsung Galaxy A17 4G (SM-A175F)
+Samsung Galaxy A17 4G (SM-A175F/DS)
+Samsung Galaxy A17 4G (SM-A175F/DSB)
+Samsung Galaxy A17 4G (SM-A175M)
+Samsung Galaxy A17 4G (SM-A175M/DS)
+Samsung Galaxy A17 5G (SM-A176B)
+Samsung Galaxy A17 5G (SM-A176B/DS)
+Samsung Galaxy A17 5G (SM-A176U)
+Samsung Galaxy A17 5G (SM-A176U1)
+Samsung Galaxy A17 5G (SM-A176W)
+Samsung Galaxy A17 5G (SM-A176A)
+Samsung Galaxy A17 5G (SM-A176V)
+Samsung Galaxy A17 5G (SM-A176N)
+Samsung Galaxy A18 4G (SM-A185F)
+Samsung Galaxy A18 4G (SM-A185F/DS)
+Samsung Galaxy A18 4G (SM-A185M)
+Samsung Galaxy A18 4G (SM-A185M/DS)
+Samsung Galaxy A18 4G (SM-A185F/DSB)
+Samsung Galaxy A18 4G (SM-A185G)
+Samsung Galaxy A18 4G (SM-A185G/DS)
+Samsung Galaxy A20 (SM-A205F)
+Samsung Galaxy A20 (SM-A205F/DS)
+Samsung Galaxy A20 (SM-A205FN)
+Samsung Galaxy A20 (SM-A205FN/DS)
+Samsung Galaxy A20 (SM-A205FD)
+Samsung Galaxy A20 (SM-A205W)
+Samsung Galaxy A20 (SM-A205U)
+Samsung Galaxy A20 (SM-A205U1)
+Samsung Galaxy A20 (SM-A205V)
+Samsung Galaxy A20 (SM-A205T)
+Samsung Galaxy A20 (SM-A205T1)
+Samsung Galaxy A20 (SM-A205P)
+Samsung Galaxy A20 (SM-S205DL)
+Samsung Galaxy A20 (SM-A205G)
+Samsung Galaxy A20 (SM-A205G/DS)
+Samsung Galaxy A20 (SM-A205GN)
+Samsung Galaxy A20 (SM-A205GN/DS)
+Samsung Galaxy A20 (SM-A205YN)
+Samsung Galaxy A20 (SM-A205K)
+Samsung Galaxy A20 (SM-A205L)
+Samsung Galaxy A20e (SM-A202F)
+Samsung Galaxy A20e (SM-A202F/DS)
+Samsung Galaxy A20e (SM-A202N)
+Samsung Galaxy A20s (SM-A207F)
+Samsung Galaxy A20s (SM-A207F/DS)
+Samsung Galaxy A20s (SM-A207FN)
+Samsung Galaxy A20s (SM-A207FN/DS)
+Samsung Galaxy A20s (SM-A207M)
+Samsung Galaxy A20s (SM-A207M/DS)
+Samsung Galaxy A20s (SM-A2070)
+Samsung Galaxy A20s (SM-A207N)
+Samsung Galaxy A20s (SM-A207W)
+Samsung Galaxy A20s (SM-A207U)
+Samsung Galaxy A20s (SM-A207U1)
+Samsung Galaxy A20s (SM-A207V)
+Samsung Galaxy A20s (SM-A207G)
+Samsung Galaxy A20s (SM-A207G/DS)
+Samsung Galaxy A20s (SM-A207GN)
+Samsung Galaxy A20s (SM-A207GN/DS)
+Samsung Galaxy A20s (SM-A207YN)
+Samsung Galaxy A20s (SM-A207XU)
+Samsung Galaxy A20s (SM-A207B)
+Samsung Galaxy A21 (SM-A215F)
+Samsung Galaxy A21 (SM-A215F/DS)
+Samsung Galaxy A21 (SM-A215F/DSN)
+Samsung Galaxy A21 (SM-A215G)
+Samsung Galaxy A21 (SM-A215G/DS)
+Samsung Galaxy A21 (SM-A215M)
+Samsung Galaxy A21 (SM-A215M/DS)
+Samsung Galaxy A21 (SM-A215N)
+Samsung Galaxy A21 (SM-A215B)
+Samsung Galaxy A21 (SM-A215U)
+Samsung Galaxy A21 (SM-A215U1)
+Samsung Galaxy A21 (SM-A215W)
+Samsung Galaxy A21 (SM-S215DL)
+Samsung Galaxy A21 Simple (SCV49)
+Samsung Galaxy A21s (SM-A217F)
+Samsung Galaxy A21s (SM-A217F/DS)
+Samsung Galaxy A21s (SM-A217F/DSN)
+Samsung Galaxy A21s (SM-A217M)
+Samsung Galaxy A21s (SM-A217M/DS)
+Samsung Galaxy A21s (SM-A217N)
+Samsung Galaxy A22 (SM-A225F)
+Samsung Galaxy A22 (SM-A225F/DS)
+Samsung Galaxy A22 (SM-A225M)
+Samsung Galaxy A22 (SM-A225M/DS)
+Samsung Galaxy A22 5G (SM-A226B)
+Samsung Galaxy A22 5G (SM-A226B/DS)
+Samsung Galaxy A22 5G (SM-A226B/DSN)
+Samsung Galaxy A22 5G (SM-A226U)
+Samsung Galaxy A22 5G (SM-A226U1)
+Samsung Galaxy A22 5G (SM-A226W)
+Samsung Galaxy A22 5G (SM-A2260)
+Samsung Galaxy A22 5G (SM-A226BR)
+Samsung Galaxy A22 5G (SM-A226BR/N)
+Samsung Galaxy A22 5G (SM-A226L)
+Samsung Galaxy A22 5G (SM-A226M)
+Samsung Galaxy A22 5G (SC-56B)
+Samsung Galaxy A23 (SM-A235F)
+Samsung Galaxy A23 (SM-A235F/DS)
+Samsung Galaxy A23 (SM-A235F/DSN)
+Samsung Galaxy A23 (SM-A235M)
+Samsung Galaxy A23 (SM-A235M/DS)
+Samsung Galaxy A23 (SM-A235N)
+Samsung Galaxy A23 (SM-A235B)
+Samsung Galaxy A23 5G (SM-A236B)
+Samsung Galaxy A23 5G (SM-A236B/DS)
+Samsung Galaxy A23 5G (SM-A236B/DSN)
+Samsung Galaxy A23 5G (SM-A236E)
+Samsung Galaxy A23 5G (SM-A236E/DS)
+Samsung Galaxy A23 5G (SM-A236E/DSN)
+Samsung Galaxy A23 5G (SM-A236M)
+Samsung Galaxy A23 5G (SM-A236A)
+Samsung Galaxy A23 5G (SM-A2360)
+Samsung Galaxy A23 5G (SM-A236N)
+Samsung Galaxy A23 5G (SM-A236U)
+Samsung Galaxy A23 5G (SM-A236U1)
+Samsung Galaxy A23 5G (SM-A236V)
+Samsung Galaxy A23 5G (SM-A236W)
+Samsung Galaxy A23 5G (SM-S236DL)
+Samsung Galaxy A23 5G (SM-S237VL)
+Samsung Galaxy A23 5G (SC-56C)
+Samsung Galaxy A23 5G (SCG18)
+Samsung Galaxy A24 (SM-A245F)
+Samsung Galaxy A24 (SM-A245F/DS)
+Samsung Galaxy A24 (SM-A245F/DSN)
+Samsung Galaxy A24 (SM-A245M)
+Samsung Galaxy A24 (SM-A245M/DS)
+Samsung Galaxy A24 (SM-A245M/DSM)
+Samsung Galaxy A24 (SM-A245N)
+Samsung Galaxy A25 5G (SM-A256B)
+Samsung Galaxy A25 5G (SM-A256B/DS)
+Samsung Galaxy A25 5G (SM-A256B/DSN)
+Samsung Galaxy A25 5G (SM-A256E)
+Samsung Galaxy A25 5G (SM-A256E/DS)
+Samsung Galaxy A25 5G (SM-A256E/DSN)
+Samsung Galaxy A25 5G (SM-A256M)
+Samsung Galaxy A25 5G (SM-A256M/DSN)
+Samsung Galaxy A25 5G (SM-A256U)
+Samsung Galaxy A25 5G (SM-A256U1)
+Samsung Galaxy A25 5G (SM-A256W)
+Samsung Galaxy A25 5G (SM-A256N)
+Samsung Galaxy A25 5G (SM-A2560)
+Samsung Galaxy A25 5G (SC-53F)
+Samsung Galaxy A25 5G (SCG33)
+Samsung Galaxy A25 5G (SM-A253Z)
+Samsung Galaxy A25 5G (SM-A253Q)
+Samsung Galaxy A26 5G (SM-A266B)
+Samsung Galaxy A26 5G (SM-A266B/DS)
+Samsung Galaxy A26 5G (SM-A266E)
+Samsung Galaxy A26 5G (SM-A266E/DS)
+Samsung Galaxy A26 5G (SM-A266E/DSN)
+Samsung Galaxy A26 5G (SM-A266U)
+Samsung Galaxy A26 5G (SM-A266U1)
+Samsung Galaxy A26 5G (SM-A266W)
+Samsung Galaxy A26 5G (SM-A2660)
+Samsung Galaxy A26 5G (SM-A266M)
+Samsung Galaxy A26 5G (SM-A266N)
+Samsung Galaxy A26 5G (SM-A266P)
+Samsung Galaxy A26 5G (SM-A266P/N)
+Samsung Galaxy A26 5G (SM-A266P/DSN)
+Samsung Galaxy A26 5G (SM-S266V)
+Samsung Galaxy A26 5G (SM-A266J)
+Samsung Galaxy A27 5G (SM-A276B)
+Samsung Galaxy A27 5G (SM-A276B/DS)
+Samsung Galaxy A27 5G (SM-A276B/DSN)
+Samsung Galaxy A27 5G (SM-A276E)
+Samsung Galaxy A27 5G (SM-A276E/DS)
+Samsung Galaxy A27 5G (SM-A276E/DSN)
+Samsung Galaxy A27 5G (SM-A276U)
+Samsung Galaxy A27 5G (SM-A276U1)
+Samsung Galaxy A27 5G (SM-A276W)
+Samsung Galaxy A27 5G (SM-A276M)
+Samsung Galaxy A27 5G (SM-A2760)
+Samsung Galaxy A27 5G (SM-A276N)
+Samsung Galaxy A30 (SM-A305F)
+Samsung Galaxy A30 (SM-A305F/DS)
+Samsung Galaxy A30 (SM-A305FN)
+Samsung Galaxy A30 (SM-A305FN/DS)
+Samsung Galaxy A30 (SM-A305G)
+Samsung Galaxy A30 (SM-A305G/DS)
+Samsung Galaxy A30 (SM-A305T)
+Samsung Galaxy A30 (SM-A305T/DS)
+Samsung Galaxy A30 (SM-A305GN)
+Samsung Galaxy A30 (SM-A305GN/DS)
+Samsung Galaxy A30 (SM-A305YN)
+Samsung Galaxy A30 (SM-A305N)
+Samsung Galaxy A30 (SCV43)
+Samsung Galaxy A30s (SM-A307F)
+Samsung Galaxy A30s (SM-A307F/DS)
+Samsung Galaxy A30s (SM-A307FN)
+Samsung Galaxy A30s (SM-A307FN/DS)
+Samsung Galaxy A30s (SM-A307G)
+Samsung Galaxy A30s (SM-A307GN)
+Samsung Galaxy A30s (SM-A307GN/DS)
+Samsung Galaxy A30s (SM-A307GT)
+Samsung Galaxy A30s (SM-A307YN)
+Samsung Galaxy A31 (SM-A315F)
+Samsung Galaxy A31 (SM-A315F/DS)
+Samsung Galaxy A31 (SM-A315G)
+Samsung Galaxy A31 (SM-A315G/DS)
+Samsung Galaxy A31 (SM-A315G/DSL)
+Samsung Galaxy A31 (SM-A315G/L)
+Samsung Galaxy A31 (SM-A315N)
+Samsung Galaxy A32 (SM-A325F)
+Samsung Galaxy A32 (SM-A325F/DS)
+Samsung Galaxy A32 (SM-A325M)
+Samsung Galaxy A32 (SM-A325M/DS)
+Samsung Galaxy A32 (SM-A325N)
+Samsung Galaxy A32 5G (SM-A326B)
+Samsung Galaxy A32 5G (SM-A326B/DS)
+Samsung Galaxy A32 5G (SM-A326BR)
+Samsung Galaxy A32 5G (SM-A326BR/DS)
+Samsung Galaxy A32 5G (SM-A326U)
+Samsung Galaxy A32 5G (SM-A326U1)
+Samsung Galaxy A32 5G (SM-S326DL)
+Samsung Galaxy A32 5G (SM-A326W)
+Samsung Galaxy A32 5G (SCG08)
+Samsung Galaxy A33 5G (SM-A336B)
+Samsung Galaxy A33 5G (SM-A336B/DS)
+Samsung Galaxy A33 5G (SM-A336B/DSN)
+Samsung Galaxy A33 5G (SM-A336E)
+Samsung Galaxy A33 5G (SM-A336E/DS)
+Samsung Galaxy A33 5G (SM-A336E/DSN)
+Samsung Galaxy A33 5G (SM-A336M)
+Samsung Galaxy A33 5G (SM-A336M/DS)
+Samsung Galaxy A33 5G (SM-A336M/DSN)
+Samsung Galaxy A33 5G (SM-A3360)
+Samsung Galaxy A33 5G (SM-A3360/DSN)
+Samsung Galaxy A33 5G (SM-A336N)
+Samsung Galaxy A33 5G Enterprise Edition (SM-A336B)
+Samsung Galaxy A34 5G (SM-A346B)
+Samsung Galaxy A34 5G (SM-A346B/DS)
+Samsung Galaxy A34 5G (SM-A346B/DSN)
+Samsung Galaxy A34 5G (SM-A346E)
+Samsung Galaxy A34 5G (SM-A346E/DS)
+Samsung Galaxy A34 5G (SM-A346E/DSN)
+Samsung Galaxy A34 5G (SM-A346M)
+Samsung Galaxy A34 5G (SM-A346M/N)
+Samsung Galaxy A34 5G (SM-A346M/DSN)
+Samsung Galaxy A34 5G (SM-A346N)
+Samsung Galaxy A34 5G (SM-A3460)
+Samsung Galaxy A35 5G (SM-A356B)
+Samsung Galaxy A35 5G (SM-A356B/DS)
+Samsung Galaxy A35 5G (SM-A356E)
+Samsung Galaxy A35 5G (SM-A356E/DS)
+Samsung Galaxy A35 5G (SM-A356U)
+Samsung Galaxy A35 5G (SM-A356U1)
+Samsung Galaxy A35 5G (SM-A356W)
+Samsung Galaxy A35 5G (SM-A356N)
+Samsung Galaxy A35 5G (SM-A3560)
+Samsung Galaxy A36 5G (SM-A366B)
+Samsung Galaxy A36 5G (SM-A366B/DS)
+Samsung Galaxy A36 5G Enterprise Edition (SM-A366B/DS)
+Samsung Galaxy A36 5G (SM-A366E)
+Samsung Galaxy A36 5G (SM-A366E/DS)
+Samsung Galaxy A36 5G (SM-A366U1)
+Samsung Galaxy A36 5G (SM-A366U)
+Samsung Galaxy A36 5G (SM-A366W)
+Samsung Galaxy A36 5G (SM-A366N)
+Samsung Galaxy A36 5G (SM-A366Q)
+Samsung Galaxy A36 5G (SC-54F)
+Samsung Galaxy A36 5G (SM-A3660)
+Samsung Galaxy A37 5G (SM-A376B)
+Samsung Galaxy A37 5G (SM-A376B/DS)
+Samsung Galaxy A37 5G (SM-A376E)
+Samsung Galaxy A37 5G (SM-A376E/DS)
+Samsung Galaxy A37 5G (SM-A376U)
+Samsung Galaxy A37 5G (SM-A376U1)
+Samsung Galaxy A37 5G (SM-A376W)
+Samsung Galaxy A37 5G (SM-A3760)
+Samsung Galaxy A37 5G (SM-A376N)
+Samsung Galaxy A40 (SM-A405F)
+Samsung Galaxy A40 (SM-A405F/DS)
+Samsung Galaxy A40 (SM-A405FN)
+Samsung Galaxy A40 (SM-A405FN/DS)
+Samsung Galaxy A40 (SM-A405FM)
+Samsung Galaxy A40 (SM-A405FM/DS)
+Samsung Galaxy A40 (SM-A405S)
+Samsung Galaxy A40s (SM-A3050)
+Samsung Galaxy A40s (SM-A3050/DS)
+Samsung Galaxy A40s (SM-A3051)
+Samsung Galaxy A40s (SM-A3058)
+Samsung Galaxy A40s (SM-A3058/DS)
+Samsung Galaxy A41 (SM-A415F)
+Samsung Galaxy A41 (SM-A415F/DS)
+Samsung Galaxy A41 (SM-A415F/DSN)
+Samsung Galaxy A41 (SM-A415F/DSM)
+Samsung Galaxy A41 (SC-41A)
+Samsung Galaxy A41 (SCV48)
+Samsung Galaxy A42 5G (SM-A426B)
+Samsung Galaxy A42 5G (SM-A426B/DS)
+Samsung Galaxy A42 5G (SM-A426U)
+Samsung Galaxy A42 5G (SM-A426U1)
+Samsung Galaxy A42 5G (SM-A426N)
+Samsung Galaxy A42 5G (SM-A4260)
+Samsung Galaxy A42 5G (SM-S426DL)
+Samsung Galaxy A50 (SM-A505F)
+Samsung Galaxy A50 (SM-A505F/DS)
+Samsung Galaxy A50 (SM-A505FN)
+Samsung Galaxy A50 (SM-A505FN/DS)
+Samsung Galaxy A50 (SM-A505FM)
+Samsung Galaxy A50 (SM-A505FM/DS)
+Samsung Galaxy A50 (SM-A505GN)
+Samsung Galaxy A50 (SM-A505GN/DS)
+Samsung Galaxy A50 (SM-A505G)
+Samsung Galaxy A50 (SM-A505G/DS)
+Samsung Galaxy A50 (SM-A505GT)
+Samsung Galaxy A50 (SM-A505GT/DS)
+Samsung Galaxy A50 (SM-A505YN)
+Samsung Galaxy A50 (SM-A505W)
+Samsung Galaxy A50 (SM-A505U)
+Samsung Galaxy A50 (SM-A505U1)
+Samsung Galaxy A50 (SM-A505N)
+Samsung Galaxy A50 (SM-A505X)
+Samsung Galaxy A50 (SM-S506DL)
+Samsung Galaxy A50s (SM-A507F)
+Samsung Galaxy A50s (SM-A507FN)
+Samsung Galaxy A50s (SM-A5070)
+Samsung Galaxy A51 (SM-A515F)
+Samsung Galaxy A51 (SM-A515F/DS)
+Samsung Galaxy A51 (SM-A515F/DSN)
+Samsung Galaxy A51 (SM-A515F/DST)
+Samsung Galaxy A51 (SM-A515F/DSM)
+Samsung Galaxy A51 (SM-A515F/N)
+Samsung Galaxy A51 (SM-A515U)
+Samsung Galaxy A51 (SM-A515U1)
+Samsung Galaxy A51 (SM-A515W)
+Samsung Galaxy A51 (SM-A515X)
+Samsung Galaxy A51 (SM-S515DL)
+Samsung Galaxy A51 5G (SM-A516B)
+Samsung Galaxy A51 5G (SM-A516B/DS)
+Samsung Galaxy A51 5G (SM-A516F)
+Samsung Galaxy A51 5G (SM-A516F/DSN)
+Samsung Galaxy A51 5G (SM-A516N)
+Samsung Galaxy A51 5G (SM-A516U)
+Samsung Galaxy A51 5G (SM-A516U1)
+Samsung Galaxy A51 5G (SM-A5160)
+Samsung Galaxy A51 5G (SC-54A)
+Samsung Galaxy A51 5G (SCG07)
+Samsung Galaxy A51 5G UW (SM-A516V)
+Samsung Galaxy A52 (SM-A525F)
+Samsung Galaxy A52 (SM-A525F/DS)
+Samsung Galaxy A52 (SM-A525M)
+Samsung Galaxy A52 (SM-A525M/DS)
+Samsung Galaxy A52 5G (SM-A526B)
+Samsung Galaxy A52 5G (SM-A526B/DS)
+Samsung Galaxy A52 5G (SM-A5260)
+Samsung Galaxy A52 5G (SM-A526U)
+Samsung Galaxy A52 5G (SM-A526U1)
+Samsung Galaxy A52 5G (SM-A526W)
+Samsung Galaxy A52 5G (SM-A526N)
+Samsung Galaxy A52 5G (SM-A526D)
+Samsung Galaxy A52s 5G (SM-A528B)
+Samsung Galaxy A52s 5G (SM-A528B/DS)
+Samsung Galaxy A52s 5G (SM-A528N)
+Samsung Galaxy A53 5G (SM-A536B)
+Samsung Galaxy A53 5G (SM-A536B/DS)
+Samsung Galaxy A53 5G (SM-A536E)
+Samsung Galaxy A53 5G (SM-A536E/DS)
+Samsung Galaxy A53 5G (SM-A5360)
+Samsung Galaxy A53 5G (SM-A536N)
+Samsung Galaxy A53 5G (SM-A536U)
+Samsung Galaxy A53 5G (SM-A536U1)
+Samsung Galaxy A53 5G (SM-A536V)
+Samsung Galaxy A53 5G (SM-A536W)
+Samsung Galaxy A53 5G (SM-S536DL)
+Samsung Galaxy A53 5G (SCG15)
+Samsung Galaxy A53 5G (SC-53C)
+Samsung Galaxy A54 5G (SM-A546B)
+Samsung Galaxy A54 5G (SM-A546B/DS)
+Samsung Galaxy A54 5G (SM-A546E)
+Samsung Galaxy A54 5G (SM-A546E/DS)
+Samsung Galaxy A54 5G (SM-A546M)
+Samsung Galaxy A54 5G (SM-A546M/DS)
+Samsung Galaxy A54 5G (SM-A546U)
+Samsung Galaxy A54 5G (SM-A546U1)
+Samsung Galaxy A54 5G (SM-A546V)
+Samsung Galaxy A54 5G (SM-A546W)
+Samsung Galaxy A54 5G (SM-A5460)
+Samsung Galaxy A54 5G (SM-A546N)
+Samsung Galaxy A54 5G (SC-53D)
+Samsung Galaxy A54 5G (SCG21)
+Samsung Galaxy A55 5G (SM-A556B)
+Samsung Galaxy A55 5G (SM-A556B/DS)
+Samsung Galaxy A55 5G (SM-A556B/DSN)
+Samsung Galaxy A55 5G (SM-A556E)
+Samsung Galaxy A55 5G (SM-A556E/DS)
+Samsung Galaxy A55 5G (SM-A556E/DSN)
+Samsung Galaxy A55 5G (SM-A5560)
+Samsung Galaxy A55 5G (SM-A556N)
+Samsung Galaxy A55 5G (SM-A556U)
+Samsung Galaxy A55 5G (SM-A556U1)
+Samsung Galaxy A55 5G (SM-A556W)
+Samsung Galaxy A55 5G (SM-A556V)
+Samsung Galaxy A55 5G (SM-A556M)
+Samsung Galaxy A55 5G (SM-A556M/DS)
+Samsung Galaxy A55 5G (SM-A556M/DSN)
+Samsung Galaxy A55 5G (SC-53E)
+Samsung Galaxy A55 5G (SCG27)
+Samsung Galaxy A56 5G (SM-A566U)
+Samsung Galaxy A56 5G (SM-A566U1)
+Samsung Galaxy A56 5G (SM-A566V)
+Samsung Galaxy A56 5G (SM-A566W)
+Samsung Galaxy A56 5G (SM-A566B)
+Samsung Galaxy A56 5G (SM-A566B/DS)
+Samsung Galaxy A56 5G (SM-A566E)
+Samsung Galaxy A56 5G (SM-A566E/DS)
+Samsung Galaxy A56 5G (SM-A566M)
+Samsung Galaxy A56 5G (SM-A5660)
+Samsung Galaxy A56 5G (SM-A566N)
+Samsung Galaxy A56 5G (SM-A566F)
+Samsung Galaxy A56 5G (SM-A566F/DS)
+Samsung Galaxy A56 5G (SM-A566P)
+Samsung Galaxy A57 5G (SM-A576B)
+Samsung Galaxy A57 5G (SM-A576B/DS)
+Samsung Galaxy A57 5G (SM-A576U)
+Samsung Galaxy A57 5G (SM-A576U1)
+Samsung Galaxy A57 5G (SM-A576W)
+Samsung Galaxy A57 5G (SM-A576Q)
+Samsung Galaxy A57 5G (SM-A5760)
+Samsung Galaxy A57 5G (SM-A576Z)
+Samsung Galaxy A57 5G (SM-A576N)
+Samsung Galaxy A57 5G (SM-A576C)
+Samsung Galaxy A57 5G (SM-A576E)
+Samsung Galaxy A57 5G (SM-A576E/DS)
+Samsung Galaxy A57 5G (SM-A576F)
+Samsung Galaxy A60 (SM-A6060)
+Samsung Galaxy A60 (SM-A6060/DS)
+Samsung Galaxy A60 (SM-A606F)
+Samsung Galaxy A60 (SM-A606F/DS)
+Samsung Galaxy A60 (SM-A606Y)
+Samsung Galaxy A60 (SM-A606Y/DS)
+Samsung Galaxy A70 (SM-A705FN)
+Samsung Galaxy A70 (SM-A705FN/DS)
+Samsung Galaxy A70 (SM-A705F)
+Samsung Galaxy A70 (SM-A705F/DS)
+Samsung Galaxy A70 (SM-A705GM)
+Samsung Galaxy A70 (SM-A705GM/DS)
+Samsung Galaxy A70 (SM-A705MN)
+Samsung Galaxy A70 (SM-A705MN/DS)
+Samsung Galaxy A70 (SM-A705YN)
+Samsung Galaxy A70 (SM-A705W)
+Samsung Galaxy A70 (SM-A7050)
+Samsung Galaxy A70 (SM-A705U)
+Samsung Galaxy A70 (SM-A705X)
+Samsung Galaxy A70 (SM-A705N)
+Samsung Galaxy A70s (SM-A707F)
+Samsung Galaxy A70s (SM-A707F/DS)
+Samsung Galaxy A70s (SM-A707F/DSM)
+Samsung Galaxy A70s (SM-A7070)
+Samsung Galaxy A70s (SM-A707FN/DS)
+Samsung Galaxy A70s (SM-A707GM/DS)
+Samsung Galaxy A70s (SM-A707MN/DS)
+Samsung Galaxy A71 (SM-A715F)
+Samsung Galaxy A71 (SM-A715F/DS)
+Samsung Galaxy A71 (SM-A715F/DSN)
+Samsung Galaxy A71 (SM-A715F/DSM)
+Samsung Galaxy A71 (SM-A715W)
+Samsung Galaxy A71 (SM-A715X)
+Samsung Galaxy A71 5G (SM-A716B)
+Samsung Galaxy A71 5G (SM-A716B/DS)
+Samsung Galaxy A71 5G (SM-A7160)
+Samsung Galaxy A71 5G (SM-A716U)
+Samsung Galaxy A71 5G (SM-A716U1)
+Samsung Galaxy A71 5G (SM-A716W)
+Samsung Galaxy A71 5G UW (SM-A716V)
+Samsung Galaxy A72 (SM-A725F)
+Samsung Galaxy A72 (SM-A725F/DS)
+Samsung Galaxy A72 (SM-A725M)
+Samsung Galaxy A72 (SM-A725M/DS)
+Samsung Galaxy A72 5G (SM-A726B)
+Samsung Galaxy A72 5G (SM-A726B/DS)
+Samsung Galaxy A73 5G (SM-A736B)
+Samsung Galaxy A73 5G (SM-A736B/DS)
+Samsung Galaxy A80 (SM-A805F)
+Samsung Galaxy A80 (SM-A805F/DS)
+Samsung Galaxy A80 (SM-A805F/DSM)
+Samsung Galaxy A80 (SM-A8050)
+Samsung Galaxy A80 (SM-A805N)
+Samsung Galaxy A80 (SM-A805X)
+Samsung Galaxy A80 (SM-A805XC)
+Samsung Galaxy A80 Blackpink Edition (SM-A805F/DS)
+Samsung Galaxy A90 5G (SM-A908B)
+Samsung Galaxy A90 5G (SM-A908N)
+Samsung Galaxy A90 5G (SM-A9080)
+Samsung Galaxy A90 5G (SM-A908Q)
+
+8. Samsung Galaxy M Series
+Samsung Galaxy M10 (SM-M105F/DS)
+Samsung Galaxy M10 (SM-M105G)
+Samsung Galaxy M10 (SM-M105G/DS)
+Samsung Galaxy M10 (SM-M105M)
+Samsung Galaxy M10 (SM-M105M/DS)
+Samsung Galaxy M10 (SM-M105Y/DS)
+Samsung Galaxy M10s (SM-M107F)
+Samsung Galaxy M10s (SM-M107F/DS)
+Samsung Galaxy M10s (SM-M107G)
+Samsung Galaxy M10s (SM-M107G/DS)
+Samsung Galaxy M10s (SM-M107Y)
+Samsung Galaxy M10s (SM-M107Y/DS)
+Samsung Galaxy M10s (SM-M107M)
+Samsung Galaxy M20 (SM-M205F/DS)
+Samsung Galaxy M20 (SM-M205FN/DS)
+Samsung Galaxy M20 (SM-M205G/DS)
+Samsung Galaxy M20 (SM-M205M/DS)
+Samsung Galaxy M20 (SM-M205N)
+Samsung Galaxy M30 (SM-M305F/DS)
+Samsung Galaxy M30 (SM-M305FN/DS)
+Samsung Galaxy M30 (SM-M305G/DS)
+Samsung Galaxy M30 (SM-M305M)
+Samsung Galaxy M30 (SM-M305M/DS)
+Samsung Galaxy M30s (SM-M307F)
+Samsung Galaxy M30s (SM-M307F/DS)
+Samsung Galaxy M30s (SM-M307FN)
+Samsung Galaxy M30s (SM-M307FN/DS)
+Samsung Galaxy M30s (SM-M3070)
+Samsung Galaxy M40 (SM-M405F/DS)
+Samsung Galaxy M40 (SM-M405FN/DS)
+Samsung Galaxy M40 (SM-M405G/DS)
+Samsung Galaxy M40 (SM-M405FM/DS)
+Samsung Galaxy M01 (SM-M015F)
+Samsung Galaxy M01 (SM-M015F/DS)
+Samsung Galaxy M01 (SM-M015G)
+Samsung Galaxy M01 (SM-M015G/DS)
+Samsung Galaxy M01s (SM-M017F)
+Samsung Galaxy M01s (SM-M017F/DS)
+Samsung Galaxy M01 Core (SM-M013F)
+Samsung Galaxy M01 Core (SM-M013F/DS)
+Samsung Galaxy M11 (SM-M115F)
+Samsung Galaxy M11 (SM-M115F/DS)
+Samsung Galaxy M11 (SM-M115F/DSN)
+Samsung Galaxy M11 (SM-M115M)
+Samsung Galaxy M11 (SM-M115M/DS)
+Samsung Galaxy M21 (SM-M215F)
+Samsung Galaxy M21 (SM-M215F/DS)
+Samsung Galaxy M21 (SM-M215F/DSN)
+Samsung Galaxy M31 (SM-M315F/DS)
+Samsung Galaxy M31 (SM-M315F/DSN)
+Samsung Galaxy M31s (SM-M317F)
+Samsung Galaxy M31s (SM-M317F/DS)
+Samsung Galaxy M31s (SM-M317F/DSN)
+Samsung Galaxy M31 Prime Edition (SM-M315F/DS)
+Samsung Galaxy M51 (SM-M515F)
+Samsung Galaxy M51 (SM-M515F/DS)
+Samsung Galaxy M51 (SM-M515F/DSN)
+Samsung Galaxy M02 (SM-M022F)
+Samsung Galaxy M02 (SM-M022F/DS)
+Samsung Galaxy M02 (SM-M022G)
+Samsung Galaxy M02 (SM-M022G/DS)
+Samsung Galaxy M02 (SM-M022M)
+Samsung Galaxy M02 (SM-M022M/DS)
+Samsung Galaxy M02s (SM-M025F)
+Samsung Galaxy M02s (SM-M025F/DS)
+Samsung Galaxy M12 (SM-M127F)
+Samsung Galaxy M12 (SM-M127F/DS)
+Samsung Galaxy M12 (SM-M127F/DSN)
+Samsung Galaxy M12 (SM-M127G)
+Samsung Galaxy M12 (SM-M127G/DS)
+Samsung Galaxy M12 (SM-M127N)
+Samsung Galaxy M21 2021 Edition (SM-M215G)
+Samsung Galaxy M21 2021 Edition (SM-M215G/DS)
+Samsung Galaxy M22 (SM-M225FV)
+Samsung Galaxy M22 (SM-M225FV/DS)
+Samsung Galaxy M32 (SM-M325F)
+Samsung Galaxy M32 (SM-M325F/DS)
+Samsung Galaxy M32 (SM-M325FV)
+Samsung Galaxy M32 (SM-M325FV/DS)
+Samsung Galaxy M32 5G (SM-M326B)
+Samsung Galaxy M32 5G (SM-M326B/DS)
+Samsung Galaxy M42 5G (SM-M426B)
+Samsung Galaxy M42 5G (SM-M426B/DS)
+Samsung Galaxy M52 5G (SM-M526B)
+Samsung Galaxy M52 5G (SM-M526B/DS)
+Samsung Galaxy M52 5G (SM-M526BR)
+Samsung Galaxy M52 5G (SM-M526BR/DS)
+Samsung Galaxy M62 (SM-M625F)
+Samsung Galaxy M62 (SM-M625F/DS)
+Samsung Galaxy M04 (SM-M045F)
+Samsung Galaxy M04 (SM-M045F/DS)
+Samsung Galaxy M13 (SM-M135F)
+Samsung Galaxy M13 (SM-M135F/DS)
+Samsung Galaxy M13 (SM-M135F/DSN)
+Samsung Galaxy M13 (SM-M135FU)
+Samsung Galaxy M13 (SM-M135FU/DS)
+Samsung Galaxy M13 (SM-M135M)
+Samsung Galaxy M13 (SM-M135M/DS)
+Samsung Galaxy M13 5G (SM-M136B)
+Samsung Galaxy M13 5G (SM-M136B/DS)
+Samsung Galaxy M23 5G (SM-M236B)
+Samsung Galaxy M23 5G (SM-M236B/DS)
+Samsung Galaxy M23 5G (SM-M236L)
+Samsung Galaxy M23 5G (SM-M236Q)
+Samsung Galaxy M33 5G (SM-M336B)
+Samsung Galaxy M33 5G (SM-M336B/DS)
+Samsung Galaxy M33 5G (SM-M336BU)
+Samsung Galaxy M33 5G (SM-M336BU/DS)
+Samsung Galaxy M53 5G (SM-M536B)
+Samsung Galaxy M53 5G (SM-M536B/DS)
+Samsung Galaxy M53 5G (SM-M536B/DSN)
+Samsung Galaxy M14 (SM-M145F)
+Samsung Galaxy M14 (SM-M145F/DS)
+Samsung Galaxy M14 5G (SM-M146B)
+Samsung Galaxy M14 5G (SM-M146B/DS)
+Samsung Galaxy M14 5G (SM-M146B/DSN)
+Samsung Galaxy M34 5G (SM-M346B)
+Samsung Galaxy M34 5G (SM-M346B/DS)
+Samsung Galaxy M34 5G (SM-M346B1)
+Samsung Galaxy M34 5G (SM-M346B1/DS)
+Samsung Galaxy M54 5G (SM-M546B)
+Samsung Galaxy M54 5G (SM-M546B/DS)
+Samsung Galaxy M05 (SM-M055F)
+Samsung Galaxy M05 (SM-M055F/DS)
+Samsung Galaxy M15 5G (SM-M156B)
+Samsung Galaxy M15 5G (SM-M156B/DS)
+Samsung Galaxy M15 5G (SM-M156B/DSN)
+Samsung Galaxy M35 5G (SM-M356B)
+Samsung Galaxy M35 5G (SM-M356B/DS)
+Samsung Galaxy M55 5G (SM-M556B)
+Samsung Galaxy M55 5G (SM-M556B/DS)
+Samsung Galaxy M55 5G (SM-M556E)
+Samsung Galaxy M55 5G (SM-M556E/DS)
+Samsung Galaxy M55s 5G (SM-M558B)
+Samsung Galaxy M55s 5G (SM-M558B/DS)
+Samsung Galaxy M06 5G (SM-M066B)
+Samsung Galaxy M06 5G (SM-M066B/DS)
+Samsung Galaxy M16 5G (SM-M166P)
+Samsung Galaxy M16 5G (SM-M166P/DS)
+Samsung Galaxy M17 5G (SM-M176B)
+Samsung Galaxy M17 5G (SM-M176B/DS)
+Samsung Galaxy M07 (SM-M075F)
+Samsung Galaxy M07 (SM-M075F/DS)
+Samsung Galaxy M17e 5G (SM-M076B)
+Samsung Galaxy M17e 5G (SM-M076B/DS)
+Samsung Galaxy M36 5G (SM-M366B)
+Samsung Galaxy M36 5G (SM-M366B/DS)
+Samsung Galaxy M47 5G (SM-M476B)
+Samsung Galaxy M47 5G (SM-M476B/DS)
+Samsung Galaxy M56 5G (SM-M566B)
+Samsung Galaxy M56 5G (SM-M566B/DS)
+Samsung Galaxy M08 (SM-M085F)
+Samsung Galaxy M08 (SM-M085F/DS)
+
+9. Samsung Galaxy F Series
+Samsung Galaxy F41 (SM-F415F)
+Samsung Galaxy F41 (SM-F415F/DS)
+Samsung Galaxy F02s (SM-E025F)
+Samsung Galaxy F02s (SM-E025F/DS)
+Samsung Galaxy F12 (SM-F127F)
+Samsung Galaxy F12 (SM-F127F/DS)
+Samsung Galaxy F12 (SM-F127G)
+Samsung Galaxy F12 (SM-F127G/DS)
+Samsung Galaxy F22 (SM-E225F)
+Samsung Galaxy F22 (SM-E225F/DS)
+Samsung Galaxy F52 5G (SM-E5260)
+Samsung Galaxy F62 (SM-E625F)
+Samsung Galaxy F62 (SM-E625F/DS)
+Samsung Galaxy F42 5G (SM-E426B)
+Samsung Galaxy F42 5G (SM-E426B/DS)
+Samsung Galaxy F13 (SM-E135F)
+Samsung Galaxy F13 (SM-E135F/DS)
+Samsung Galaxy F23 5G (SM-E236B)
+Samsung Galaxy F23 5G (SM-E236B/DS)
+Samsung Galaxy F04 (SM-E045F)
+Samsung Galaxy F04 (SM-E045F/DS)
+Samsung Galaxy F14 5G (SM-E146B)
+Samsung Galaxy F14 5G (SM-E146B/DS)
+Samsung Galaxy F34 5G (SM-E346B)
+Samsung Galaxy F34 5G (SM-E346B/DS)
+Samsung Galaxy F54 5G (SM-E546B)
+Samsung Galaxy F54 5G (SM-E546B/DS)
+Samsung Galaxy F15 5G (SM-E156B)
+Samsung Galaxy F15 5G (SM-E156B/DS)
+Samsung Galaxy F55 5G (SM-E556B)
+Samsung Galaxy F55 5G (SM-E556B/DS)
+Samsung Galaxy F14 4G (SM-E145F)
+Samsung Galaxy F14 4G (SM-E145F/DS)
+Samsung Galaxy F05 (SM-E055F)
+Samsung Galaxy F05 (SM-E055F/DS)
+Samsung Galaxy F06 5G (SM-E066B)
+Samsung Galaxy F06 5G (SM-E066B/DS)
+Samsung Galaxy F16 5G (SM-E166P)
+Samsung Galaxy F16 5G (SM-E166P/DS)
+Samsung Galaxy F36 5G (SM-E366B)
+Samsung Galaxy F36 5G (SM-E366B/DS)
+Samsung Galaxy F56 5G (SM-E566B)
+Samsung Galaxy F56 5G (SM-E566B/DS)
+Samsung Galaxy F07 (SM-E075F)
+Samsung Galaxy F07 (SM-E075F/DS)
+Samsung Galaxy F17 5G (SM-E176B)
+Samsung Galaxy F17 5G (SM-E176B/DS)
+Samsung Galaxy F70e 5G (SM-E076B)
+Samsung Galaxy F70e 5G (SM-E076B/DS)
+Samsung Galaxy F70 Pro (SM-E476B)
+Samsung Galaxy F70 Pro (SM-E476B/DS)
+Samsung Galaxy F70 (SM-E176E)
+Samsung Galaxy F70 (SM-E176E/DS)
+Samsung Galaxy F08 (SM-E085F)
+Samsung Galaxy F08 (SM-E085F/DS)
+
+10. Samsung Galaxy Z Fold Series
+Samsung Galaxy Fold (SM-F900F)
+Samsung Galaxy Fold (SM-F900U)
+Samsung Galaxy Fold (SM-F900U1)
+Samsung Galaxy Fold (SM-F900W)
+Samsung Galaxy Fold (SM-F9000)
+Samsung Galaxy Fold (SM-F900N)
+Samsung Galaxy Fold (SM-F907F)
+Samsung Galaxy Fold (SM-F907B)
+Samsung Galaxy Fold (SM-F907U)
+Samsung Galaxy Fold (SM-F907W)
+Samsung Galaxy Fold (SM-F9070)
+Samsung Galaxy Fold (SM-F907N)
+Samsung Galaxy Fold (SCV44)
+Samsung Galaxy Z Fold2 (SM-F916B)
+Samsung Galaxy Z Fold2 (SM-F916U)
+Samsung Galaxy Z Fold2 (SM-F916U1)
+Samsung Galaxy Z Fold2 (SM-F916W)
+Samsung Galaxy Z Fold2 (SM-F916N)
+Samsung Galaxy Z Fold2 (SM-F9160)
+Samsung Galaxy Z Fold2 (SCG05)
+Samsung Galaxy Z Fold3 (SM-F926B)
+Samsung Galaxy Z Fold3 (SM-F926B/DS)
+Samsung Galaxy Z Fold3 (SM-F926U)
+Samsung Galaxy Z Fold3 (SM-F926U1)
+Samsung Galaxy Z Fold3 (SM-F926W)
+Samsung Galaxy Z Fold3 (SM-F9260)
+Samsung Galaxy Z Fold3 (SM-F926N)
+Samsung Galaxy Z Fold4 (SM-F936B)
+Samsung Galaxy Z Fold4 (SM-F936U)
+Samsung Galaxy Z Fold4 (SM-F936U1)
+Samsung Galaxy Z Fold4 (SM-F936W)
+Samsung Galaxy Z Fold4 (SM-F936N)
+Samsung Galaxy Z Fold4 (SM-F9360)
+Samsung Galaxy Z Fold4 (SC-55C)
+Samsung Galaxy Z Fold4 (SCG16)
+Samsung Galaxy Z Fold5 (SM-F946B)
+Samsung Galaxy Z Fold5 (SM-F946B/DS)
+Samsung Galaxy Z Fold5 (SM-F946U)
+Samsung Galaxy Z Fold5 (SM-F946U1)
+Samsung Galaxy Z Fold5 (SM-F946W)
+Samsung Galaxy Z Fold5 (SM-F946N)
+Samsung Galaxy Z Fold5 (SM-F9460)
+Samsung Galaxy Z Fold5 (SM-F946Q)
+Samsung Galaxy Z Fold5 (SC-55D)
+Samsung Galaxy Z Fold5 (SCG22)
+Samsung Galaxy Z Fold6 (SM-F956B)
+Samsung Galaxy Z Fold6 (SM-F956B/DS)
+Samsung Galaxy Z Fold6 (SM-F956U)
+Samsung Galaxy Z Fold6 (SM-F956U1)
+Samsung Galaxy Z Fold6 (SM-F956W)
+Samsung Galaxy Z Fold6 (SM-F956N)
+Samsung Galaxy Z Fold6 (SM-F9560)
+Samsung Galaxy Z Fold6 (SM-F956Q)
+Samsung Galaxy Z Fold6 (SC-55E)
+Samsung Galaxy Z Fold6 (SCG28)
+Samsung Galaxy Z Fold Special Edition (SM-F958N)
+Samsung Galaxy Z Fold7 (SM-F966B)
+Samsung Galaxy Z Fold7 (SM-F966B/DS)
+Samsung Galaxy Z Fold7 (SM-F966U)
+Samsung Galaxy Z Fold7 (SM-F966U1)
+Samsung Galaxy Z Fold7 (SM-F966W)
+Samsung Galaxy Z Fold7 (SM-F966N)
+Samsung Galaxy Z Fold7 (SM-F9660)
+Samsung Galaxy Z Fold7 (SM-F966Q)
+Samsung Galaxy Z Fold7 (SC-56F)
+Samsung Galaxy Z Fold7 (SCG34)
+Samsung Galaxy Z Fold7 (SM-F966Z)
+Samsung Galaxy Z Fold8 (SM-F971B)
+Samsung Galaxy Z Fold8 (SM-F971B/DS)
+Samsung Galaxy Z Fold8 (SM-F971U)
+Samsung Galaxy Z Fold8 (SM-F971U1)
+Samsung Galaxy Z Fold8 (SM-F971W)
+Samsung Galaxy Z Fold8 (SM-F971N)
+Samsung Galaxy Z Fold8 (SM-F9710)
+Samsung Galaxy Z Fold8 Ultra (SM-F976B)
+Samsung Galaxy Z Fold8 Ultra (SM-F976B/DS)
+Samsung Galaxy Z Fold8 Ultra (SM-F976U)
+Samsung Galaxy Z Fold8 Ultra (SM-F976U1)
+Samsung Galaxy Z Fold8 Ultra (SM-F976W)
+Samsung Galaxy Z Fold8 Ultra (SM-F976N)
+Samsung Galaxy Z Fold8 Ultra (SM-F976Z)
+Samsung Galaxy Z Fold8 Ultra (SM-F9760)
+Samsung Galaxy Z Fold8 Ultra (SM-F976Q)
+Samsung Galaxy Z Fold8 Ultra (SC-56G)
+Samsung Galaxy Z Fold8 Ultra (SCG39)
+Samsung Galaxy Z TriFold (SM-F968B)
+Samsung Galaxy Z TriFold (SM-F968B/DS)
+Samsung Galaxy Z TriFold (SM-D639B)
+Samsung Galaxy Z TriFold (SM-D639B/DS)
+Samsung Galaxy Z TriFold (SM-F968N)
+Samsung Galaxy Z TriFold (SM-F9680)
+Samsung Galaxy Z TriFold (SM-F968U1)
+Samsung Galaxy Z TriFold (SM-F968U)
+Samsung Galaxy Z TriFold (SM-D639N)
+Samsung Galaxy Z TriFold (SM-D639U)
+Samsung Galaxy Z TriFold (SM-D639U1)
+Samsung Galaxy Z TriFold (SM-D6390)
+
+11. Samsung Galaxy Z Flip Series
+Samsung Galaxy Z Flip (SM-F700F)
+Samsung Galaxy Z Flip (SM-F700F/DS)
+Samsung Galaxy Z Flip (SM-F700U)
+Samsung Galaxy Z Flip (SM-F700U/DS)
+Samsung Galaxy Z Flip (SM-F700U1)
+Samsung Galaxy Z Flip (SM-F700U1/DS)
+Samsung Galaxy Z Flip (SM-F700W)
+Samsung Galaxy Z Flip (SM-F700W/DS)
+Samsung Galaxy Z Flip (SM-F700N)
+Samsung Galaxy Z Flip (SM-F7000)
+Samsung Galaxy Z Flip (SCV47)
+Samsung Galaxy Z Flip 5G (SM-F707B)
+Samsung Galaxy Z Flip 5G (SM-F707U)
+Samsung Galaxy Z Flip 5G (SM-F707U1)
+Samsung Galaxy Z Flip 5G (SM-F707W)
+Samsung Galaxy Z Flip 5G (SM-F707N)
+Samsung Galaxy Z Flip 5G (SM-F7070)
+Samsung Galaxy Z Flip 5G (SCG04)
+Samsung Galaxy Z Flip3 (SM-F711B)
+Samsung Galaxy Z Flip3 (SM-F711U)
+Samsung Galaxy Z Flip3 (SM-F711U1)
+Samsung Galaxy Z Flip3 (SM-F711W)
+Samsung Galaxy Z Flip3 (SM-F711N)
+Samsung Galaxy Z Flip3 (SM-F7110)
+Samsung Galaxy Z Flip3 (SC-54B)
+Samsung Galaxy Z Flip3 (SCG12)
+Samsung Galaxy Z Flip4 (SM-F721B)
+Samsung Galaxy Z Flip4 (SM-F721B/DS)
+Samsung Galaxy Z Flip4 (SM-F721U)
+Samsung Galaxy Z Flip4 (SM-F721U1)
+Samsung Galaxy Z Flip4 (SM-F721W)
+Samsung Galaxy Z Flip4 (SM-F721N)
+Samsung Galaxy Z Flip4 (SM-F7210)
+Samsung Galaxy Z Flip4 (SC-54C)
+Samsung Galaxy Z Flip4 (SCG17)
+Samsung Galaxy Z Flip4 (SM-F721C)
+Samsung Galaxy Z Flip5 (SM-F731B)
+Samsung Galaxy Z Flip5 (SM-F731B/DS)
+Samsung Galaxy Z Flip5 (SM-F731U)
+Samsung Galaxy Z Flip5 (SM-F731U1)
+Samsung Galaxy Z Flip5 (SM-F731W)
+Samsung Galaxy Z Flip5 (SM-F731N)
+Samsung Galaxy Z Flip5 (SM-F7310)
+Samsung Galaxy Z Flip5 (SC-54D)
+Samsung Galaxy Z Flip5 (SCG23)
+Samsung Galaxy Z Flip5 (SM-F731Q)
+Samsung Galaxy Z Flip6 (SM-F741B)
+Samsung Galaxy Z Flip6 (SM-F741B/DS)
+Samsung Galaxy Z Flip6 (SM-F741U)
+Samsung Galaxy Z Flip6 (SM-F741U1)
+Samsung Galaxy Z Flip6 (SM-F741W)
+Samsung Galaxy Z Flip6 (SM-F741N)
+Samsung Galaxy Z Flip6 (SM-F7410)
+Samsung Galaxy Z Flip6 (SC-54E)
+Samsung Galaxy Z Flip6 (SCG29)
+Samsung Galaxy Z Flip6 (SM-F741Q)
+Samsung Galaxy Z Flip7 (SM-F766B)
+Samsung Galaxy Z Flip7 (SM-F766B/DS)
+Samsung Galaxy Z Flip7 (SM-F766U)
+Samsung Galaxy Z Flip7 (SM-F766U1)
+Samsung Galaxy Z Flip7 (SM-F766W)
+Samsung Galaxy Z Flip7 (SM-F766N)
+Samsung Galaxy Z Flip7 (SM-F7660)
+Samsung Galaxy Z Flip7 (SM-F766Q)
+Samsung Galaxy Z Flip7 (SM-F766Z)
+Samsung Galaxy Z Flip7 (SC-55F)
+Samsung Galaxy Z Flip7 (SCG35)
+Samsung Galaxy Z Flip7 FE (SM-F761B)
+Samsung Galaxy Z Flip7 FE (SM-F761B/DS)
+Samsung Galaxy Z Flip7 FE (SM-F761U)
+Samsung Galaxy Z Flip7 FE (SM-F761U1)
+Samsung Galaxy Z Flip7 FE (SM-F761N)
+Samsung Galaxy Z Flip7 FE (SM-F7610)
+Samsung Galaxy Z Flip7 FE (SM-F761Q)
+Samsung Galaxy Z Flip7 FE (SC-57F)
+Samsung Galaxy Z Flip7 FE (SM-F761Z)
+Samsung Galaxy Z Flip7 FE (SM-F761W)
+Samsung Galaxy Z Flip8 (SM-F776B)
+Samsung Galaxy Z Flip8 (SM-F776B/DS)
+Samsung Galaxy Z Flip8 (SM-F776U)
+Samsung Galaxy Z Flip8 (SM-F776U1)
+Samsung Galaxy Z Flip8 (SM-F776W)
+Samsung Galaxy Z Flip8 (SM-F776N)
+Samsung Galaxy Z Flip8 (SM-F7760)
+Samsung Galaxy Z Flip8 (SM-F776C)
+Samsung Galaxy Z Flip8 (SM-F776Q)
+Samsung Galaxy Z Flip8 (SC-55G)
+Samsung Galaxy Z Flip8 (SCG40)
+
+12. Samsung Galaxy J Series
+Samsung Galaxy J1 (SM-J100H)
+Samsung Galaxy J1 (SM-J100H/DS)
+Samsung Galaxy J1 (SM-J100H/DD)
+Samsung Galaxy J1 (SM-J100L)
+Samsung Galaxy J1 (SM-J100L/DS)
+Samsung Galaxy J1 (SM-J100ML)
+Samsung Galaxy J1 4G (SM-J100F)
+Samsung Galaxy J1 4G (SM-J100FN)
+Samsung Galaxy J1 4G (SM-J100G)
+Samsung Galaxy J1 4G (SM-J100M)
+Samsung Galaxy J1 4G (SM-J100M/DS)
+Samsung Galaxy J1 4G (SM-J100MU)
+Samsung Galaxy J1 4G (SM-J100VPP)
+Samsung Galaxy J1 4G (SM-J100Y)
+Samsung Galaxy J1 Ace (SM-J110F)
+Samsung Galaxy J1 Ace (SM-J110F/DS)
+Samsung Galaxy J1 Ace (SM-J110F/AS)
+Samsung Galaxy J1 Ace (SM-J110G)
+Samsung Galaxy J1 Ace (SM-J110G/DS)
+Samsung Galaxy J1 Ace (SM-J110H)
+Samsung Galaxy J1 Ace (SM-J110H/DS)
+Samsung Galaxy J1 Ace (SM-J110H/DD)
+Samsung Galaxy J1 Ace (SM-J110L)
+Samsung Galaxy J1 Ace (SM-J110L/DS)
+Samsung Galaxy J1 Ace (SM-J110M)
+Samsung Galaxy J1 Ace (SM-J110M/DS)
+Samsung Galaxy J1 Ace Neo (SM-J111F)
+Samsung Galaxy J1 Ace Neo (SM-J111F/DS)
+Samsung Galaxy J1 Ace Neo (SM-J111M)
+Samsung Galaxy J1 Ace Neo (SM-J111M/DS)
+Samsung Galaxy J1 Nxt (SM-J105B)
+Samsung Galaxy J1 Nxt (SM-J105B/DS)
+Samsung Galaxy J1 Nxt (SM-J105F)
+Samsung Galaxy J1 Nxt (SM-J105F/DS)
+Samsung Galaxy J1 Nxt (SM-J105H)
+Samsung Galaxy J1 Nxt (SM-J105H/DS)
+Samsung Galaxy J1 Nxt (SM-J105M)
+Samsung Galaxy J1 Nxt (SM-J105M/DS)
+Samsung Galaxy J1 Nxt (SM-J105Y)
+Samsung Galaxy J1 mini prime (SM-J106F)
+Samsung Galaxy J1 mini prime (SM-J106F/DS)
+Samsung Galaxy J1 mini prime (SM-J106H)
+Samsung Galaxy J1 mini prime (SM-J106H/DS)
+Samsung Galaxy J1 mini prime (SM-J106B)
+Samsung Galaxy J1 mini prime (SM-J106B/DS)
+Samsung Galaxy J1 mini prime (SM-J106M)
+Samsung Galaxy J1 mini prime (SM-J106M/DS)
+Samsung Galaxy J1 (2016) (SM-J120F)
+Samsung Galaxy J1 (2016) (SM-J120F/DS)
+Samsung Galaxy J1 (2016) (SM-J120FN)
+Samsung Galaxy J1 (2016) (SM-J120ZN)
+Samsung Galaxy J1 (2016) (SM-J120G)
+Samsung Galaxy J1 (2016) (SM-J120G/DS)
+Samsung Galaxy J1 (2016) (SM-J120H)
+Samsung Galaxy J1 (2016) (SM-J120H/DS)
+Samsung Galaxy J1 (2016) (SM-J120M)
+Samsung Galaxy J1 (2016) (SM-J120M/DS)
+Samsung Galaxy J1 (2016) (SM-J120T)
+Samsung Galaxy J1 (2016) (SM-J120W)
+Samsung Galaxy J2 (SM-J200F)
+Samsung Galaxy J2 (SM-J200F/DS)
+Samsung Galaxy J2 (SM-J200G)
+Samsung Galaxy J2 (SM-J200G/DD)
+Samsung Galaxy J2 (SM-J200G/DS)
+Samsung Galaxy J2 (SM-J200GU)
+Samsung Galaxy J2 (SM-J200GU/DS)
+Samsung Galaxy J2 (SM-J200H)
+Samsung Galaxy J2 (SM-J200H/DD)
+Samsung Galaxy J2 (SM-J200H/DS)
+Samsung Galaxy J2 (SM-J200M)
+Samsung Galaxy J2 (SM-J200M/DS)
+Samsung Galaxy J2 (SM-J200BT)
+Samsung Galaxy J2 (SM-J200Y)
+Samsung Galaxy J2 (2016) (SM-J210F)
+Samsung Galaxy J2 Pro (2016) (SM-J210F/DS)
+Samsung Galaxy J2 (2016) (SM-J210G)
+Samsung Galaxy J2 (2016) (SM-J210G/DS)
+Samsung Galaxy J2 (2016) (SM-J210GU)
+Samsung Galaxy J2 (2016) (SM-J210GU/DS)
+Samsung Galaxy J2 (2016) (SM-J210H)
+Samsung Galaxy J2 (2016) (SM-J210H/DS)
+Samsung Galaxy J2 Prime (SM-G532F)
+Samsung Galaxy J2 Prime (SM-G532F/DS)
+Samsung Galaxy J2 Prime (SM-G532G)
+Samsung Galaxy J2 Prime (SM-G532G/DS)
+Samsung Galaxy J2 Prime (SM-G532M)
+Samsung Galaxy J2 Prime (SM-G532M/DS)
+Samsung Galaxy J2 Prime (SM-G532MT)
+Samsung Galaxy J2 (2017) (SM-J200G)
+Samsung Galaxy J2 (2017) (SM-J200G/DS)
+Samsung Galaxy J2 (2017) (SM-J200G/DD)
+Samsung Galaxy J2 (2017) (SM-J200BT)
+Samsung Galaxy J2 (2018) (SM-J250F)
+Samsung Galaxy J2 (2018) (SM-J250F/DS)
+Samsung Galaxy J2 (2018) (SM-J250G)
+Samsung Galaxy J2 (2018) (SM-J250G/DS)
+Samsung Galaxy J2 (2018) (SM-J250M)
+Samsung Galaxy J2 (2018) (SM-J250M/DS)
+Samsung Galaxy J2 (2018) (SM-J250Y)
+Samsung Galaxy J2 (2018) (SM-J250N)
+Samsung Galaxy J2 Core (SM-J260F)
+Samsung Galaxy J2 Core (SM-J260F/DS)
+Samsung Galaxy J2 Core (SM-J260G)
+Samsung Galaxy J2 Core (SM-J260G/DS)
+Samsung Galaxy J2 Core (SM-J260M)
+Samsung Galaxy J2 Core (SM-J260M/DS)
+Samsung Galaxy J2 Core (SM-J260Y)
+Samsung Galaxy J2 Core (SM-J260Y/DS)
+Samsung Galaxy J2 Core (SM-J260T1)
+Samsung Galaxy J2 Core (SM-S260DL)
+Samsung Galaxy J2 Pure (SM-J260AZ)
+Samsung Galaxy J2 Shine (SM-J260A)
+Samsung Galaxy J2 Core (2020) (SM-J260FU)
+Samsung Galaxy J2 Core (2020) (SM-J260FU/DS)
+Samsung Galaxy J2 Core (2020) (SM-J260GU)
+Samsung Galaxy J2 Core (2020) (SM-J260GU/DS)
+Samsung Galaxy J2 Core (2020) (SM-J260MU)
+Samsung Galaxy J2 Core (2020) (SM-J260MU/DS)
+Samsung Galaxy J3 (2016) (SM-J320F)
+Samsung Galaxy J3 (2016) (SM-J320F/DS)
+Samsung Galaxy J3 (2016) (SM-J320F/DD)
+Samsung Galaxy J3 (2016) (SM-J320FN)
+Samsung Galaxy J3 (2016) (SM-J320FN/DD)
+Samsung Galaxy J3 (2016) (SM-J320G)
+Samsung Galaxy J3 (2016) (SM-J320H/DS)
+Samsung Galaxy J3 (2016) (SM-J3109)
+Samsung Galaxy J3 (2016) (SM-J320N0)
+Samsung Galaxy J3 (2016) (SM-J320Y)
+Samsung Galaxy J3 (2016) (SM-J320YZ)
+Samsung Galaxy J3 (2016) (SM-J320ZN)
+Samsung Galaxy J3 (2016) (SM-J320A)
+Samsung Galaxy J3 (2016) (SM-J320P)
+Samsung Galaxy J3 (2016) (SM-J320R4)
+Samsung Galaxy J3 (2016) (SM-J320W8)
+Samsung Galaxy J3 (2016) (SM-J320M)
+Samsung Galaxy J3 (2016) (SM-J320M/DS)
+Samsung Galaxy J3 V (SM-J320V)
+Samsung Galaxy J3 Pro (SM-J3119)
+Samsung Galaxy J3 Pro (SM-J3119S)
+Samsung Galaxy J3 Pro (SM-J3110)
+Samsung Galaxy J3 Prime (SM-J327T)
+Samsung Galaxy J3 Prime (SM-J327T1)
+Samsung Galaxy J3 Prime (SM-J327R4)
+Samsung Galaxy J3 Prime (SM-J327R6)
+Samsung Galaxy J3 Prime (SM-J327R7)
+Samsung Galaxy J3 Prime (SM-J327W)
+Samsung Galaxy J3 Emerge (SM-J327P)
+Samsung Galaxy J3 Eclipse (SM-J327V)
+Samsung Galaxy J3 Mission (SM-J327VPP)
+Samsung Galaxy J3 Luna Pro (SM-S327VL)
+Samsung Galaxy J3 Luna Pro (SM-S337TL)
+Samsung Galaxy J3 (2017) (SM-J330F)
+Samsung Galaxy J3 (2017) (SM-J330F/DS)
+Samsung Galaxy J3 (2017) (SM-J330FN)
+Samsung Galaxy J3 (2017) (SM-J330G)
+Samsung Galaxy J3 (2017) (SM-J330G/DS)
+Samsung Galaxy J3 (2017) (SM-J3300)
+Samsung Galaxy J3 (2017) (SM-J3308)
+Samsung Galaxy J3 (2017) (SM-J330N)
+Samsung Galaxy J3 (2017) (SM-J330L)
+Samsung Galaxy J3 (2017) (SM-J327U)
+Samsung Galaxy J3 Pro (2017) (SM-J330F)
+Samsung Galaxy J3 Pro (2017) (SM-J330F/DS)
+Samsung Galaxy J3 Pro (2017) (SM-J330G)
+Samsung Galaxy J3 Pro (2017) (SM-J330G/DS)
+Samsung Galaxy J3 Pro (2017) (SM-J330FN)
+Samsung Galaxy J3 (2018) (SM-J337U)
+Samsung Galaxy J3 (2018) (SM-J337W)
+Samsung Galaxy J3 (2018) (SM-J337R7)
+Samsung Galaxy J3 Achieve (SM-J337P)
+Samsung Galaxy J3 Star (SM-J337T)
+Samsung Galaxy J3 V (2018) (SM-J337V)
+Samsung Galaxy J3 V (2018) (SM-J337VPP)
+Samsung Galaxy J3 Aura (SM-J337R4)
+Samsung Galaxy J3 Orbit (SM-S367VL)
+Samsung Galaxy J3 Top (SM-S357BL)
+Samsung Galaxy J4 (SM-J400F)
+Samsung Galaxy J4 (SM-J400F/DS)
+Samsung Galaxy J4 (SM-J400G)
+Samsung Galaxy J4 (SM-J400G/DS)
+Samsung Galaxy J4 (SM-J400M)
+Samsung Galaxy J4 (SM-J400M/DS)
+Samsung Galaxy J4+ (SM-J415F)
+Samsung Galaxy J4+ (SM-J415F/DS)
+Samsung Galaxy J4+ (SM-J415FN)
+Samsung Galaxy J4+ (SM-J415FN/DS)
+Samsung Galaxy J4+ (SM-J415G)
+Samsung Galaxy J4+ (SM-J415G/DS)
+Samsung Galaxy J4+ (SM-J415GN)
+Samsung Galaxy J4+ (SM-J415GN/DS)
+Samsung Galaxy J4+ (SM-J415N)
+Samsung Galaxy J4 Core (SM-J410F)
+Samsung Galaxy J4 Core (SM-J410F/DS)
+Samsung Galaxy J4 Core (SM-J410G)
+Samsung Galaxy J4 Core (SM-J410G/DS)
+Samsung Galaxy J4 Core (SM-J410D)
+Samsung Galaxy J5 (SM-J500F)
+Samsung Galaxy J5 (SM-J500F/DS)
+Samsung Galaxy J5 (SM-J500FN)
+Samsung Galaxy J5 (SM-J500H)
+Samsung Galaxy J5 (SM-J500H/DS)
+Samsung Galaxy J5 (SM-J500M)
+Samsung Galaxy J5 (SM-J500M/DS)
+Samsung Galaxy J5 (SM-J500G)
+Samsung Galaxy J5 (SM-J500G/DS)
+Samsung Galaxy J5 (SM-J500Y)
+Samsung Galaxy J5 (SM-J500N0)
+Samsung Galaxy J5 (SM-J5008)
+Samsung Galaxy J5 (SM-J5007)
+Samsung Galaxy J5 (2016) (SM-J510F)
+Samsung Galaxy J5 (2016) (SM-J510F/DS)
+Samsung Galaxy J5 (2016) (SM-J510FN)
+Samsung Galaxy J5 (2016) (SM-J510FN/DS)
+Samsung Galaxy J5 (2016) (SM-J510GN)
+Samsung Galaxy J5 (2016) (SM-J510GN/DS)
+Samsung Galaxy J5 (2016) (SM-J510G)
+Samsung Galaxy J5 (2016) (SM-J510H)
+Samsung Galaxy J5 (2016) (SM-J510H/DS)
+Samsung Galaxy J5 (2016) (SM-J5108)
+Samsung Galaxy J5 (2016) (SM-J510M)
+Samsung Galaxy J5 (2016) (SM-J510Y)
+Samsung Galaxy J5 (2016) (SM-J510S)
+Samsung Galaxy J5 (2016) (SM-J510K)
+Samsung Galaxy J5 (2016) (SM-J510L)
+Samsung Galaxy J5 (2016) (SM-J510UN)
+Samsung Galaxy J5 (2016) (SM-J510MN)
+Samsung Galaxy J5 (2016) (SM-J510FQ)
+Samsung Galaxy J5 Prime (SM-G570F)
+Samsung Galaxy J5 Prime (SM-G570F/DS)
+Samsung Galaxy J5 Prime (SM-G570F/DD)
+Samsung Galaxy J5 Prime (SM-G570M)
+Samsung Galaxy J5 Prime (SM-G570M/DS)
+Samsung Galaxy J5 Prime (SM-G570Y)
+Samsung Galaxy J5 Prime (SM-G570Y/DS)
+Samsung Galaxy J5 (2017) (SM-J530F)
+Samsung Galaxy J5 (2017) (SM-J530F/DS)
+Samsung Galaxy J5 (2017) (SM-J530FM)
+Samsung Galaxy J5 (2017) (SM-J530FM/DS)
+Samsung Galaxy J5 (2017) (SM-J530GM)
+Samsung Galaxy J5 (2017) (SM-J530YM)
+Samsung Galaxy J5 (2017) (SM-J530S)
+Samsung Galaxy J5 (2017) (SM-J530K)
+Samsung Galaxy J5 (2017) (SM-J530L)
+Samsung Galaxy J5 Pro (2017) (SM-J530G)
+Samsung Galaxy J5 Pro (2017) (SM-J530G/DS)
+Samsung Galaxy J5 Pro (2017) (SM-J530Y)
+Samsung Galaxy J5 Pro (2017) (SM-J530Y/DS)
+Samsung Galaxy J5 Prime (2017) (SM-G571F)
+Samsung Galaxy J5 Prime (2017) (SM-G571F/DS)
+Samsung Galaxy J6 (SM-J600F)
+Samsung Galaxy J6 (SM-J600F/DS)
+Samsung Galaxy J6 (SM-J600FN)
+Samsung Galaxy J6 (SM-J600G)
+Samsung Galaxy J6 (SM-J600G/DS)
+Samsung Galaxy J6 TV (SM-J600GT)
+Samsung Galaxy J6 TV (SM-J600GT/DS)
+Samsung Galaxy J6 (SM-J600L)
+Samsung Galaxy J6 (SM-J600N)
+Samsung Galaxy J6+ (SM-J610F)
+Samsung Galaxy J6+ (SM-J610F/DS)
+Samsung Galaxy J6+ (SM-J610FN)
+Samsung Galaxy J6+ (SM-J610FN/DS)
+Samsung Galaxy J6+ (SM-J610G)
+Samsung Galaxy J6+ (SM-J610G/DS)
+Samsung Galaxy J7 (SM-J700F)
+Samsung Galaxy J7 (SM-J700F/DS)
+Samsung Galaxy J7 (SM-J700F/DD)
+Samsung Galaxy J7 (SM-J700H)
+Samsung Galaxy J7 (SM-J700H/DS)
+Samsung Galaxy J7 (SM-J700M)
+Samsung Galaxy J7 (SM-J700M/DS)
+Samsung Galaxy J7 (SM-J700T)
+Samsung Galaxy J7 (SM-J700T1)
+Samsung Galaxy J7 (SM-J700P)
+Samsung Galaxy J7 (SM-J7008)
+Samsung Galaxy J7 (SM-J700K)
+Samsung Galaxy J7 (2016) (SM-J710F)
+Samsung Galaxy J7 (2016) (SM-J710F/DS)
+Samsung Galaxy J7 (2016) (SM-J710FN)
+Samsung Galaxy J7 (2016) (SM-J710FN/DS)
+Samsung Galaxy J7 (2016) (SM-J710FN/DD)
+Samsung Galaxy J7 (2016) (SM-J710H)
+Samsung Galaxy J7 (2016) (SM-J710M)
+Samsung Galaxy J7 (2016) (SM-J710GN)
+Samsung Galaxy J7 (2016) (SM-J710GN/DS)
+Samsung Galaxy J7 (2016) (SM-J710MN)
+Samsung Galaxy J7 (2016) (SM-J7108)
+Samsung Galaxy J7 (2016) (SM-J7109)
+Samsung Galaxy J7 (2016) (SM-J710K)
+Samsung Galaxy J7 (2016) (SM-J710FQ)
+Samsung Galaxy J7 Prime (SM-G610F)
+Samsung Galaxy J7 Prime (SM-G610F/DS)
+Samsung Galaxy J7 Prime (SM-G610F/DD)
+Samsung Galaxy J7 Prime (SM-G610M)
+Samsung Galaxy J7 Prime (SM-G610M/DS)
+Samsung Galaxy J7 Prime (SM-G610Y)
+Samsung Galaxy J7 Prime (SM-G610Y/DS)
+Samsung Galaxy J7 Prime (SM-J727T1)
+Samsung Galaxy J7 (2017) (SM-J730F)
+Samsung Galaxy J7 (2017) (SM-J730F/DS)
+Samsung Galaxy J7 (2017) (SM-J730FM)
+Samsung Galaxy J7 (2017) (SM-J730FM/DS)
+Samsung Galaxy J7 (2017) (SM-J730M)
+Samsung Galaxy J7 (2017) (SM-J727T)
+Samsung Galaxy J7 (2017) (SM-J727A)
+Samsung Galaxy J7 (2017) (SM-J727R4)
+Samsung Galaxy J7 (2017) (SM-J727U)
+Samsung Galaxy J7 (2017) (SM-J727F)
+Samsung Galaxy J7 V (SM-J727V)
+Samsung Galaxy J7 V (SM-J727VPP)
+Samsung Galaxy J7 Perx (SM-J727P)
+Samsung Galaxy Halo (SM-J727AZ)
+Samsung Galaxy J7 Sky Pro (SM-S727VL)
+Samsung Galaxy J7 Pro (SM-J730G)
+Samsung Galaxy J7 Pro (SM-J730G/DS)
+Samsung Galaxy J7 Pro (SM-J730GM)
+Samsung Galaxy J7 Pro (SM-J730GM/DS)
+Samsung Galaxy J7 Max (SM-G615F)
+Samsung Galaxy J7 Max (SM-G615F/DS)
+Samsung Galaxy J7 Max (SM-G615F/DD)
+Samsung Galaxy J7 Nxt (SM-J701F)
+Samsung Galaxy J7 Nxt (SM-J701F/DS)
+Samsung Galaxy J7 Neo (SM-J701M)
+Samsung Galaxy J7 Neo (SM-J701M/DS)
+Samsung Galaxy J7 Neo TV (SM-J701MT)
+Samsung Galaxy J7 Prime 2 (SM-G611F)
+Samsung Galaxy J7 Prime 2 (SM-G611F/DS)
+Samsung Galaxy J7 Prime 2 (SM-G611M)
+Samsung Galaxy J7 Prime 2 (SM-G611M/DS)
+Samsung Galaxy J7 Prime 2 TV (SM-G611MT)
+Samsung Galaxy J7 Prime 2 TV (SM-G611MT/DS)
+Samsung Galaxy J7 Duo (SM-J720F)
+Samsung Galaxy J7 Duo (SM-J720F/DS)
+Samsung Galaxy J7 Duo (SM-J720M)
+Samsung Galaxy J7 Duo (SM-J720M/DS)
+Samsung Galaxy J7 (2018) (SM-J737U)
+Samsung Galaxy J7 (2018) (SM-J737A)
+Samsung Galaxy J7 V (2018) (SM-J737V)
+Samsung Galaxy J7 Refine (SM-J737P)
+Samsung Galaxy J7 Star (SM-J737T)
+Samsung Galaxy J7 Star (SM-J737T1)
+Samsung Galaxy J7 Aura (SM-J737R4)
+Samsung Galaxy J7 Crown (SM-S767VL)
+Samsung Galaxy J7 Crown (SM-S757BL)
+Samsung Galaxy J8 (2018) (SM-J810F)
+Samsung Galaxy J8 (2018) (SM-J810F/DS)
+Samsung Galaxy J8 (2018) (SM-J810G)
+Samsung Galaxy J8 (2018) (SM-J810G/DS)
+Samsung Galaxy J8 (2018) (SM-J810M)
+Samsung Galaxy J8 (2018) (SM-J810M/DS)
+Samsung Galaxy J8 (2018) (SM-J810Y)
+Samsung Galaxy J8 (2018) (SM-J810Y/DS)
+
+13. Samsung Galaxy XCover Series
+Samsung Galaxy Xcover (GT-S5690)
+Samsung Galaxy Xcover (GT-S5690L)
+Samsung Galaxy Xcover 2 (GT-S7710)
+Samsung Galaxy Xcover 2 (GT-S7710L)
+Samsung Galaxy XCover 3 (SM-G388F)
+Samsung Galaxy XCover 3 Value Edition (SM-G389F)
+Samsung Galaxy XCover 4 (SM-G390F)
+Samsung Galaxy XCover 4 (SM-G390W)
+Samsung Galaxy XCover 4 (SM-G390Y)
+Samsung Galaxy XCover 4s (SM-G398F)
+Samsung Galaxy XCover 4s (SM-G398FN)
+Samsung Galaxy XCover 4s (SM-G398FN/DS)
+Samsung Galaxy XCover FieldPro (SM-G889F)
+Samsung Galaxy XCover FieldPro (SM-G889A)
+Samsung Galaxy XCover FieldPro (SM-G889YB)
+Samsung Galaxy XCover FieldPro (SM-G889G)
+Samsung Galaxy XCover FieldPro (SM-G889N)
+Samsung Galaxy XCover Pro (SM-G715F)
+Samsung Galaxy XCover Pro (SM-G715FN)
+Samsung Galaxy XCover Pro (SM-G715FN/DS)
+Samsung Galaxy XCover Pro (SM-G715U)
+Samsung Galaxy XCover Pro (SM-G715U1)
+Samsung Galaxy XCover Pro (SM-G715W)
+Samsung Galaxy XCover 5 (SM-G525F)
+Samsung Galaxy XCover 5 (SM-G525F/DS)
+Samsung Galaxy XCover 5 (SM-G525N)
+Samsung Galaxy XCover 6 Pro (SM-G736B)
+Samsung Galaxy XCover 6 Pro (SM-G736U)
+Samsung Galaxy XCover 6 Pro (SM-G736U1)
+Samsung Galaxy XCover 6 Pro (SM-G736W)
+Samsung Galaxy XCover 7 (SM-G556B)
+Samsung Galaxy XCover 7 (SM-G556B/DS)
+Samsung Galaxy XCover 7 (SM-G556B/DD)
+Samsung Galaxy XCover 7 (SM-G556U)
+Samsung Galaxy XCover 7 (SM-G556U1)
+Samsung Galaxy XCover 7 Pro (SM-G766B)
+Samsung Galaxy XCover 7 Pro (SM-G766B/DS)
+Samsung Galaxy XCover 7 Pro (SM-G766B/DD)
+Samsung Galaxy XCover 7 Pro (SM-G766U)
+Samsung Galaxy XCover 7 Pro (SM-G766U1)
+Samsung Galaxy XCover 7 Pro (SM-G766W)
+
+14. Samsung Galaxy Grand Series
+Samsung Galaxy Grand (GT-I9080)
+Samsung Galaxy Grand (GT-I9080L)
+Samsung Galaxy Grand (GT-I9082)
+Samsung Galaxy Grand (GT-I9082L)
+Samsung Galaxy Grand (SHV-E270S)
+Samsung Galaxy Grand (SHV-E275S)
+Samsung Galaxy Grand (SHV-E270K)
+Samsung Galaxy Grand (SHV-E275K)
+Samsung Galaxy Grand (SHV-E270L)
+Samsung Galaxy Grand (GT-I9118)
+Samsung Galaxy Grand (GT-I9128)
+Samsung Galaxy Grand (GT-I9128E)
+Samsung Galaxy Grand (GT-I9128I)
+Samsung Galaxy Grand (GT-I9128V)
+Samsung Galaxy Grand (SCH-I879)
+Samsung Galaxy Grand (GT-I9082C)
+Samsung Galaxy Grand Quattro (GT-I8552)
+Samsung Galaxy Grand Quattro (GT-I8552B)
+Samsung Galaxy Grand 2 (SM-G710)
+Samsung Galaxy Grand 2 (SM-G7100)
+Samsung Galaxy Grand 2 (SM-G7102)
+Samsung Galaxy Grand 2 (SM-G7102T)
+Samsung Galaxy Grand 2 (SM-G7105)
+Samsung Galaxy Grand 2 (SM-G7105L)
+Samsung Galaxy Grand 2 (SM-G7105H)
+Samsung Galaxy Grand 2 (SM-G7106)
+Samsung Galaxy Grand 2 (SM-G7108)
+Samsung Galaxy Grand 2 (SM-G7108V)
+Samsung Galaxy Grand 2 (SM-G7109)
+Samsung Galaxy Grand 2 (SM-G710S)
+Samsung Galaxy Grand 2 (SM-G710K)
+Samsung Galaxy Grand 2 (SM-G710L)
+Samsung Galaxy Grand Neo (GT-I9060)
+Samsung Galaxy Grand Neo (GT-I9060/DS)
+Samsung Galaxy Grand Neo (GT-I9060L)
+Samsung Galaxy Grand Neo Duos (GT-I9062)
+Samsung Galaxy Grand Neo Duos TV (GT-I9063T)
+Samsung Galaxy Grand Neo Plus (GT-I9060I)
+Samsung Galaxy Grand Neo Plus (GT-I9060C)
+Samsung Galaxy Grand Neo Plus (GT-I9060M)
+Samsung Galaxy Grand Neo Plus (GT-I9168I)
+Samsung Galaxy Grand Prime (SM-G530F)
+Samsung Galaxy Grand Prime (SM-G530FZ)
+Samsung Galaxy Grand Prime (SM-G530H)
+Samsung Galaxy Grand Prime (SM-G530H/DS)
+Samsung Galaxy Grand Prime (SM-G530FQ)
+Samsung Galaxy Grand Prime (SM-G530A)
+Samsung Galaxy Grand Prime (SM-G530AZ)
+Samsung Galaxy Grand Prime (SM-G530T)
+Samsung Galaxy Grand Prime (SM-G530T1)
+Samsung Galaxy Grand Prime (SM-G530P)
+Samsung Galaxy Grand Prime (SM-G530R4)
+Samsung Galaxy Grand Prime (SM-G530R7)
+Samsung Galaxy Grand Prime (SM-G530W)
+Samsung Galaxy Grand Prime (SM-S920L)
+Samsung Galaxy Grand Prime (SM-S920C)
+Samsung Galaxy Grand Prime (SM-G530M)
+Samsung Galaxy Grand Prime (SM-G530MU)
+Samsung Galaxy Grand Prime (SM-G530Y)
+Samsung Galaxy Grand Prime (SM-G5306W)
+Samsung Galaxy Grand Prime (SM-G5308W)
+Samsung Galaxy Grand Prime (SM-G5309W)
+Samsung Galaxy Grand Prime Duos TV (SM-G530BT)
+Samsung Galaxy Grand Prime Duos TV (SM-G530H/DD)
+Samsung Galaxy Grand Prime Duos TV (SM-G530H/DV)
+Samsung Galaxy Grand Prime Value Edition (SM-G531F)
+Samsung Galaxy Grand Prime Value Edition (SM-G531F/DS)
+Samsung Galaxy Grand Prime Value Edition (SM-G531F/DD)
+Samsung Galaxy Grand Prime Value Edition (SM-G531H)
+Samsung Galaxy Grand Prime Value Edition (SM-G531H/DS)
+Samsung Galaxy Grand Prime Value Edition (SM-G531M)
+Samsung Galaxy Grand Prime Value Edition (SM-G531Y)
+Samsung Galaxy Grand Prime Value Edition (SM-G531BT)
+Samsung Galaxy Grand Prime Plus (SM-G532F)
+Samsung Galaxy Grand Prime Plus (SM-G532F/DS)
+Samsung Galaxy Grand Prime Plus (SM-G532G)
+Samsung Galaxy Grand Prime Plus (SM-G532G/DS)
+Samsung Galaxy Grand Prime Plus (SM-G532M)
+Samsung Galaxy Grand Prime Plus (SM-G532MT)
+Samsung Galaxy Grand Prime Pro (SM-J250F)
+Samsung Galaxy Grand Prime Pro (SM-J250F/DS)
+Samsung Galaxy Grand Prime Pro (SM-J250G)
+Samsung Galaxy Grand Prime Pro (SM-J250M)
+Samsung Galaxy Grand Prime Pro (SM-J250M/DS)
+Samsung Galaxy Grand Prime Pro (SM-J250N)
+Samsung Galaxy Grand Max (SM-G720N0)
+Samsung Galaxy Grand Max (SM-G7200)
+Samsung Galaxy Grand Max (SM-G720AX)
+Samsung Galaxy Grand Max (SM-G7202)
+Samsung Galaxy Grand Max (SM-G7202D)
+
+15. Samsung Galaxy Mega Series
+Samsung Galaxy Mega 5.8 (GT-I9150)
+Samsung Galaxy Mega 5.8 (GT-I9152)
+Samsung Galaxy Mega 5.8 Plus (GT-I9152P)
+Samsung Galaxy Mega 5.8 (GT-I9158)
+Samsung Galaxy Mega 5.8 (GT-I9158P)
+Samsung Galaxy Mega 5.8 (SCH-P709)
+Samsung Galaxy Mega 6.3 (GT-I9200)
+Samsung Galaxy Mega 6.3 (GT-I9205)
+Samsung Galaxy Mega 6.3 (GT-I9200X)
+Samsung Galaxy Mega 6.3 (SGH-I527)
+Samsung Galaxy Mega 6.3 (SGH-I527M)
+Samsung Galaxy Mega 6.3 (SGH-M819N)
+Samsung Galaxy Mega 6.3 (SPH-L600)
+Samsung Galaxy Mega 6.3 (SCH-R960)
+Samsung Galaxy Mega 6.3 (GT-I9208)
+Samsung Galaxy Mega 6.3 (SHV-E310S)
+Samsung Galaxy Mega 6.3 (SHV-E310K)
+Samsung Galaxy Mega 6.3 (SHV-E310L)
+Samsung Galaxy Mega 2 (SM-G750F)
+Samsung Galaxy Mega 2 (SM-G750H)
+Samsung Galaxy Mega 2 (SM-G750A)
+Samsung Galaxy Mega 2 (SM-G7508)
+Samsung Galaxy Mega 2 (SM-G7508Q)
+Samsung Galaxy Mega 2 (SM-G7509)
+
+16. Samsung Wave Series
+Samsung Wave (GT-S8500)
+Samsung Wave (GT-S8500B)
+Samsung Wave (GT-S8500L)
+Samsung Wave (GT-S8500M)
+Samsung Wave (GT-S8500R)
+Samsung Wave (SCH-F859)
+Samsung Wave II (GT-S8530)
+Samsung Wave2 (SHW-M210S)
+Samsung Wave 3 (GT-S8600)
+Samsung Wave 723 (GT-S7230)
+Samsung Wave 723 (GT-S7230E)
+Samsung Wave 723 (GT-S7233)
+Samsung Wave 723 (GT-S7233E)
+Samsung Wave575 (GT-S5750)
+Samsung Wave575 (GT-S5750E)
+Samsung Wave575 (GT-S5753E)
+Samsung Wave M (GT-S7250)
+Samsung Wave M (GT-S7250D)
+Samsung Wave M (GT-S7250M)
+Samsung Wave 525 (GT-S5250)
+Samsung Wave 525 (GT-S5253)
+Samsung Wave 533 (GT-S5330)
+Samsung Wave 533 (GT-S5333)
+Samsung Wave 578 (GT-S5780)
+Samsung Wave 578 (GT-S5780D)
+Samsung Wave Y (GT-S5380)
+Samsung Wave Y (GT-S5380D)
+Samsung Wave Y (GT-S5380K)
+Samsung Wave Y (GT-S5380L)
+
+17. Samsung Galaxy Star Series
+Samsung Galaxy Star (GT-S5280)
+Samsung Galaxy Star Duos (GT-S5282)
+Samsung Galaxy Star Trios (GT-S5283B)
+Samsung Galaxy Star Pro (GT-S7260)
+Samsung Galaxy Star Pro Duos (GT-S7262)
+Samsung Galaxy Star 2 (SM-G130E)
+Samsung Galaxy Star 2 Plus (SM-G350E)
+
+18. Samsung REX Series
+Samsung REX 90 (GT-S5292)
+Samsung REX 80 (GT-S5220R)
+Samsung REX 80 (GT-S5222R)
+Samsung REX 70 (GT-S3802)
+Samsung REX 70 (GT-S3802W)
+Samsung REX 70 (GT-S3800)
+Samsung REX 70 (GT-S3800W)
+Samsung REX 60 (GT-C3310R)
+Samsung REX 60 (GT-C3312R)
+
+19. Samsung Champ Series
+Samsung Champ (GT-C3300)
+Samsung Champ (GT-C3300K)
+Samsung Champ (GT-C3300i)
+Samsung Champ (GT-C3303)
+Samsung Champ (GT-C3303K)
+Samsung Champ (GT-C3303i)
+Samsung Champ Hello Kitty (GT-C3300H)
+Samsung Champ Duos (GT-E2652)
+Samsung Champ Duos WiFi (GT-E2652W)
+Samsung Champ 3.5G (GT-S3770)
+Samsung Champ 3.5G (GT-S3770K)
+Samsung Champ 2 (GT-C3330)
+Samsung Champ 2 Duos (GT-C3332)
+Samsung Champ Deluxe (GT-C3310)
+Samsung Champ Deluxe Duos (GT-C3312)
+Samsung Champ Neo (GT-C3260)
+Samsung Champ Neo Duos (GT-C3262)
+
+20. Samsung Corby Series
+Samsung Corby (GT-S3650)
+Samsung Corby (GT-S3650W)
+Samsung Corby (GT-S3650L)
+Samsung Corby (GT-S3653)
+Samsung Corby Touch (SGH-T566)
+Samsung Corby II (GT-S3850)
+Samsung Corby II (GT-S3850L)
+Samsung Corby II (GT-S3853)
+Samsung Corby Pop (GT-C3510)
+Samsung Corby Pop (GT-C3510T)
+Samsung Corby Pop (GT-C3518)
+Samsung Corby 3G (GT-S3370)
+Samsung Corby 3G (GT-S3370B)
+Samsung Corby 3G (GT-S3370D)
+Samsung Corby 3G (GT-S3370E)
+Samsung Corby 3G (GT-S3370L)
+Samsung Corby Speed (SCH-F339)
+Samsung CorbyTXT (GT-B3210)
+Samsung Corby Mate (GT-B3310)
+Samsung Corby Mate (GT-B3313)
+Samsung Corby Plus (GT-B3410)
+Samsung Corby Plus (GT-B3410R)
+Samsung Corby Plus (GT-B3410L)
+Samsung CorbyPRO (GT-B5310)
+Samsung CorbyPRO (GT-B5310U)
+Samsung CorbyPRO (GT-B5310L)
+Samsung CorbyPRO (GT-B5310R)
+Samsung CorbyPRO (GT-B5310B)
+Samsung Corby Beat (GT-M3710)
+
+21. Samsung Galaxy Core Series
+Samsung Galaxy Core (GT-I8260)
+Samsung Galaxy Core (GT-I8262)
+Samsung Galaxy Core (GT-I8268)
+Samsung Galaxy Core (GT-I8260E)
+Samsung Galaxy Core (GT-I8260L)
+Samsung Galaxy Core (GT-I8262B)
+Samsung Galaxy Core (GT-I8262D)
+Samsung Galaxy Core (GT-I8262I)
+Samsung Galaxy Core (GT-I8262J)
+Samsung Galaxy Core (SHW-M580D)
+Samsung Galaxy Core (SHW-M585D)
+Samsung Galaxy Core Plus (SM-G350)
+Samsung Galaxy Core Plus (SM-G3502)
+Samsung Galaxy Core Plus (SM-G3502C)
+Samsung Galaxy Core Plus (SM-G3502U)
+Samsung Galaxy Core Plus (SM-G352)
+Samsung Galaxy Core Plus (SM-G3520)
+Samsung Galaxy Core Advance (GT-I8580)
+Samsung Galaxy Core Advance (SHW-M570S)
+Samsung Galaxy Core Advance (SHW-M570K)
+Samsung Galaxy Core Safe (SHW-M580D)
+Samsung Galaxy Core LTE (SM-G386)
+Samsung Galaxy Core LTE (SM-G386F)
+Samsung Galaxy Core LTE (SM-G386W)
+Samsung Galaxy Core LTE (SM-G386I)
+Samsung Galaxy Core LTE (SM-G386T1)
+Samsung Galaxy Core II (SM-G355)
+Samsung Galaxy Core II (SM-G355H)
+Samsung Galaxy Core II (SM-G355HN)
+Samsung Galaxy Core II (SM-G355M)
+Samsung Galaxy Core II (SM-G3556D)
+Samsung Galaxy Core II (SM-G3558)
+Samsung Galaxy Core II (SM-G3559)
+Samsung Galaxy Core Lite LTE (SM-G3586V)
+Samsung Galaxy Core Lite LTE (SM-G3588V)
+Samsung Galaxy Core Lite LTE (SM-G3586H)
+Samsung Galaxy Core Lite LTE (SM-G3589W)
+Samsung Galaxy Core Lite LTE (SM-G3589V)
+Samsung Galaxy Core Prime (SM-G360)
+Samsung Galaxy Core Prime LTE (SM-G360F)
+Samsung Galaxy Core Prime (SM-G360H)
+Samsung Galaxy Core Prime (SM-G360H/D)
+Samsung Galaxy Core Prime (SM-G360M)
+Samsung Galaxy Core Prime (SM-G360G)
+Samsung Galaxy Core Prime (SM-G360GY)
+Samsung Galaxy Core Prime (SM-G360AY)
+Samsung Galaxy Core Prime (SM-G360P)
+Samsung Galaxy Core Prime (SM-G360T)
+Samsung Galaxy Core Prime (SM-G360T1)
+Samsung Galaxy Core Prime (SM-G360V)
+Samsung Galaxy Core Prime (SM-G360R4)
+Samsung Galaxy Core Prime (SM-G360AZ)
+Samsung Galaxy Core Prime (SM-G360FY)
+Samsung Galaxy Core Prime (SM-S820L)
+Samsung Galaxy Core Prime (SM-G360HU)
+Samsung Galaxy Core Prime (SM-G3608)
+Samsung Galaxy Core Prime (SM-G3606)
+Samsung Galaxy Core Prime (SM-G3606W)
+Samsung Galaxy Core Prime (SM-G3609)
+Samsung Galaxy Core Prime (SM-G360BT)
+Samsung Galaxy Core Prime VE (SM-G361)
+Samsung Galaxy Core Prime VE (SM-G361F)
+Samsung Galaxy Core Prime VE (SM-G361H)
+Samsung Galaxy Core Prime VE (SM-G361HU)
+Samsung Galaxy Core Max (SM-G5108Q)
+Samsung Galaxy Core Max (SM-G5108)
+Samsung Galaxy Core Max (SM-G5109)
+
+22. Samsung Galaxy C Series
+Samsung Galaxy C5 (SM-C5000)
+Samsung Galaxy C7 (SM-C7000)
+Samsung Galaxy C9 Pro (SM-C9000)
+Samsung Galaxy C9 Pro (SM-C9008)
+Samsung Galaxy C9 Pro (SM-C900F)
+Samsung Galaxy C9 Pro (SM-C900F/DS)
+Samsung Galaxy C9 Pro (SM-C900Y)
+Samsung Galaxy C9 Pro (SM-C900Y/DS)
+Samsung Galaxy C5 Pro (SM-C5010)
+Samsung Galaxy C5 Pro (SM-C5018)
+Samsung Galaxy C7 Pro (SM-C7010)
+Samsung Galaxy C7 Pro (SM-C701F)
+Samsung Galaxy C7 Pro (SM-C701F/DS)
+Samsung Galaxy C7 Pro (SM-C701FD)
+Samsung Galaxy C8 (SM-C7100)
+Samsung Galaxy C8 (SM-C7108)
+Samsung Galaxy C55 5G (SM-C5560)
+
+23. Samsung Galaxy On Series
+Samsung Galaxy On5 (SM-G550T)
+Samsung Galaxy On5 (SM-G550T1)
+Samsung Galaxy On5 (SM-G550T2)
+Samsung Galaxy On5 (SM-S550TL)
+Samsung Galaxy On7 (SM-G6000)
+Samsung Galaxy On7 (SM-G600F)
+Samsung Galaxy On7 (SM-G600S)
+Samsung Galaxy On5 (2016) (SM-G5510)
+Samsung Galaxy On5 (2016) (SM-G5520)
+Samsung Galaxy On5 (2016) (SM-G5528)
+Samsung Galaxy On5 (2016) (SM-G5700)
+Samsung Galaxy On5 Pro (SM-G550F)
+Samsung Galaxy On5 Pro (SM-G550FY)
+Samsung Galaxy On5 Pro (SM-G5500)
+Samsung Galaxy On7 (2016) (SM-G610F)
+Samsung Galaxy On7 (2016) (SM-G610F/DD)
+Samsung Galaxy On7 (2016) (SM-G6100)
+Samsung Galaxy On7 (2016) (SM-G610S)
+Samsung Galaxy On7 (2016) (SM-G610K)
+Samsung Galaxy On7 (2016) (SM-G610L)
+Samsung Galaxy On7 Pro (SM-G600FY)
+Samsung Galaxy On7 Pro (SM-G600FZ)
+Samsung Galaxy On8 (SM-J710FN)
+Samsung Galaxy On8 (SM-J710FN/DF)
+Samsung Galaxy On8 (SM-J710FN/DZ)
+Samsung Galaxy On Nxt (SM-G610FZ)
+Samsung Galaxy On Max (SM-G615FU)
+Samsung Galaxy On Max (SM-G615FZ)
+Samsung Galaxy On Max (SM-G615F/DD)
+Samsung Galaxy On6 (SM-J600GF)
+Samsung Galaxy On6 (SM-J600GF/DS)
+Samsung Galaxy On7 Prime (SM-G611FF)
+Samsung Galaxy On7 Prime (SM-G611FF/DS)
+Samsung Galaxy On7 Prime (SM-G611S)
+Samsung Galaxy On7 Prime (SM-G611K)
+Samsung Galaxy On7 Prime (SM-G611L)
+Samsung Galaxy On8 (2018) (SM-J810GF)
+Samsung Galaxy On8 (2018) (SM-J810GF/DS)
+
+24. Samsung Galaxy E Series
+Samsung Galaxy E5 (SM-E500F)
+Samsung Galaxy E5 (SM-E500F/DS)
+Samsung Galaxy E5 (SM-E500H)
+Samsung Galaxy E5 (SM-E500H/DS)
+Samsung Galaxy E5 (SM-E500H/DD)
+Samsung Galaxy E5 (SM-E500HQ)
+Samsung Galaxy E5 (SM-E500M)
+Samsung Galaxy E5 (SM-E500M/DS)
+Samsung Galaxy E5 (SM-E500YZ)
+Samsung Galaxy E5 (SM-S978L)
+Samsung Galaxy E7 (SM-E700F)
+Samsung Galaxy E7 (SM-E700F/DS)
+Samsung Galaxy E7 (SM-E700H)
+Samsung Galaxy E7 (SM-E700H/DS)
+Samsung Galaxy E7 (SM-E700H/DD)
+Samsung Galaxy E7 (SM-E700M)
+Samsung Galaxy E7 (SM-E700M/DS)
+Samsung Galaxy E7 (SM-E7000)
+Samsung Galaxy E7 (SM-E7009)
+
+25. Samsung Galaxy Pocket Series
+Samsung Galaxy Pocket
+Samsung Galaxy Pocket Duos
+Samsung Galaxy Pocket Plus
+Samsung Galaxy Pocket Neo (S5310/S5312)
+Samsung Galaxy Pocket 2
+
+26. Samsung Galaxy Y Series
+Samsung Galaxy Y
+Samsung Galaxy Y Duos
+Samsung Galaxy Y Plus
+Samsung Galaxy Y Pro
+Samsung Galaxy Y Pro Duos
+Samsung Galaxy Y Pop
+Samsung Galaxy Y TV
+Samsung Galaxy Y Hello Kitty Edition
+
+27. Samsung Galaxy Young Series
+Samsung Galaxy Young
+Samsung Galaxy Young Duos
+Samsung Galaxy Young 2
+
+28. Samsung Galaxy Camera Series
+Samsung Galaxy Camera (EK-GC100)
+Samsung Galaxy Camera (EK-KC100S)
+Samsung Galaxy Camera (EK-KC100K)
+Samsung Galaxy Camera (EK-KC100L)
+Samsung Galaxy Camera (EK-GC110)
+Samsung Galaxy Camera LTE (EK-GC120)
+Samsung Galaxy Camera LTE (EK-KC120S)
+Samsung Galaxy Camera LTE (EK-KC120K)
+Samsung Galaxy Camera LTE (EK-KC120L)
+Samsung Galaxy Camera 2 (EK-GC200)
+
+29. Samsung Galaxy R Series
+Samsung Galaxy R (GT-I9103)
+Samsung Galaxy R Style (SHV-E170S)
+Samsung Galaxy R Style (SHV-E170K)
+Samsung Galaxy R Style (SHV-E170L)
+
+30. Samsung Galaxy Amp Series
+Samsung Galaxy Amp (SGH-I407)
+Samsung Galaxy Amp 2 (SM-J120AZ)
+Samsung Galaxy Amp Prime (SM-J320AZ)
+Samsung Galaxy Amp Prime 2 (SM-J327AZ)
+Samsung Galaxy Amp Prime 3 (SM-J337AZ)
+
+31. Samsung W Series
+Samsung SCH-W699
+Samsung SCH-W799
+Samsung SCH-W899
+Samsung SCH-W999
+Samsung W2013 (SCH-W2013)
+Samsung W2014 (SM-W2014)
+Samsung W2015 (SM-W2015)
+Samsung W2016 (SM-W2016)
+Samsung W2017 (SM-W2017)
+Samsung W2018 (SM-W2018)
+Samsung W2019 (SM-W2019)
+Samsung W20 5G (SM-W2020)
+Samsung W21 5G (SM-W2021)
+Samsung W22 5G (SM-W2022)
+Samsung W23 (SM-W9023)
+Samsung W23 Flip (SM-W7023)
+Samsung W24 (SM-W9024)
+Samsung W24 Flip (SM-W7024)
+Samsung W25 (SM-W9025)
+Samsung W25 Flip (SM-W7025)
+Samsung W26 (SM-W9026)
+Samsung W27 (SM-W9027)
+
+32. Samsung Omnia Series
+Samsung Omnia (SGH-i900)
+Samsung Omnia (SGH-i900V)
+Samsung Omnia (SGH-i900L)
+Samsung Omnia (SGH-i908)
+Samsung Omnia (SGH-i908E)
+Samsung Omnia (SGH-i908L)
+Samsung Omnia (SCH-i910)
+Samsung Omnia (930SC)
+Samsung T*OMNIA (SCH-M490)
+Samsung T*OMNIA (SCH-M495)
+Samsung Omnia II (GT-I8000)
+Samsung Omnia II (GT-I8000L)
+Samsung Omnia II (GT-I8000H)
+Samsung Omnia II (GT-I8000T)
+Samsung Omnia II (SCH-I920)
+Samsung Omnia II (GT-I8000U)
+Samsung Omnia II (GT-I8180C)
+Samsung Show OMNIA (SPH-M8400)
+Samsung OZ Omnia (SPH-M7350)
+Samsung T*OMNIA II (SCH-M710)
+Samsung T*OMNIA II (SCH-M715)
+Samsung OmniaPRO (GT-B7320)
+Samsung OmniaPRO (GT-B7320L)
+Samsung OmniaPRO (GT-B7320B)
+Samsung OmniaPRO (X01SC)
+Samsung OmniaPRO (GT-B7330)
+Samsung OmniaPRO (GT-B7330N)
+Samsung OmniaPRO (GT-B7330R)
+Samsung OmniaPRO (GT-B7610)
+Samsung OmniaPRO 4 (GT-B7350)
+Samsung OmniaPRO 5 (GT-B6520)
+Samsung OmniaLITE (GT-B7300)
+Samsung OmniaLITE (GT-B7300B)
+Samsung Omnia Pop (SCH-M720)
+Samsung Omnia Pop (SPH-M7200)
+Samsung Omnia Pop (931SC)
+Samsung OmniaLITE (GT-B7300C)
+Samsung Omnia HD (GT-I8910)
+Samsung Omnia 7 (GT-I8700)
+Samsung Omnia W (GT-I8350)
+Samsung Omnia W (GT-I8350T)
+Samsung Omnia M (GT-S7530)
+Samsung Omnia M (GT-S7530L)
+Samsung Omnia M (GT-S7530E)
+Samsung Omnia Vision (940SC)
+
+33. Samsung Star Series
+Samsung Star (GT-S5230)
+Samsung Star La Fleur (GT-S5230)
+Samsung Star (GT-S5233)
+Samsung Star (GT-S5233A)
+Samsung Star (GT-S5233S)
+Samsung Star Pink Ribbon (GT-S5230R)
+Samsung Star (GT-S5230C)
+Samsung Star Wi-Fi (GT-S5230W)
+Samsung Star Wi-Fi (GT-S5233W)
+Samsung Star GPS (GT-S5230G)
+Samsung Star NFC (GT-S5230N)
+Samsung Star TV (GT-S5230T)
+Samsung Star TV (GT-S5233T)
+Samsung Star TV (GT-I6220)
+Samsung Star TV Lite (GT-I6230)
+Samsung Star II (GT-S5260)
+Samsung Star II (GT-S5263)
+Samsung Star II DUOS (GT-C6712)
+Samsung Star 3 (GT-S5220)
+Samsung Star 3 Duos (GT-S5222)
+Samsung Star 3 (GT-S5229)
+Samsung Star Deluxe Duos (GT-S5292)
+
+34. Samsung Monte Series
+Samsung Monte (GT-S5620)
+Samsung Monte (GT-S5620L)
+Samsung Monte (GT-S5620B)
+Samsung Monte (GT-S5628)
+Samsung Monte Bar (GT-C3200)
+Samsung Monte Bar (GT-C3200L)
+Samsung Monte Bar (GT-C3200G)
+Samsung Monte Slider (GT-E2550)
+Samsung Monte Slider (GT-E2550L)
+Samsung Monte Slider (GT-E2558)
+
+35. Samsung BlackJack Series
+Samsung BlackJack (SGH-i607)
+Samsung BlackJack II (SGH-i617)
+Samsung BlackJack II (SGH-i617T)
+Samsung BlackJack II (SGH-i616)
+Samsung Jack (SGH-i637)
+
+36. Samsung ATIV Series
+Samsung ATIV S (GT-I8750)
+Samsung ATIV S (GT-I8370)
+Samsung ATIV S (SGH-T899M)
+Samsung ATIV S Neo (SPH-I800)
+Samsung ATIV Odyssey (SCH-I930)
+Samsung ATIV SE (SM-W750V)
+
+37. Samsung Galaxy Feel Series
+Samsung Galaxy Feel (SC-04J)
+Samsung Galaxy Feel2 (SC-02L)
+
+38. Samsung Galaxy Folder Series
+Samsung Galaxy Folder (SM-G150N0)
+Samsung Galaxy Folder (SM-G150NS)
+Samsung Galaxy Folder (SM-G150NK)
+Samsung Galaxy Folder (SM-G150NL)
+Samsung Galaxy Folder (SM-G150N)
+Samsung Galaxy Folder 2 (SM-G160N)
+Samsung Galaxy Folder 2 (SM-G1650)
+Samsung Galaxy Folder 2 (SM-G1600)
+Samsung Galaxy Folder 2 (SM-G165N)
+Samsung Galaxy Folder 2 (SM-G160W)
+
+39. Samsung Galaxy Golden Series
+Samsung Galaxy Golden (GT-I9230)
+Samsung Galaxy Golden (SHV-E400S)
+Samsung Galaxy Golden (SHV-E400K)
+Samsung Galaxy Golden (SHV-E400L)
+Samsung Galaxy Golden (GT-I9235)
+
+40. Samsung Galaxy Quantum Series
+Samsung Galaxy A Quantum (SM-A716S)
+Samsung Galaxy A Quantum (SM-A716N)
+Samsung Galaxy A Quantum (SM-A716SS)
+Samsung Galaxy Quantum 2 (SM-A826S)
+Samsung Galaxy Quantum 3 (SM-M536S)
+Samsung Galaxy Quantum 4 (SM-A546S)
+Samsung Galaxy Quantum 5 (SM-A556S)
+Samsung Galaxy Quantum 6 (SM-A566S)
+Samsung Galaxy Quantum 7 (SM-A576S)
+
+41. Samsung Galaxy Jump Series
+Samsung Galaxy Jump (SM-A326K)
+Samsung Galaxy Jump 2 (SM-M336K)
+Samsung Galaxy Jump 3 (SM-M446K)
+Samsung Galaxy Jump 4 (SM-M366K)
+Samsung Galaxy Jump 5 (SM-A276K)
+
+42. Samsung Galaxy Jean Series
+Samsung Galaxy Jean (SM-A605K)
+Samsung Galaxy Jean2 (SM-A202K)
+
+43. Samsung Galaxy Wide Series
+Samsung Galaxy Wide (SM-G600S)
+Samsung Galaxy Wide 2 (SM-J727S)
+Samsung Galaxy Wide 3 (SM-J737S)
+Samsung Galaxy Wide 4 (SM-A205S)
+Samsung Galaxy Wide 5 (SM-E426S)
+Samsung Galaxy Wide 6 (SM-A136S)
+Samsung Galaxy Wide 7 (SM-M156S)
+Samsung Galaxy Wide 8 (SM-M166S)
+Samsung Galaxy Wide 9 (SM-M176S)
+
+44. Samsung Galaxy Buddy Series
+Samsung Galaxy Buddy (SM-A226L)
+Samsung Galaxy Buddy 2 (SM-M236L)
+Samsung Galaxy Buddy 3 (SM-A156L)
+Samsung Galaxy Buddy 4 (SM-A166L)
+Samsung Galaxy Buddy 5 (SM-A176L)
+
+45. Samsung Galaxy Player Series
+Samsung Galaxy Player 50 (YP-G50)
+Samsung Galaxy Player 50 (YP-GP50)
+Samsung Galaxy Player 4.0 (YP-G1)
+Samsung Galaxy Player 4.0 (YP-GB1)
+Samsung Galaxy Player 5.0 (YP-G70)
+Samsung Galaxy Player 3.6 (YP-GS1)
+Samsung Galaxy Player 4.2 (YP-GI1)
+Samsung Galaxy Player 70 (YP-GB70)
+Samsung Galaxy Player 70 Plus (YP-GB70D)
+Samsung Galaxy Player 5.8 (YP-GP1)
+Samsung Galaxy 070 (YP-GI2)
+
+46. Samsung Galaxy Express Series
+Samsung Galaxy Express (GT-I8730/SGH-I437)
+Samsung Galaxy Express 2
+Samsung Galaxy Express 3 (SM-J120A)
+Samsung Galaxy Express Prime
+Samsung Galaxy Express Prime 2 (SM-J327A)
+Samsung Galaxy Express Prime 3 (SM-J337A)
+
+47. Samsung Focus Series
+Samsung Focus (SGH-I917)
+Samsung Focus S (SGH-I937)
+Samsung Focus Flash (SGH-I677)
+Samsung Focus 2 (SGH-I667)
+
+48. Samsung Intensity Series
+Samsung Intensity (SCH-U450)
+Samsung Intensity II (SCH-U460)
+Samsung Intensity III (SCH-U485)
+
+49. Samsung Rugby Series
+Samsung Rugby
+Samsung Rugby II
+Samsung Rugby 3
+Samsung Rugby 4
+Samsung Rugby Smart
+Samsung Galaxy Rugby
+Samsung Galaxy Rugby Pro
+Samsung Galaxy Rugby LTE
+
+50. Samsung Transform Series
+Samsung Transform (SPH-M920)
+Samsung Transform Ultra (SPH-M930)
+
+51. Samsung Ch@t Series
+Samsung Ch@t (GT-B3410W)
+Samsung Ch@t 322
+Samsung Ch@t 335
+Samsung Ch@t 357
+Samsung Ch@t 333
+Samsung Ch@t 222
+Samsung Ch@t 350
+Samsung Ch@t 527
+Samsung Galaxy Chat (GT-B5330)
+Samsung Galaxy Chat (GT-B5330L)
+Samsung Galaxy Chat (GT-B5330B)
+
+52. Samsung Alias Series
+Samsung Alias (SCH-U740)
+Samsung Alias 2 (SCH-U750)
+
+53. Samsung Gravity Series
+Samsung Gravity (SGH-T456)
+Samsung Gravity (SGH-T459)
+Samsung Gravity 2 (SGH-T469)
+Samsung Gravity 3 (SGH-T479)
+Samsung Gravity 3 (SGH-T479B)
+Samsung Gravity T (SGH-T669)
+Samsung Gravity T (SGH-T669B)
+Samsung Gravity TXT (SGH-T379)
+Samsung Gravity Q (SGH-T289)
+Samsung Gravity SMART (SGH-T589)
+Samsung Gravity SMART (SGH-T589W)
+Samsung Galaxy Q (SGH-T589R)
+
+54. Samsung Galaxy V Series
+Samsung Galaxy V (SM-G313H)
+Samsung Galaxy V (SM-G313HZ)
+Samsung Galaxy V (SM-G313HR)
+Samsung Galaxy V Plus (SM-G318H)
+Samsung Galaxy V Plus (SM-G318HZ)
+Samsung Galaxy V Plus (SM-G318MZ)
+Samsung Galaxy V Plus (SM-G318ML)
+Samsung Galaxy V2 (SM-J106F)
+Samsung Galaxy V2 (SM-J106H)
+Samsung Galaxy V2 (SM-J106M)
+
+55. Samsung Galaxy Win Series
+Samsung Galaxy Win (GT-I8550)
+Samsung Galaxy Win (GT-I8550L)
+Samsung Galaxy Win (GT-I8550E)
+Samsung Galaxy Win (SHV-E500S)
+Samsung Galaxy Win (SHV-E500L)
+Samsung Galaxy Win (GT-I8558)
+Samsung Galaxy Win (SCH-I869)
+Samsung Galaxy Win Pro (SM-G3812)
+Samsung Galaxy Win Pro (SM-G3818)
+Samsung Galaxy Win Pro (SM-G3819)
+Samsung Galaxy Win Pro (SM-G3819D)
+Samsung Galaxy Win 2 (SM-G360)
+Samsung Galaxy Win 2 Duos (SM-G360M)
+Samsung Galaxy Win 2 Duos TV (SM-G360BT)
+
+56. Samsung Z Series
+Samsung Z (SM-Z910F)
+Samsung Z1 (SM-Z130H)
+Samsung Z1 (SM-Z130H/DC)
+Samsung Z3 (SM-Z300H)
+Samsung Z3 (SM-Z300H/DD)
+Samsung Z3 (SM-Z300F)
+Samsung Z3 (SM-Z300F/DS)
+Samsung Z2 (SM-Z200F/DD)
+Samsung Z2 (SM-Z200F)
+Samsung Z2 (SM-Z200Y)
+Samsung Z4 (SM-Z400F)
+Samsung Z4 (SM-Z400F/DS)
+Samsung Z4 (SM-Z400Y)
+Samsung Z4 (SM-Z400Y/DS)
+Samsung ZEQ 9000 (SM-Z9000)
+Samsung ZEQ 9000 (SM-Z9005)
+Samsung ZEQ 9000 (SC-03F)
+
+57. Samsung Beat Series
+Samsung Beat DJ (GT-M7600)
+Samsung Beat DJ (GT-M7600H)
+Samsung Beat DJ (GT-M7600L)
+Samsung Beat DJ (GT-M7600B)
+Samsung Beat DJ (GT-M7603)
+Samsung Beat Twist (GT-M2710)
+Samsung Beat Twist (GT-M2710L)
+Samsung Beat Twist (GT-M2710C)
+Samsung Beat DISC (GT-M6710)
+Samsung Beat s (GT-M3200)
+Samsung Beat b (GT-M3510)
+
+58. Samsung Galaxy Fame Series
+Samsung Galaxy Fame (GT-S6810)
+Samsung Galaxy Fame (GT-S6810P)
+Samsung Galaxy Fame (GT-S6810M)
+Samsung Galaxy Fame (GT-S6812)
+Samsung Galaxy Fame (GT-S6812I)
+Samsung Galaxy Fame (GT-S6812B)
+Samsung Galaxy Fame Lite (GT-S6790)
+
+59. Samsung Freeform Series
+Samsung Freeform (SCH-R350)
+Samsung Freeform (SCH-R351)
+Samsung Freeform II (SCH-R360)
+Samsung Freeform III (SCH-R380)
+Samsung Freeform 4 (SCH-R390)
+Samsung Freeform 5 (SCH-R480)
+Samsung Freeform N (SGH-T189N)
+
+60. Samsung Solstice Series
+Samsung Solstice (SGH-A887)
+Samsung Solstice II (SGH-A817)
+
+61. Samsung Shark Series
+Samsung Shark (GT-S5350)
+Samsung Shark 2 (GT-S5550)
+Samsung Shark 3 (GT-S3550)
+Samsung Shark 3 (GT-S3550C)
+Samsung Shark 3 (GT-S3550L)
+
+62. Samsung Convoy Series
+Samsung Convoy (SCH-U640)
+Samsung Convoy 2 (SCH-U660)
+Samsung Convoy 3 (SCH-U680)
+Samsung Convoy 4 (SM-B690V)
+
+63. Samsung Behold Series
+Samsung Behold (SGH-T919)
+Samsung Behold 2 (SGH-T939)
+
+64. Samsung Guru Series
+Samsung Guru 1200 (GT-E1200)
+Samsung Guru 1200 (GT-E1200i)
+Samsung Guru 1200 (GT-E1200R)
+Samsung Guru 1200 (GT-E1200M)
+Samsung Guru 1200 (GT-E1200T)
+Samsung Guru 1200 (GT-E1200Y)
+Samsung Guru 1200 (GT-E1202)
+Samsung Guru 1200 (GT-E1202i)
+Samsung Guru 1200 (GT-E1203)
+Samsung Guru 1200 (GT-E1207Y)
+Samsung Guru 1200 (GT-E1215)
+Samsung Guru Dual 26 (GT-E1252)
+Samsung Guru FM Plus (SM-B110E)
+Samsung Guru Music 2 (SM-B310E)
+Samsung Guru Music 2 (SM-B315E)
+
+65. Samsung Galaxy Mini Series
+Samsung Galaxy mini (GT-S5570)
+Samsung Galaxy mini (GT-S5570B)
+Samsung Galaxy mini (GT-S5570L)
+Samsung Galaxy mini (GT-S5570I)
+Samsung Galaxy mini (SCH-I559)
+Samsung Galaxy mini (GT-S5571)
+Samsung Galaxy mini (GT-S5578)
+Samsung Galaxy mini 2 (GT-S6500)
+Samsung Galaxy mini 2 (GT-S6500D)
+Samsung Galaxy mini 2 (GT-S6500L)
+Samsung Galaxy mini 2 (GT-S6500T)
+Samsung Galaxy mini 2 (GT-S6500X)
+
+66. Samsung Galaxy Pop Series
+Samsung Galaxy Pop CDMA (SCH-I559)
+Samsung Galaxy Pop Plus (GT-S5570I)
+Samsung Galaxy Pop (SHV-E220S)
+
+67. Samsung Gusto Series
+Samsung Gusto (SCH-U360)
+Samsung Gusto 2 (SCH-U365)
+Samsung Gusto 3 (SM-B311V)
+
+68. Samsung Messager Series
+Samsung Messager (SCH-R450)
+Samsung Messager (SCH-R451)
+Samsung Messager II (SCH-R560)
+Samsung Messager III (SCH-R570)
+Samsung Messager Touch (SCH-R630)
+Samsung Messager Touch (SCH-R631)
+
+69. Samsung Metro Series
+Samsung Metro XL (SM-B355E)
+Samsung Metro 360 (SM-B360E)
+Samsung Metro 350 (SM-B350E)
+Samsung Metro 313 (SM-B313E)
+Samsung Metro 312 (SM-B312E)
+Samsung Metro Duos (GT-C3322)
+Samsung Metro Duos (GT-C3322I)
+Samsung Metro (GT-E2200)
+Samsung Metro (GT-E2202)
+Samsung Metro (GT-S3310)
+Samsung Metro TV (SCH-M519)
+
+70. Samsung Daqi Series
+Samsung Daqi II (GT-B9120)
+Samsung Daqi III (SM-G9092)
+
+71. Miscellaneous
+Samsung Galaxy (GT-I7500)
+Samsung Galaxy (GT-I7500U)
+Samsung Galaxy (GT-I7500L)
+Samsung Galaxy (GT-I7500H)
+Samsung Galaxy Spica (GT-I5700)
+Samsung Galaxy Spica (GT-I5700L)
+Samsung Galaxy 5 (GT-I5500)
+Samsung Galaxy 5 (GT-I5500L)
+Samsung Galaxy 5 (GT-I5500B)
+Samsung Galaxy 5 (GT-I5500M)
+Samsung Galaxy 5 (GT-I5503)
+Samsung Galaxy 5 (GT-I5503T)
+Samsung Galaxy 5 (GT-I5508)
+Samsung Galaxy 551 (GT-I5510)
+Samsung Galaxy 551 (GT-I5510L)
+Samsung Galaxy 551 (GT-I5510M)
+Samsung Galaxy 551 (GT-I5510T)
+Samsung Galaxy 551 (GT-I5510B)
+Samsung Galaxy 3 (GT-I5800)
+Samsung Galaxy 3 (GT-I5800L)
+Samsung Galaxy Apollo (GT-I5801)
+Samsung Saturn (GT-I6500U)
+Samsung Galaxy Neo (SHW-M220L)
+Samsung Galaxy Gio (GT-S5660)
+Samsung Galaxy Gio (GT-S5660V)
+Samsung Galaxy Gio (GT-S5660M)
+Samsung Galaxy Gio (GT-S5660L)
+Samsung Galaxy Gio (SHW-M290S)
+Samsung Repp (SCH-R680)
+Samsung Galaxy Fit (GT-S5670)
+Samsung Galaxy Fit (GT-S5670B)
+Samsung Galaxy Fit (GT-S5670L)
+Samsung Galaxy Pro (GT-B7510)
+Samsung Galaxy Pro (GT-B7510B)
+Samsung Galaxy Pro (GT-B7510L)
+Samsung Galaxy Precedent (SCH-M828C)
+Samsung Admire (SCH-R720)
+Samsung Galaxy Admire (SCH-R820)
+Samsung Galaxy Admire 2 (SCH-R830C)
+Samsung Galaxy M Style (SHW-M340S)
+Samsung Galaxy M Style (SHW-M340K)
+Samsung Galaxy M Style (SHW-M340L)
+Samsung Galaxy Reverb (SPH-M950)
+Samsung Galaxy Appeal (SGH-I827)
+Samsung Galaxy Discover (SGH-S730M)
+Samsung Galaxy Stellar 4G (SCH-I200)
+Samsung Galaxy Rush (SPH-M830)
+Samsung Galaxy Centura (SCH-S738C)
+Samsung Galaxy Light (SGH-T399)
+Samsung Galaxy Light (SGH-T399N)
+Samsung Conquer 4G (SPH-D600)
+Samsung Galaxy Infinite (SCH-I759)
+Samsung :) Smiley (SGH-T359)
+Samsung Galaxy M Pro (GT-B7800)
+Samsung Galaxy M Pro 2 (GT-B7810)
+Samsung Galaxy M Pro 2 (GT-B7810L)
+Samsung Galaxy Active Neo (SC-01H)
+Samsung Galaxy J (SC-02F)
+Samsung Galaxy J (SGH-N075T)
+Samsung Galaxy W (GT-I8150)
+Samsung Galaxy W (GT-I8150T)
+Samsung Galaxy W (SGH-T679)
+Samsung Galaxy W (SGH-T679M)
+Samsung Transfix (SCH-R730)
+Samsung Brightside (SCH-U380)
+Samsung Preston (GT-S5600)
+Samsung Preston (GT-S5600B)
+Samsung Preston (GT-S5600L)
+Samsung Preston (GT-S5600H)
+Samsung Preston (GT-S5608U)
+Samsung Preston (GT-S5603)
+Samsung Preston (GT-S5603T)
+Samsung Preston (GT-S5600T)
+Samsung Blade (GT-S5600V)
+Samsung Galaxy Round (SM-G910S)
+Samsung Galaxy (GT-I8250)
+Samsung Galaxy (GT-I8258)
+Samsung Galaxy Victory 4G LTE (SPH-L300)
+Samsung Seek (SPH-M350)
+Samsung Profile (SCH-R580)
+Samsung Hennessy (SCH-W789)
+Samsung Blue Earth (GT-S7550)
+Samsung Replenish (SPH-M580)
+Samsung Evergreen (SGH-A667)
+Samsung INNOV8 (GT-I8510)
+Samsung INNOV8 (GT-I8510L)
+Samsung INNOV8 (GT-I8510C)
+Samsung INNOV8 (GT-I8510H)
+Samsung Galaxy Music (GT-S6010)
+Samsung Galaxy Music Duos (GT-S6012)
+Samsung Eternity (SGH-A867)
+Samsung Eternity II (SGH-A597)
+Samsung Acclaim (SCH-R880)
+Samsung Renown (SCH-U810)
+Samsung Tobi (GT-S3030)
+Samsung Memoir (SGH-T929)
+Samsung Magnet (SGH-A257)
+Samsung Intrepid (SPH-i350)
+Samsung Moment (SPH-M900)
+Samsung Caliber (SCH-R850)
+Samsung Caliber (SCH-R860)
+Samsung Galaxy Exhilarate (SGH-I577)
+Samsung Galaxy Nexus (GT-I9250)
+Samsung Galaxy Nexus (GT-I9250M)
+Samsung Galaxy Nexus (SCH-I515)
+Samsung Galaxy Nexus (GT-I9250T)
+Samsung Galaxy Nexus LTE (SPH-L700)
+Samsung Galaxy Nexus (SC-04D)
+Samsung Galaxy Nexus (SHW-M420S)
+Samsung Galaxy Nexus (SHW-M420K)
+Samsung Exhibit 4G (SGH-T759)
+Samsung Matrix phone (SPH-N270)
+Samsung Galaxy Avant (SM-G386T)
+Samsung Galaxy Avant (SM-G386T1)
+Samsung Array (SPH-M390)
+Samsung Character (SCH-R640)
+Samsung Contour (SCH-R250)
+Samsung DoubleTime (SGH-I857)
+Samsung Serenata (SGH-F310)
+Samsung Galaxy Axiom (SCH-R830)
+Samsung FlipShot (SCH-U900)
+Samsung Gem (SCH-I100)
+Samsung Trill (SCH-R520)
+Samsung Stunt (SCH-R100)
+Samsung Axle (SCH-R311)
+Samsung Exclaim (SPH-M550)
+Samsung Jitterbug J (SPH-A310)
+Samsung Reality (SCH-U820)
+Samsung Reality (SCH-U370)
+Samsung Exec (SCH-I225)
+Samsung Stride (SCH-R330)
+Samsung Galaxy Style Duos (SCH-I829)
+Samsung Haven (SCH-U320)
+Samsung Intercept (SPH-M910)
+Samsung Dart (SGH-T499)
+Samsung Dart (SGH-T499Y)
+Samsung Dart (SGH-T499V)
+Samsung Trender (SPH-M380)
+Samsung Chrono (SCH-R260)
+Samsung Suede (SCH-R710)
+Samsung Impression (SGH-A877)
+Samsung Forever (SGH-A886)
+Samsung Mythic (SGH-A897)
+Samsung Lindy (GT-M5650)
+Samsung Lindy (GT-M5650U)
+Samsung Propel (SGH-A767)
+Samsung Propel Pro (SGH-i627)
+Samsung Rogue (SCH-U960)
+Samsung Impact (SGH-T746)
+Samsung Comeback (SGH-T559)
+Samsung Instinct (SPH-M800)
+Samsung Instinct S30 (SPH-M810)
+Samsung Restore (SPH-M570)
+Samsung Restore (SPH-M575)
+Samsung Illusion (SCH-I110)
+Samsung Google Nexus S (GT-I9020)
+Samsung Google Nexus S (GT-I9020T)
+Samsung Google Nexus S (SPH-D720)
+Samsung Google Nexus S (GT-I9023)
+Samsung Google Nexus S (SHW-M200)
+Samsung T-Mobile Sidekick 4G (SGH-T839)
+Samsung Galaxy Stardust (SM-S766C)
+Samsung Yepp (YP-MB2)
+Samsung SGH-X427M
+Samsung SGH-X640
+Samsung SGH-X640C
+Samsung SGH-X427
+Samsung SGH-X636
+Samsung SGH-X450
+Samsung SGH-X426
+Samsung SGH-X426M
+Samsung Jet (GT-S8000)
+Samsung Jet (GT-S8003)
+Samsung Jet (GT-S8000C)
+Samsung Jet (GT-S8000H)
+Samsung Jet (GT-S8000L)
+Samsung Jet (GT-S8000B)
+Samsung Jet (SCH-F809)
+Samsung Pixon (GT-M8800)
+Samsung Pixon (GT-M8800B)
+Samsung Pixon (GT-M8800C)
+Samsung Pixon (GT-M8800H)
+Samsung Pixon (GT-M8800J)
+Samsung Pixon (GT-M8800L)
+Samsung Pixon12 (GT-M8910)
+Samsung UltraTOUCH (GT-S8300)
+Samsung UltraTOUCH (GT-S8300C)
+Samsung UltraTOUCH (GT-S8300H)
+Samsung UltraTOUCH (GT-S8300V)
+Samsung Crest Solar (GT-E1107)
+Samsung Crest Solar (GT-E1101C)
+Samsung Crest Solar (GT-E1107L)
+Samsung Craft (SCH-R900)
+Samsung Strive (SGH-A687)
+Samsung Flight (SGH-A727)
+Samsung Flight (SGH-A797)
+Samsung Flight II (SGH-A927)
+Samsung Sunburst (SGH-A697)
+Samsung GT-B9388
+Samsung SM-G9098
+Samsung SM-G9198
+Samsung Leadership 8 (SM-G9298)
+Samsung SGH-D600
+Samsung Soul (SGH-U900)
+Samsung Giorgio Armani (SGH-P520)
+Samsung GT-S3600
+Samsung GT-C5212
+Samsung GT-C5212I
+Samsung SGH-D980
+Samsung SGH-F480I
+Samsung SGH-F480V
+Samsung SGH-F488
+Samsung SGH-F480
+Samsung SGH-F480T
+Samsung SGH-F480L
+Samsung SGH-F480R
+Samsung SGH-F480H
+Samsung SGH-F488E
+Samsung SGH-F488i
+Samsung GT-S7520U
+Samsung GT-S7520
+Samsung Xplorer (GT-B2100)
+Samsung SGH-D820
+Samsung SGH-A127
+Samsung GT-E1150
+Samsung GT-E1150I
+Samsung GT-E1150C
+Samsung GT-E1151
+Samsung GT-E1153
+Samsung GT-E1153I
+Samsung GT-S8200
+Samsung GT-E1155L
+Samsung GT-E1190
+Samsung GT-B7722
+Samsung GT-B7732
+Samsung GT-B7732U
+Samsung GT-S5820
+Samsung Diva (GT-S7070)
+Samsung SGH-S300
+Samsung Emporio Armani (GT-M7500)
+Samsung Serene (SGH-E910)
+Samsung Stratus (GT-C3050)
+Samsung Vodafone 360 H1 (GT-I8320)
+Samsung Vodafone 360 H2 (GT-I8330)
+Samsung Marvel (GT-S5560)
+Samsung Xcover 271 (GT-B2710)
+Samsung Xcover 271 (GT-B2710D)
+Samsung Ultra b (GT-S7220)
+Samsung Scarlet (SGH-T659)
+Samsung Redwood (GT-I8800)
+Samsung Redwood LTE (GT-I8805)
+Samsung SGH-F210
+Samsung GT-E1100
+Samsung GT-E1105T
+Samsung GT-E1100L
+Samsung GT-E1100C
+Samsung Vodafone 360 M1 (GT-I6410)
+Samsung Vodafone 360 M2 (GT-I6420)
+Samsung SGH-T200
+Samsung GT-S5200
+Samsung GT-E1080T
+Samsung Giorgio Armani (GT-B7620)
+Samsung Diva folder (GT-S5150)
+Samsung Ultra s (GT-S7350)
+Samsung GT-C6625
+Samsung GT-C6625V
+Samsung GT-S5580
+Samsung GT-E1210
+Samsung SGH-810
+Samsung SGH-A300
+Samsung SGH-A300E
+Samsung Galaxy A (SHW-M100S)
+Samsung SGH-E700
+Samsung SGH-D500
+Samsung SGH-C100
+Samsung SGH-C100G
+Samsung SGH-E250
+Samsung SGH-A100
+Samsung SGH-F700
+Samsung SGH-F700V
+Samsung GT-M8000
+Samsung AMOLED 12M (SCH-W880)
+Samsung SGH-D900
+Samsung SGH-S500
+Samsung SGH-F490
+Samsung SGH-F490V
+Samsung SGH-R220
+Samsung SGH-X820
+Samsung SGH-T100
+Samsung SGH-G800
+Samsung SGH-S100
+Samsung SGH-X200
+Samsung SGH-X208
+Samsung SGH-X830
+Samsung SGH-F300
+Samsung SGH-L700
+Samsung SGH-U600
+Samsung SGH-U700
+Samsung SGH-G810
+Samsung SGH-J700
+Samsung SGH-J700I
+Samsung SGH-J700V
+Samsung SGH-2100
+Samsung SGH-A200
+Samsung SGH-R210
+Samsung SGH-X140
+Samsung Soul b (SGH-U800)
+Samsung SGH-A777
+Samsung SGH-G600
+Samsung Ego (GT-S9402)
+Samsung SGH-P930
+Samsung GT-M3310
+Samsung GT-M3310L
+Samsung AMOLED 3D (SCH-W960)
+Samsung SGH-P310
+Samsung SGH-F500
+Samsung SGH-F508
+Samsung SGH-Z720
+Samsung GT-I7110
+Samsung GT-I7680
+Samsung Haptic AMOLED (SCH-W850)
+Samsung Haptic AMOLED (SPH-W8500)
+Samsung Haptic AMOLED (SPH-W8550)
+Samsung SGH-U300
+Samsung GT-S5630C
+Samsung GT-S5680
+Samsung GT-S5611
+Samsung GT-S5611V
+Samsung GT-M3110
+Samsung SGH-D880
+Samsung GT-B2700
+Samsung SGH-P960
+Samsung Eco (GT-S5500)
+Samsung SGH-Z370
+Samsung SGH-E390
+Samsung Xcover (GT-E2370)
+Samsung Xcover 550 (SM-B550H)
+Samsung Code (SCH-I220)
+Samsung Instinct HD (SPH-M850)
+Samsung SGH-A657
+Samsung SCH-B100
+Samsung SGH-B100I
+Samsung SGH-N100
+Samsung SGH-Z110
+Samsung Ace (SPH-I325)
+Samsung Access (SGH-A827)
+Samsung GT-B6620
+Samsung GT-B6625
+Samsung SGH-250
+Samsung SGH-500
+Samsung SGH-600
+Samsung SGH-800
+Samsung SGH-2200
+Samsung SGH-2400
+Samsung SH-100
+Samsung SPH-1000
+Samsung Glyde (SCH-U940)
+Samsung SPH-W7100
+Samsung SGH-A747N
+Samsung SGH-I788
+Samsung SGH-B130R
+Samsung SGH-C178
+Samsung SGH-C200
+Samsung SGH-C208
+Samsung SGH-N710
+Samsung SGH-C200S
+Samsung SGH-C207
+Samsung SGH-C207L
+Samsung SGH-C268
+Samsung SGH-E848
+Samsung SGH-E848I
+Samsung SGH-F338
+Samsung SGH-L300
+Samsung SGH-L760V
+Samsung SGH-T249R
+Samsung SGH-2100C
+Samsung SGH-E860V
+Samsung SGH-E200
+Samsung SGH-E200B
+Samsung SGH-D780
+Samsung SGH-T199
+Samsung SGH-i321
+Samsung SGH-i321N
+Samsung SGH-A561
+Samsung SGH-S169
+Samsung SGH-Z368
+Samsung SGH-T410
+Samsung SGH-T300
+Samsung SGH-P908
+Samsung SGH-P908T
+Samsung SGH-P210
+Samsung SGH-P108
+Samsung SGH-N707
+Samsung SGH-N350
+Samsung SGH-M118
+Samsung SGH-L750
+Samsung SGH-J160
+Samsung SGH-I610
+Samsung SGH-I568
+Samsung SGH-i688
+Samsung SGH-I330
+Samsung SGH-i326
+Samsung SGH-i326N
+Samsung SGH-i800
+Samsung SGH-H128
+Samsung SGH-F600
+Samsung SGH-F488I
+Samsung SGH-F266
+Samsung SGH-E906
+Samsung SGH-E786
+Samsung SGH-E746
+Samsung SGH-E576
+Samsung SGH-E496
+Samsung SGH-E498
+Samsung SGH-E356
+Samsung SGH-E351L
+Samsung SGH-E351
+Samsung SGH-E110
+Samsung SGH-D836
+Samsung SGH-D806
+Samsung SGH-D610
+Samsung SGH-D406
+Samsung SGH-C506
+Samsung SGH-C426
+Samsung SGH-C425
+Samsung SGH-C421
+Samsung SGH-C420L
+Samsung SGH-C420
+Samsung SGH-C416
+Samsung SGH-C280
+Samsung SGH-C278
+Samsung SGH-C276
+Samsung SGH-C276L
+Samsung SGH-C266
+Samsung SGH-C166
+Samsung SGH-C165
+Samsung SGH-C161
+Samsung SGH-C145
+Samsung SGH-C126
+Samsung SGH-C108
+Samsung SGH-C108T
+Samsung SGH-B460
+Samsung SGH-B310R
+Samsung SGH-B310
+Samsung SGH-B270I
+Samsung SGH-B270
+Samsung SGH-B208
+Samsung SGH-B120
+Samsung SGH-A821
+Samsung SGH-A811
+Samsung SGH-A801
+Samsung SGH-A707C
+Samsung SGH-A226R
+Samsung SGH-A701
+Samsung SGH-A627
+Samsung SGH-A617
+Samsung SGH-A551
+Samsung SGH-A516
+Samsung SGH-A501
+Samsung SGH-A436
+Samsung SGH-A412
+Samsung SGH-A401i
+Samsung SGH-A401
+Samsung SGH-B520B
+Samsung SGH-B520V
+Samsung SGH-A247
+Samsung SGH-A157
+Samsung SGH-A157V
+Samsung SGH-2410
+Samsung SGH-600C
+Samsung SGH-2488
+Samsung SGH-1840
+Samsung SGH-C414Y
+Samsung SGH-C414R
+Samsung SGH-C414W
+Samsung SGH-C414M
+Samsung SGH-C414
+Samsung SGH-CC01
+Samsung SGH-CC01i
+Samsung SGH-D347T
+Samsung SGH-D407T
+Samsung SGH-E258
+Samsung SGH-E258I
+Samsung SGH-E258D
+Samsung SGH-E820N
+Samsung SGH-E820P
+Samsung SGH-E820T
+Samsung SGH-F265
+Samsung SGH-G508E
+Samsung SGH-G818
+Samsung SGH-J708
+Samsung SGH-J708I
+Samsung SGH-L708
+Samsung SGH-L708E
+Samsung SGH-M128
+Samsung SGH-M320
+Samsung SGH-A237
+Samsung Nori F (SHW-A200S)
+Samsung Nori F (SHW-A200K)
+Samsung Nori F2 (SHW-A280S)
+Samsung Nori F2 (SHW-A280K)
+Samsung Nori F2 (SHW-A280L)
+Samsung SCH-A220
+Samsung F Nori (SHW-A220S)
+Samsung F Nori (SHW-A220K)
+Samsung F Nori (SHW-A220L)
+Samsung SGH-A110
+Samsung SGH-M100
+Samsung SGH-N105
+Samsung SGH-Q100
+Samsung SGH-R200
+Samsung SGH-A400
+Samsung SGH-N300
+Samsung SGH-Q105
+Samsung Master 2G (SM-B510LL)
+Samsung Master 3G (SM-B510S)
+Samsung Master 3G (SM-B510K)
+Samsung Master Dual (SM-B520SL)
+Samsung SGH-N400
+Samsung SGH-N500
+Samsung SGH-N620
+Samsung SGH-Q200
+Samsung SGH-Q208
+Samsung SGH-Q300
+Samsung GT-E1180
+Samsung GT-S5270
+Samsung GT-C3752
+Samsung SGH-T528
+Samsung SGH-T528G
+Samsung GT-C3750
+Samsung SCH-I520
+Samsung GT-E2232
+Samsung GT-C3010
+Samsung GT-C3060
+Samsung GT-C3060R
+Samsung GT-S5296
+Samsung GT-C3110
+Samsung GT-C3212
+Samsung GT-C3260
+Samsung GT-C5130
+Samsung GT-C5510
+Samsung GT-E1070
+Samsung GT-E1085
+Samsung GT-E1085T
+Samsung GT-E1085F
+Samsung GT-E1085L
+Samsung GT-E1086
+Samsung GT-E1086i
+Samsung GT-E1086L
+Samsung GT-E1086W
+Samsung GT-E1087T
+Samsung GT-E1117
+Samsung GT-E1120
+Samsung GT-E1125
+Samsung GT-E1130
+Samsung GT-E1130B
+Samsung GT-E1160
+Samsung GT-E1282
+Samsung GT-E1282T
+Samsung GT-E1310
+Samsung GT-E1310C
+Samsung GT-E1310S
+Samsung GT-E1360
+Samsung GT-E1360B
+Samsung GT-E1390
+Samsung GT-E2100
+Samsung GT-E2100B
+Samsung GT-E2130
+Samsung GT-E2210
+Samsung GT-E2210B
+Samsung GT-E2250
+Samsung SGH-J165
+Samsung SGH-J165L
+Samsung GT-M2310
+Samsung GT-M2510
+Samsung GT-M2513
+Samsung SGH-A500
+Samsung SGH-A800
+Samsung SGH-T400
+Samsung SGH-V100
+Samsung SGH-D100
+Samsung SGH-D410
+Samsung SGH-D700
+Samsung SGH-E100
+Samsung SGH-E105
+Samsung SGH-E400
+Samsung SGH-E600
+Samsung SGH-E715
+Samsung SGH-i700
+Samsung SGH-P100
+Samsung SGH-P400
+Samsung SGH-P500
+Samsung SGH-P705
+Samsung SGH-S200
+Samsung SGH-T500
+Samsung SGH-T700
+Samsung SGH-V200
+Samsung SGH-X100
+Samsung SGH-X400
+Samsung SGH-X410
+Samsung SGH-X430
+Samsung SGH-X600
+Samsung SGH-Z100
+Samsung SGH-C110
+Samsung SGH-D428
+Samsung SGH-D488
+Samsung SGH-D710
+Samsung SGH-E300
+Samsung SGH-E310
+Samsung SGH-E330
+Samsung SGH-E410
+Samsung GT-E1207
+Samsung GT-E1207T
+Samsung SGH-E610
+Samsung SGH-E630
+Samsung SGH-E800
+Samsung SGH-E810
+Samsung SGH-E850
+Samsung SGH-i250
+Samsung SGH-i500
+Samsung SGH-i505
+Samsung SGH-i530
+Samsung SGH-P510
+Samsung SGH-P710
+Samsung SGH-P730
+Samsung SGH-X120
+Samsung SGH-X460
+Samsung SGH-X610
+Samsung SGH-X900
+Samsung SGH-X910
+Samsung SGH-Z105
+Samsung SGH-Z107
+Samsung SGH-C120
+Samsung SGH-C210
+Samsung SGH-C210C
+Samsung SGH-C216
+Samsung SGH-C230
+Samsung SGH-D510
+Samsung SGH-D550
+Samsung SGH-D720
+Samsung SGH-D728
+Samsung SGH-D730
+Samsung SGH-D800
+Samsung SGH-E340
+Samsung SGH-E350
+Samsung SGH-E360
+Samsung SGH-E360E
+Samsung SGH-E530
+Samsung SGH-E620
+Samsung SGH-E640
+Samsung SGH-E720
+Samsung SGH-E730
+Samsung SGH-E750
+Samsung SGH-E760
+Samsung SGH-E770
+Samsung SGH-E860
+Samsung SGH-E880
+Samsung SGH-i300
+Samsung SGH-i750
+Samsung SGH-P300
+Samsung SGH-P850
+Samsung SGH-P860
+Samsung SGH-S342
+Samsung SGH-S342i
+Samsung SGH-S410i
+Samsung SGH-S500i
+Samsung SGH-X150
+Samsung SGH-X480
+Samsung SGH-X490
+Samsung SGH-X620
+Samsung SGH-X660
+Samsung SGH-X700
+Samsung SGH-X800
+Samsung SGH-X810
+Samsung SGH-Z130
+Samsung SGH-Z140
+Samsung SGH-Z300
+Samsung SGH-Z320i
+Samsung SGH-Z500
+Samsung SGH-Z510
+Samsung SGH-Z540
+Samsung SGH-Z540V
+Samsung SGH-Z548
+Samsung SGH-Z700
+Samsung SGH-ZV10
+Samsung SGH-M188
+Samsung SGH-ZV30
+Samsung SGH-C130
+Samsung SGH-C130B
+Samsung SGH-C240
+Samsung SGH-C240L
+Samsung SGH-C300
+Samsung SGH-C308
+Samsung SGH-C400
+Samsung SGH-C400L
+Samsung SGH-D300
+Samsung SGH-D520
+Samsung SGH-D528
+Samsung SGH-D810
+Samsung SGH-D830
+Samsung SGH-D840
+Samsung SGH-D870
+Samsung SGH-E370
+Samsung SGH-E380
+Samsung SGH-E380I
+Samsung SGH-E388
+Samsung SGH-E420
+Samsung SGH-E480
+Samsung SGH-E488
+Samsung SGH-E490
+Samsung SGH-E490L
+Samsung SGH-E500
+Samsung SGH-E570
+Samsung SGH-E570V
+Samsung SGH-E690
+Samsung SGH-E780
+Samsung SGH-E870
+Samsung SGH-E890
+Samsung SGH-E898
+Samsung SGH-E900
+Samsung SGH-E900I
+Samsung SGH-E908
+Samsung SGH-i300X
+Samsung SGH-i308
+Samsung SGH-i310
+Samsung SGH-i320
+Samsung SGH-i320N
+Samsung SGH-i600
+Samsung SGH-i600V
+Samsung SGH-P200
+Samsung SGH-P900
+Samsung SGH-P910
+Samsung SGH-P920
+Samsung SGH-P940
+Samsung SGH-S400
+Samsung SGH-S400i
+Samsung SGH-S401
+Samsung SGH-S401i
+Samsung SGH-S501
+Samsung SGH-S501i
+Samsung SGH-T509
+Samsung SGH-T629
+Samsung SGH-X160
+Samsung SGH-X160L
+Samsung SGH-X210
+Samsung SGH-X300
+Samsung SGH-X500
+Samsung SGH-X510
+Samsung SGH-X510V
+Samsung SGH-X520
+Samsung SGH-X526
+Samsung SGH-X530
+Samsung SGH-X540
+Samsung SGH-X630
+Samsung SGH-X650
+Samsung SGH-X670
+Samsung SGH-X680
+Samsung SGH-X680V
+Samsung SGH-Z150
+Samsung SGH-Z230
+Samsung SGH-Z310
+Samsung SGH-Z330
+Samsung SGH-Z350
+Samsung SGH-Z400
+Samsung SGH-Z520
+Samsung SGH-Z550
+Samsung SGH-Z560
+Samsung SGH-Z560V
+Samsung SGH-Z600
+Samsung SGH-Z620
+Samsung SGH-Z650
+Samsung SGH-Z650i
+Samsung SGH-Z710
+Samsung SGH-ZV40
+Samsung SGH-ZV50
+Samsung SGH-A117
+Samsung SGH-A411
+Samsung SGH-A437
+Samsung SGH-A517
+Samsung SGH-A711
+Samsung SGH-A717
+Samsung SGH-A737
+Samsung SGH-A737N
+Samsung SGH-C140
+Samsung SGH-C160
+Samsung SGH-C160L
+Samsung SGH-C160G
+Samsung SGH-C160B
+Samsung SGH-C160M
+Samsung SGH-C160MB
+Samsung SGH-C170
+Samsung SGH-C180
+Samsung SGH-C250
+Samsung SGH-C258
+Samsung SGH-C260
+Samsung SGH-C260L
+Samsung SGH-C260M
+Samsung SGH-C260B
+Samsung SGH-C450
+Samsung SGH-C500
+Samsung SGH-C500L
+Samsung SGH-C520
+Samsung Duos (SGH-D880)
+Samsung SGH-D900i
+Samsung SGH-E210
+Samsung SGH-E230
+Samsung SGH-E230L
+Samsung SGH-E590
+Samsung SGH-E740
+Samsung SGH-E790
+Samsung SGH-E830
+Samsung SGH-X180
+Samsung SGH-E840
+Samsung SGH-E950
+Samsung SGH-F200
+Samsung SGH-F250
+Samsung SGH-F250L
+Samsung SGH-F330
+Samsung SGH-F510
+Samsung SGH-F520
+Samsung SGH-i400
+Samsung SGH-i450
+Samsung SGH-i520
+Samsung SGH-i550
+Samsung SGH-i560
+Samsung SGH-i560V
+Samsung SGH-i620
+Samsung SGH-i620V
+Samsung SGH-i710
+Samsung SGH-i780
+Samsung SGH-J200
+Samsung SGH-J600
+Samsung SGH-J600V
+Samsung SGH-J610
+Samsung SGH-J618
+Samsung SGH-J750
+Samsung SGH-L600
+Samsung SGH-L608
+Samsung SGH-L760
+Samsung SGH-M300
+Samsung SGH-M300V
+Samsung SGH-M600
+Samsung SGH-M610
+Samsung SGH-P110
+Samsung SGH-P110V
+Samsung SGH-P180
+Samsung SGH-P260
+Samsung SGH-S720
+Samsung SGH-S720i
+Samsung SGH-S730i
+Samsung SGH-T409
+Samsung SGH-T429
+Samsung Keystone II (GT-E1205T)
+Samsung Keystone 3 (SM-B105E)
+Samsung Keystone 3 (SM-B109E)
+Samsung GT-E1205Q
+Samsung GT-E1205
+Samsung GT-E1205Y
+Samsung SGH-T439
+Samsung Beat (SGH-T539)
+Samsung SGH-T639
+Samsung Blast (SGH-T729)
+Samsung Katalyst (SGH-T739)
+Samsung SGH-U100
+Samsung SGH-X550
+Samsung SGH-Z170
+Samsung SGH-Z240
+Samsung SGH-Z240E
+Samsung SGH-Z360
+Samsung SGH-Z630
+Samsung SGH-ZV60
+Samsung SGH-A637
+Samsung SGH-A746
+Samsung SGH-B100
+Samsung SGH-B100M
+Samsung SGH-B110
+Samsung SGH-B110L
+Samsung SGH-B110M
+Samsung SGH-B130
+Samsung SGH-B130L
+Samsung SGH-B130S
+Samsung SGH-B200
+Samsung SGH-B210
+Samsung SGH-B300
+Samsung SGH-B320
+Samsung SGH-B320R
+Samsung SGH-B500
+Samsung SGH-B510
+Samsung SGH-B520
+Samsung SGH-C270
+Samsung SGH-C270V
+Samsung SGH-C275
+Samsung SGH-C275L
+Samsung GT-C6620
+Samsung SGH-E200 ECO
+Samsung SGH-E215
+Samsung SGH-E215L
+Samsung SGH-E251
+Samsung SGH-E251L
+Samsung SGH-E251C
+Samsung SGH-E256
+Samsung GT-E1110
+Samsung GT-E1113
+Samsung GT-E1113C
+Samsung GT-E1410
+Samsung GT-E2510
+Samsung SGH-F110
+Samsung SGH-F268
+Samsung Beat (SGH-F270)
+Samsung SGH-F270I
+Samsung SGH-F275
+Samsung SGH-F275I
+Samsung SGH-F275L
+Samsung SGH-F278
+Samsung SGH-F278I
+Samsung SGH-F400
+Samsung Soul (SGH-G400)
+Samsung Soul (SGH-G400L)
+Samsung SGH-i200
+Samsung SGH-i640
+Samsung SGH-i640V
+Samsung SGH-i740
+Samsung SGH-i740C
+Samsung Saga (SCH-i770)
+Samsung Epix (SGH-i907)
+Samsung GT-I6210
+Samsung Impact b (SGH-B220)
+Samsung SGH-J150
+Samsung SGH-J150B
+Samsung SGH-J210
+Samsung SGH-J400
+Samsung SGH-J630
+Samsung Luxe (SGH-J800)
+Samsung SGH-L170
+Samsung SGH-L310
+Samsung SGH-L320
+Samsung SGH-L770
+Samsung SGH-L770S
+Samsung SGH-L770T
+Samsung SGH-L770V
+Samsung SGH-L870
+Samsung SGH-M110
+Samsung SGH-M130
+Samsung SGH-M130L
+Samsung SGH-M140
+Samsung SGH-M140L
+Samsung SGH-M150
+Samsung SGH-M150N
+Samsung SGH-M200
+Samsung SGH-M310
+Samsung SGH-M310L
+Samsung SGH-M310V
+Samsung SGH-M620
+Samsung SGH-M628
+Samsung SGH-P220
+Samsung SGH-P270
+Samsung GT-S7330
+Samsung SGH-T109
+Samsung SGH-T119
+Samsung SGH-T219
+Samsung SGH-T219S
+Samsung SGH-T219V
+Samsung SGH-T229
+Samsung SGH-T339
+Samsung SGH-T819
+Samsung SGH-V820
+Samsung SGH-V820L
+Samsung SGH-A167
+Samsung SGH-A177
+Samsung GT-B5702
+Samsung GT-B5712
+Samsung GT-B5712C
+Samsung GT-B5722
+Samsung GT-C5220
+Samsung SGH-P250
+Samsung GT-S3100
+Samsung GT-S3110
+Samsung GT-S3110C
+Samsung GT-S3500
+Samsung GT-S3500I
+Samsung GT-S3970
+Samsung GT-S5050
+Samsung GT-S5510
+Samsung GT-S6700
+Samsung GT-S6888
+Samsung SGH-T139
+Samsung SGH-T349
+Samsung SGH-T401
+Samsung SGH-T401G
+Samsung SCH-W259
+Samsung SCH-W299
+Samsung SPH-A460
+Samsung SCH-A310
+Samsung SGH-S105
+Samsung SPH-i330
+Samsung SPH-S100
+Samsung SPH-A400
+Samsung SGH-N625
+Samsung SGH-R225
+Samsung SGH-R225M
+Samsung SCH-N370
+Samsung SPH-N300
+Samsung SPH-i300
+Samsung SPH-A250
+Samsung SCH-N150
+Samsung SCH-T300
+Samsung SPH-N200
+Samsung SPH-N290
+Samsung SCH-A670
+Samsung SGH-X105
+Samsung SCH-A690
+Samsung SPH-A620
+Samsung SGH-P408
+Samsung SGH-S307
+Samsung SCH-A610
+Samsung SPH-A600
+Samsung SGH-S300M
+Samsung SCH-A530
+Samsung SGH-V205
+Samsung SGH-V206
+Samsung SPH-i700
+Samsung SPH-i500
+Samsung SCH-i600
+Samsung SPH-i600
+Samsung SPH-A540
+Samsung SPH-A520
+Samsung SPH-A500
+Samsung SPH-N240
+Samsung SPH-N400
+Samsung SGH-E335
+Samsung SPH-A740
+Samsung SGH-E635
+Samsung SCH-N330
+Samsung SGH-E315
+Samsung SGH-C225
+Samsung SPH-A700
+Samsung SCH-A770
+Samsung SGH-P716
+Samsung SGH-P735
+Samsung SPH-i550
+Samsung SGH-E316
+Samsung SGH-E317
+Samsung SPH-A760
+Samsung SGH-D415
+Samsung SGH-P107
+Samsung SPH-A680
+Samsung SCH-A685
+Samsung SCH-A790
+Samsung SCH-A795
+Samsung SCH-A650
+Samsung SPH-A660
+Samsung SGH-D307
+Samsung SGH-T309
+Samsung SGH-T309H
+Samsung SGH-T319
+Samsung SCH-A950
+Samsung SGH-D357
+Samsung VI-A820 (SPH-A820)
+Samsung SCH-A850
+Samsung PM-A840
+Samsung SPH-A560
+Samsung SPH-A860
+Samsung SGH-T209
+Samsung SGH-X495
+Samsung SGH-X495H
+Samsung SGH-X496
+Samsung SGH-X497
+Samsung SCH-A970
+Samsung SCH-A630
+Samsung MM-A880 (SPH-A880)
+Samsung SGH-E340E
+Samsung SCH-A570
+Samsung SCH-i730
+Samsung SPH-A800
+Samsung SGH-P207
+Samsung SGH-X475
+Samsung SGH-P777
+Samsung SGH-T609
+Samsung SCH-A930
+Samsung SGH-P858
+Samsung SPH-A960
+Samsung SPH-A580
+Samsung SGH-X507
+Samsung SGH-X506
+Samsung SGH-ZX10
+Samsung SGH-T809
+Samsung SPH-A900
+Samsung IP-830W (SCH-i830)
+Samsung MM-A940 (SPH-A940)
+Samsung Upstage (SPH-M620)
+Samsung SCH-U540
+Samsung Drift (SPH-A503)
+Samsung Heat (SPH-A303)
+Samsung Stripe (SGH-T329)
+Samsung SGH-T329S
+Samsung Snap (SCH-U340)
+Samsung SCH-U620
+Samsung SCH-U520
+Samsung SPH-M610
+Samsung SYNC (SGH-A707)
+Samsung SGH-T709
+Samsung SPH-M500
+Samsung SGH-T619
+Samsung Trace (SGH-T519)
+Samsung Nimbus (SCH-U420)
+Samsung SGH-C417
+Samsung Siren (SCH-A870)
+Samsung SCH-A645
+Samsung SGH-ZX20
+Samsung SPH-A420
+Samsung SCH-A990
+Samsung SPH-A640
+Samsung SGH-E320
+Samsung SLM (SGH-A747)
+Samsung SGH-A736
+Samsung Juke (SCH-U470)
+Samsung Gleam (SCH-U700)
+Samsung SCH-i760
+Samsung SCH-U410
+Samsung SCH-R200
+Samsung SCH-R400
+Samsung Fin (SPH-A513)
+Samsung SPH-M520
+Samsung GT-S5320
+Samsung Hue (SCH-R500)
+Samsung SPH-M300
+Samsung SPH-M510
+Samsung Wafer (SCH-R510)
+Samsung JetSet (SCH-R550)
+Samsung Sway (SCH-U650)
+Samsung Rant (SPH-M540)
+Samsung Highnote (SPH-M630)
+Samsung Knack (SCH-U310)
+Samsung Muse (SCH-U706)
+Samsung Factor (SPH-M260)
+Samsung SPH-M320
+Samsung SGH-A227
+Samsung SGH-A226
+Samsung SGH-T336
+Samsung SPH-Z400
+Samsung Slash (SPH-M310)
+Samsung MyShot (SCH-R430)
+Samsung Spex (SCH-R210)
+Samsung Spex (SCH-R210A)
+Samsung SCH-U550
+Samsung SCH-R300
+Samsung SCH-R610
+Samsung Mysto (SPH-A523)
+Samsung SCH-R410
+Samsung SCH-U430
+Samsung Tint (SCH-R420)
+Samsung Smooth (SCH-U350)
+Samsung Trance (SCH-U490)
+Samsung SGH-T301
+Samsung SGH-T301G
+Samsung SGH-T201
+Samsung SGH-T201G
+Samsung SGH-T101
+Samsung SGH-T101G
+Samsung Finesse (SCH-R810)
+Samsung SCH-R211
+Samsung TwoStep (SCH-R470)
+Samsung Byline (SCH-R310)
+Samsung Hue II (SCH-R600)
+Samsung Delve (SCH-R800)
+Samsung SGH-A137
+Samsung SPH-M330
+Samsung SPH-M240
+Samsung Vice (SCH-R560)
+Samsung SGH-T404
+Samsung SGH-T404G
+Samsung Reclaim (SPH-M560)
+Samsung Highlight (SGH-T749)
+Samsung MyShot II (SCH-R460)
+Samsung Mantra (SPH-M340)
+Samsung SGH-T239
+Samsung Gloss (SCH-U440)
+Samsung GT-B5210U
+Samsung SC-1000
+Samsung SH-770
+Samsung SCH-100
+Samsung SCH-100S
+Samsung SCH-1100
+Samsung SCH-811
+Samsung SCH-811S
+Samsung SCH-6200
+Samsung SCH-S230
+Samsung SPH-S2300
+Samsung Anycall Folder (SCH-800)
+Samsung Anycall Mini Folder (SCH-A100)
+Samsung SCH-3500
+Samsung SCH-3500S
+Samsung SCH-8500
+Samsung Anycall Dual Folder (SCH-A2000)
+Samsung UpRoar (SPH-M100)
+Samsung SCH-X420
+Samsung SCH-X430
+Samsung SPH-A2100
+Samsung Anycall Benz (SPH-E3200)
+Samsung Anycall Benz (SPH-E3200A)
+Samsung Anycall Benz (SCH-E470)
+Samsung Anycall Benz (SCH-E470A)
+Samsung Anycall Benz (SPH-E3250)
+Samsung Anycall Benz (SPH-E3250A)
+Samsung SCH-V420
+Samsung SCH-V490
+Samsung SCH-V500
+Samsung SCH-V600
+Samsung SCH-V650
+Samsung SCH-V700
+Samsung SCH-V740
+Samsung SCH-V745
+Samsung SCH-V840
+Samsung SCH-F363
+Samsung SPH-G1000
+Samsung GT-C3250
+Samsung SCH-S270
+Samsung SCH-S310
+Samsung SPH-B2550
+Samsung SCH-B450
+Samsung SCH-V870
+Samsung SCH-V940
+Samsung SCH-B890
+Samsung SCH-B900
+Samsung SPH-B6550
+Samsung SPH-S4850
+Samsung SCH-B490
+Samsung SCH-V850
+Samsung SGH-i270
+Samsung SPH-B2300
+Samsung SPH-B2350
+Samsung SCH-B660
+Samsung SPH-B6650
+Samsung SPH-B6600
+Samsung SCH-B600
+Samsung SCH-B680
+Samsung SPH-B8250
+Samsung SCH-B820
+Samsung SCH-B850
+Samsung SCH-V410
+Samsung SCH-V540
+Samsung SCH-W270
+Samsung SPH-W2700
+Samsung SPH-W2900
+Samsung SCH-W330
+Samsung SCH-W390
+Samsung SCH-W410
+Samsung SCH-W420
+Samsung SCH-W460
+Samsung SCH-W579
+Samsung SPH-W5000
+Samsung SCH-W690
+Samsung SCH-W720
+Samsung SCH-W750
+Samsung SCH-W770
+Samsung SPH-W8300
+Samsung SPH-W8400
+Samsung SCH-W860
+Samsung SCH-W890
+Samsung SCH-W900
+Samsung SPH-W9000
+Samsung SPH-W9050
+Samsung SCH-S250
+Samsung SCH-S380
+Samsung SPH-S3900
+Samsung SH-700
+Samsung SH-710
+Samsung SH-810
+Samsung SGH-100
+Samsung SCH-700
+Samsung SCH-1500
+Samsung SCH-1000
+Samsung SGH-601C
+Samsung SGH-2100E
+Samsung STH-N271
+Samsung SGH-R200S
+Samsung SGH-R210S
+Samsung SGH-N288
+Samsung SGH-N600
+Samsung SPH-N195
+Samsung SGH-V200C
+Samsung SGH-X100A
+Samsung SGH-X600A
+Samsung SGH-X710
+Samsung SGH-T708
+Samsung SGH-E708
+Samsung SGH-D410C
+Samsung SGH-D418
+Samsung SGH-W109
+Samsung SGH-Z105U
+Samsung SGH-E310C
+Samsung SGH-D500E
+Samsung SGH-D508
+Samsung SGH-D500C
+Samsung SCH-E319
+Samsung SGH-D600E
+Samsung SGH-E330N
+Samsung SGH-E350E
+Samsung SGH-Z500V
+Samsung SGH-X700N
+Samsung SGH-E250V
+Samsung SGH-E250D
+Samsung SGH-E250L
+Samsung SGH-J600E
+Samsung SCH-U410T
+Samsung SCH-U510
+Samsung SGH-J700i
+Samsung SPH-M210
+Samsung SGH-E250i
+Samsung GT-E1050
+Samsung GT-E1080i
+Samsung GT-E1080W
+Samsung GT-E1080
+Samsung GT-E1080C
+Samsung GT-E1080F
+Samsung GT-E1081T
+Samsung GT-E1083C
+Samsung GT-E2121B
+Samsung GT-E2122
+Samsung 740SC
+Samsung SGH-200
+Samsung SGH-2100P
+Samsung SGH-2200C
+Samsung SCH-F679
+Samsung SGH-2210
+Samsung SGH-2300
+Samsung SCH-W110
+Samsung SCH-W120
+Samsung SGH-400
+Samsung SGH-550
+Samsung SGH-600E
+Samsung SGH-800C
+Samsung SGH-800C+
+Samsung SGH-A188
+Samsung SGH-A288
+Samsung SGH-A308
+Samsung SGH-A408
+Samsung SGH-A608
+Samsung SGH-A790
+Samsung SGH-A808
+Samsung SGH-D100A
+Samsung SGH-D108
+Samsung SCH-E100A
+Samsung SGH-E108
+Samsung SGH-E308
+Samsung SGH-E318
+Samsung SGH-E418
+Samsung SGH-E700A
+Samsung SGH-E710
+Samsung SGH-N188
+Samsung SGH-N200
+Samsung SGH-N618
+Samsung SGH-N620E
+Samsung SGH-N628
+Samsung SGH-N628E
+Samsung SGH-P400T
+Samsung SGH-P400V
+Samsung SGH-P408+
+Samsung SGH-P518
+Samsung SGH-P730C
+Samsung SGH-R208
+Samsung SGH-S108
+Samsung SGH-S208
+Samsung SGH-S308
+Samsung SGH-S408
+Samsung SGH-S508
+Samsung SGH-T108
+Samsung SGH-T108+
+Samsung SGH-T208
+Samsung SGH-T408
+Samsung SGH-T508
+Samsung SGH-T600
+Samsung SGH-T608
+Samsung SGH-V208
+Samsung SGH-X108
+Samsung SGH-X458
+Samsung SGH-X605
+Samsung SGH-X608
+Samsung SH-310
+Samsung SH-300
+Samsung SH-400
+Samsung SH-500
+Samsung SH-600
+Samsung SH-800
+Samsung SH-870
+Samsung SPH-W1100
+Samsung SPH-W1200
+Samsung SCH-A562
+Samsung SCH-A561
+Samsung SCH-A563
+Samsung SCH-A564
+Samsung SCH-A565
+Samsung SCH-A539
+Samsung SCH-X199
+Samsung SPH-A505
+Samsung SPH-E430
+Samsung SPH-E3300
+Samsung SGH-L768
+Samsung SGH-L768N
+Samsung SGH-i450V
+Samsung SGH-i450B
+Samsung SGH-i455L
+Samsung SGH-i458
+Samsung SCH-W340
+Samsung SCH-B250
+Samsung SPH-M250
+Samsung SGH-i608
+Samsung SCH-M620
+Samsung SCH-A150
+Samsung SCH-A410
+Samsung SCH-A815
+Samsung SCH-A915
+Samsung SPH-A920
+Samsung SPH-A920M
+Samsung SPH-A920B
+Samsung SCH-B179
+Samsung SPH-C2350
+Samsung SCH-C230
+Samsung SPH-C2300
+Samsung SPH-C3250
+Samsung SGH-C200N
+Samsung SGH-C200C
+Samsung SCH-E130
+Samsung SCH-E350
+Samsung SPH-E3900
+Samsung SCH-F309
+Samsung SGH-G100
+Samsung SCH-i509
+Samsung SCH-V770
+Samsung SCH-W531
+Samsung SPH-W7700
+Samsung SPH-W7750
+Samsung SGH-X566
+Samsung SGH-i408
+Samsung SGH-i550W
+Samsung 705SC
+Samsung Aladino Wi-Fi (WIP-6000m)
+Samsung SGH-C140I
+Samsung SGH-C140L
+Samsung SGH-F210L
+Samsung SGH-C128
+Samsung SGH-C158
+Samsung SGH-C158B
+Samsung SGH-C168
+Samsung SGH-C168B
+Samsung SGH-C188
+Samsung SGH-C238
+Samsung SGH-C288
+Samsung SGH-CC03
+Samsung SGH-D788
+Samsung SGH-D788I
+Samsung SGH-D808
+Samsung SGH-E378
+Samsung SGH-E808
+Samsung SGH-E820
+Samsung SGH-E838
+Samsung SGH-J706
+Samsung SGH-L288
+Samsung SGH-L878
+Samsung SGH-L878E
+Samsung SGH-P308
+Samsung SGH-X708
+Samsung SGH-i455
+Samsung SGH-i718
+Samsung SGH-U800E
+Samsung SGH-U900L
+Samsung SGH-U908
+Samsung SGH-U908E
+Samsung SGH-Z400V
+Samsung SGH-Z720V
+Samsung SGH-i520V
+Samsung SGH-R220S
+Samsung SGH-T509S
+Samsung SPH-V3000
+Samsung SPH-V3000SV
+Samsung SPH-V4200
+Samsung SPH-V4300
+Samsung SPH-V4400
+Samsung SPH-V4600
+Samsung SPH-V4900
+Samsung SPH-V5100
+Samsung SPH-V5400
+Samsung SPH-V6000
+Samsung SPH-V6050
+Samsung SPH-V6500
+Samsung SPH-V6800
+Samsung SPH-V6900
+Samsung SPH-V7300
+Samsung SPH-V7350
+Samsung SPH-V7400
+Samsung SPH-V7450
+Samsung SPH-V7800
+Samsung SPH-V7900
+Samsung SPH-V8400
+Samsung SPH-V8450
+Samsung SPH-V8900
+Samsung SPH-V8950
+Samsung SPH-V9000
+Samsung SPH-V9050
+Samsung SPH-V9100
+Samsung SPH-V9150
+Samsung SPH-V9500
+Samsung SPH-V9550
+Samsung SPH-V9600
+Samsung SPH-V9850
+Samsung SPH-V9900
+Samsung SGH-F258
+Samsung SPH-H1300
+Samsung SPH-B3100
+Samsung SCH-R335C
+Samsung GT-B3710
+Samsung GT-E2600
+Samsung SGH-T155
+Samsung SGH-T155G
+Samsung SGH-T105
+Samsung SGH-T105G
+Samsung SGH-T255
+Samsung SGH-T255G
+Samsung SCH-R355
+Samsung SGH-T330
+Samsung SGH-T340
+Samsung SGH-T340G
+Samsung SGH-T245
+Samsung SGH-T245G
+Samsung GT-C3520
+Samsung GT-S5610
+Samsung GT-S5610K
+Samsung SCH-W279
+Samsung GT-S3778
+Samsung GT-S3778V
+Samsung GT-S3710
+Samsung GT-E1230
+Samsung GT-C3560
+Samsung GT-E1182
+Samsung SPH-M360
+Samsung GT-E2230
+Samsung SGH-T259
+Samsung GT-E2330
+Samsung GT-E3210
+Samsung GT-E3309I
+Samsung Manhattan (GT-E3300)
+Samsung Manhattan (GT-E3300L)
+Samsung Manhattan (GT-E3309)
+Samsung GT-S3350
+Samsung GT-E2530
+Samsung GT-C3530
+Samsung GT-C3222
+Samsung SGH-A187
+Samsung GT-E1225
+Samsung GT-E2152
+Samsung 706SC
+Samsung 707SC
+Samsung 707SCII
+Samsung 708SC
+Samsung 709SC
+Samsung 730SC
+Samsung 731SC
+Samsung 804SS
+Samsung 805SC
+Samsung 820SC
+Samsung 821SC
+Samsung 830SC
+Samsung 840SC
+Samsung 920SC
+Samsung 941SC
+Samsung Haptic 8M (SCH-W740)
+Samsung Haptic ON (SCH-W600)
+Samsung GT-C3053
+Samsung Multi-Touch (SPH-M4650)
+Samsung Multi-Touch II (SPH-M4655)
+Samsung Ultra Messaging II (SPH-M4800)
+Samsung Ultra Messaging (SPH-M6200)
+Samsung SPH-M8100
+Samsung SPH-M8200
+Samsung Mondi (SWD-M100)
+Samsung Mondi (SWD-M100D)
+Samsung Entro (SPH-M270)
+Samsung SHC-Z120L
+Samsung SPH-W4700
+Samsung SPH-B3200
+Samsung SCH-S200
+Samsung SCH-V450
+Samsung SPH-X9000
+Samsung SPH-X9300
+Samsung SCH-W920
+Samsung SHW-A180S
+Samsung SCH-X290
+Samsung SPH-X4900
+Samsung SPH-X4909 
+Samsung SHW-A110S
+Samsung SHW-A110K
+Samsung Wise Classic (SHC-Z100S)
+Samsung Wise Modern (SHC-Z140S)
+Samsung SHC-Z160S
+Samsung SHW-A130S
+Samsung SHW-A130K
+Samsung SHW-M115S
+Samsung SWD-V100
+Samsung SWD-V300
+Samsung Anycall Shape (SHW-A210S)
+Samsung SHW-A240S
+Samsung SHW-A300K
+Samsung SHW-A300S
+Samsung SHW-A301S
+Samsung SHW-A305D
+Samsung SCH-200F
+Samsung SCH-370
+Samsung SPH-2000
+Samsung SPH-3000
+Samsung SPH-4000
+Samsung SPH-5000
+Samsung SPH-A1000
+Samsung SCH-S170
+Samsung SCH-M100
+Samsung SPH-M1000
+Samsung SPH-M1100
+Samsung SPH-8100
+Samsung SPH-8500
+Samsung SPH-8700
+Samsung SPH-8750
+Samsung SCH-870
+Samsung SPH-7000
+Samsung SPH-7700
+Samsung SCH-M210
+Samsung SPH-M2100
+Samsung SCH-A8000
+Samsung SPH-WP10
+Samsung SCH-M220
+Samsung SCH-U02
+Samsung SPH-I1050
+Samsung SCH-A7300
+Samsung SPH-A3000
+Samsung SPH-A3016
+Samsung SCH-V200
+Samsung SCH-X100
+Samsung SPH-A4000
+Samsung SPH-X1000
+Samsung SPH-A3018
+Samsung SPH-A5000
+Samsung SPH-A5019
+Samsung SCH-X130
+Samsung SCH-X137
+Samsung SCH-X150
+Samsung SCH-X350
+Samsung SPH-X1300
+Samsung SPH-X3500
+Samsung SCH-X460
+Samsung SPH-X4500
+Samsung SCH-X600
+Samsung SCH-X600D
+Samsung SPH-X6000
+Samsung SCH-X730
+Samsung SPH-X7700
+Samsung SPH-X8500
+Samsung SPH-W1000
+Samsung SCH-E135
+Samsung SCH-E140
+Samsung SCH-E200
+Samsung SPH-E2000
+Samsung SCH-E150
+Samsung SCH-E150M
+Samsung SCH-V330
+Samsung SCH-E160
+Samsung SCH-X800
+Samsung SPH-X9100
+Samsung SCH-X820
+Samsung SCH-E250
+Samsung SPH-E2500
+Samsung SPH-X4019
+Samsung SPH-X4200
+Samsung SPH-X4209
+Samsung SGH-T369
+Samsung SGH-T829
+Samsung SCH-i645
+Samsung SGH-J758
+Samsung SGH-E958
+Samsung SGH-J770
+Samsung SGH-X461
+Samsung SGH-X461L
+Samsung SGH-X466
+Samsung SGH-X576
+Samsung SGH-L258
+Samsung SGH-D888
+Samsung SGH-T419
+Samsung SGH-L400
+Samsung SGH-L400V
+Samsung SGH-E218
+Samsung SGH-E236
+Samsung SGH-M158
+Samsung SCH-B330
+Samsung SGH-J608
+Samsung SGH-E768
+Samsung SGH-U708
+Samsung SGH-U708E
+Samsung SGH-i858
+Samsung SGH-i839
+Samsung SGH-i760
+Samsung SGH-P318
+Samsung SGH-E736
+Samsung SGH-A706
+Samsung SGH-U608
+Samsung SGH-E116
+Samsung SGH-F308
+Samsung SGH-Z248
+Samsung SGH-C327
+Samsung SGH-Z720M
+Samsung SCH-579
+Samsung SGH-E428
+Samsung SGH-P738
+Samsung SGH-D606
+Samsung SGH-X481
+Samsung SGH-Z308
+Samsung SGH-ZM60
+Samsung Hype (SGH-A256)
+Samsung SGH-A301
+Samsung SGH-i728
+Samsung SCH-i329
+Samsung SCH-M830
+Samsung SCH-M470
+Samsung SCH-M480
+Samsung SCH-M600
+Samsung NEXiO XP40
+Samsung NEXiO XP30
+Samsung NEXiO S160
+Samsung NEXiO S165
+Samsung NEXiO S150
+Samsung NEXiO S151
+Samsung SCH-M400
+Samsung SGH-A766
+Samsung SGH-A796
+Samsung SGH-A836
+Samsung SGH-A885
+Samsung GT-C3610
+Samsung SGH-S341
+Samsung SGH-S341I
+Samsung SGH-U808
+Samsung SGH-SV60
+Samsung SGH-J808
+Samsung SGH-J808E
+Samsung SGH-Z610
+Samsung SGH-X560
+Samsung SGH-X560L
+Samsung SGH-S275
+Samsung SGH-S275M
+Samsung SGH-S275R
+Samsung SGH-S275G
+Samsung STH-N270
+Samsung STH-N275
+Samsung STH-N275C
+Samsung STH-N275D
+Samsung STH-N275M
+Samsung STH-N275S
+Samsung STH-N275T
+Samsung STH-N375
+Samsung STH-N395
+Samsung SGH-X156
+Samsung SGH-V804
+Samsung SGH-U200
+Samsung SGH-T279
+Samsung SGH-S710
+Samsung SGH-S710I
+Samsung SGH-P720
+Samsung SGH-P240
+Samsung SGH-J638
+Samsung SGH-C510
+Samsung SGH-C510L
+Samsung SGH-C510V
+Samsung SGH-C516
+Samsung GT-C3011
+Samsung SGH-A107
+Samsung GT-C6112
+Samsung GT-B9062
+Samsung Nori (GT-S5520)
+Samsung SCH-W509
+Samsung SGH-L810
+Samsung Steel (SGH-L810V)
+Samsung SGH-L811
+Samsung SCH-A105
+Samsung SCH-A105S
+Samsung SCH-A105G
+Samsung STH-A225
+Samsung STH-A225S
+Samsung STH-A225G
+Samsung STH-A255
+Samsung STH-A255S
+Samsung STH-A255G
+Samsung STH-A325
+Samsung STH-N255
+Samsung SCH-N255
+Samsung SGH-A197
+Samsung SCH-W559
+Samsung SCH-W569
+Samsung SCH-W599
+Samsung SCH-W599C
+Samsung 001SC
+Samsung Jitterbug OneTouch (SPH-A110)
+Samsung Jitterbug Dial (SPH-A120)
+Samsung Jitterbug Plus (SCH-R220)
+Samsung SPH-A1400
+Samsung SCH-X110
+Samsung SPH-X1100
+Samsung SCH-X147
+Samsung SCH-X300
+Samsung SPH-X3000
+Samsung SCH-X120
+Samsung SCH-X127
+Samsung SPH-X1200
+Samsung SCH-X140
+Samsung SCH-X200
+Samsung SPH-X2000
+Samsung SCH-X210
+Samsung SCH-X217
+Samsung SCH-X230
+Samsung SCH-X250
+Samsung SCH-X270
+Samsung SPH-X2500
+Samsung SPH-X2509
+Samsung SPH-X2700
+Samsung SPH-N2000
+Samsung SCH-X400
+Samsung SPH-X4000
