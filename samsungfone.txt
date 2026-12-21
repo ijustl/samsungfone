@@ -5368,7 +5368,7 @@ Samsung SCH-W920
 Samsung SHW-A180S
 Samsung SCH-X290
 Samsung SPH-X4900
-Samsung SPH-X4909 
+Samsung SPH-X4909
 Samsung SHW-A110S
 Samsung SHW-A110K
 Samsung Wise Classic (SHC-Z100S)
