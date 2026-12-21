@@ -3326,9 +3326,21 @@ Samsung Galaxy Y Pro Duos (GT-B5512B)
 Samsung Galaxy Y Pop (GT-S6108)
 
 27. Samsung Galaxy Young Series
-Samsung Galaxy Young
-Samsung Galaxy Young Duos
-Samsung Galaxy Young 2
+Samsung Galaxy Young (GT-S6310)
+Samsung Galaxy Young (GT-S6310N)
+Samsung Galaxy Young (GT-S6310L)
+Samsung Galaxy Young (GT-S6310B)
+Samsung Galaxy Young Duos (GT-S6312)
+Samsung Galaxy Young Duos TV (GT-S6313T)
+Samsung Galaxy Young 2 (SM-G130H)
+Samsung Galaxy Young 2 (SM-G130H/DS)
+Samsung Galaxy Young 2 (SM-G130HN)
+Samsung Galaxy Young 2 (SM-G130HN/DS)
+Samsung Galaxy Young 2 (SM-G130M)
+Samsung Galaxy Young 2 (SM-G130M/DS)
+Samsung Galaxy Young 2 (SM-G130BT)
+Samsung Galaxy Young 2 (SM-G130BU/DS)
+Samsung Galaxy Young 2 (SM-G130U)
 
 28. Samsung Galaxy Camera Series
 Samsung Galaxy Camera (EK-GC100)
