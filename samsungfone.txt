@@ -4006,7 +4006,6 @@ Samsung SGH-F480L
 Samsung SGH-F480R
 Samsung SGH-F480H
 Samsung SGH-F488E
-Samsung SGH-F488i
 Samsung GT-S7520U
 Samsung GT-S7520
 Samsung Xplorer (GT-B2100)
@@ -5093,7 +5092,6 @@ Samsung SGH-E250L
 Samsung SGH-J600E
 Samsung SCH-U410T
 Samsung SCH-U510
-Samsung SGH-J700i
 Samsung SPH-M210
 Samsung SGH-E250i
 Samsung GT-E1050
