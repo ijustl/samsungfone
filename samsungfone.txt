@@ -3944,6 +3944,7 @@ Samsung Google Nexus S (GT-I9023)
 Samsung Google Nexus S (SHW-M200)
 Samsung T-Mobile Sidekick 4G (SGH-T839)
 Samsung Galaxy Stardust (SM-S766C)
+Samsung Comment 2 (SCH-R390C)
 Samsung Yepp (YP-MB2)
 Samsung SGH-X427M
 Samsung SGH-X640
