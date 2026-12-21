@@ -2640,7 +2640,6 @@ Samsung Galaxy J3 (2016) (SM-J320N0)
 Samsung Galaxy J3 (2016) (SM-J320Y)
 Samsung Galaxy J3 (2016) (SM-J320YZ)
 Samsung Galaxy J3 (2016) (SM-J320ZN)
-Samsung Galaxy J3 (2016) (SM-J320A)
 Samsung Galaxy J3 (2016) (SM-J320P)
 Samsung Galaxy J3 (2016) (SM-J320R4)
 Samsung Galaxy J3 (2016) (SM-J320W8)
@@ -3566,10 +3565,12 @@ Samsung Galaxy Player 5.8 (YP-GP1)
 Samsung Galaxy 070 (YP-GI2)
 
 46. Samsung Galaxy Express Series
-Samsung Galaxy Express (GT-I8730/SGH-I437)
-Samsung Galaxy Express 2
+Samsung Galaxy Express (GT-I8730)
+Samsung Galaxy Express (GT-I8730T)
+Samsung Galaxy Express (SGH-I437)
+Samsung Galaxy Express 2 (SM-G3815)
 Samsung Galaxy Express 3 (SM-J120A)
-Samsung Galaxy Express Prime
+Samsung Galaxy Express Prime (SM-J320A)
 Samsung Galaxy Express Prime 2 (SM-J327A)
 Samsung Galaxy Express Prime 3 (SM-J337A)
 
