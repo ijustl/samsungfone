@@ -3586,14 +3586,17 @@ Samsung Intensity II (SCH-U460)
 Samsung Intensity III (SCH-U485)
 
 49. Samsung Rugby Series
-Samsung Rugby
-Samsung Rugby II
-Samsung Rugby 3
-Samsung Rugby 4
-Samsung Rugby Smart
-Samsung Galaxy Rugby
-Samsung Galaxy Rugby Pro
-Samsung Galaxy Rugby LTE
+Samsung Rugby (SGH-A836)
+Samsung Rugby (SGH-A837)
+Samsung Rugby II (SGH-A847)
+Samsung Rugby II (SGH-A847M)
+Samsung Rugby 3 (SGH-A997)
+Samsung Rugby 4 (SM-B780A)
+Samsung Rugby 4 (SM-B780W)
+Samsung Rugby Smart (SGH-I847)
+Samsung Galaxy Rugby (GT-S5690M)
+Samsung Galaxy Rugby Pro (SGH-I547)
+Samsung Galaxy Rugby LTE (SGH-I547C)
 
 50. Samsung Transform Series
 Samsung Transform (SPH-M920)
@@ -3601,16 +3604,24 @@ Samsung Transform Ultra (SPH-M930)
 
 51. Samsung Ch@t Series
 Samsung Ch@t (GT-B3410W)
-Samsung Ch@t 322
-Samsung Ch@t 335
-Samsung Ch@t 357
-Samsung Ch@t 333
-Samsung Ch@t 222
-Samsung Ch@t 350
-Samsung Ch@t 527
-Samsung Galaxy Chat (GT-B5330)
-Samsung Galaxy Chat (GT-B5330L)
-Samsung Galaxy Chat (GT-B5330B)
+Samsung Ch@t 322 (GT-C3222)
+Samsung Ch@t 322 Wi-Fi (GT-C3222W)
+Samsung Ch@t 335 (GT-S3350)
+Samsung Ch@t 335 (GT-S3353)
+Samsung Ch@t 357 (GT-S3570)
+Samsung Ch@t 357 Duos (GT-S3572)
+Samsung Ch@t 333 (GT-S3330)
+Samsung Ch@t 333 (GT-S3332)
+Samsung Ch@t 222 (GT-E2220)
+Samsung Ch@t 222 (GT-E2222)
+Samsung Ch@t 350 (GT-C3500)
+Samsung Ch@t 350 (GT-C3500L)
+Samsung Ch@t 527 (GT-S5270)
+Samsung Ch@t 527 (GT-S5270K)
+Samsung Ch@t 527 (GT-S5270L)
+Samsung Galaxy Ch@t (GT-B5330)
+Samsung Galaxy Ch@t (GT-B5330L)
+Samsung Galaxy Ch@t (GT-B5330B)
 
 52. Samsung Alias Series
 Samsung Alias (SCH-U740)
@@ -4324,7 +4335,6 @@ Samsung SGH-Q200
 Samsung SGH-Q208
 Samsung SGH-Q300
 Samsung GT-E1180
-Samsung GT-S5270
 Samsung GT-C3752
 Samsung SGH-T528
 Samsung SGH-T528G
@@ -5341,10 +5351,8 @@ Samsung GT-E3309I
 Samsung Manhattan (GT-E3300)
 Samsung Manhattan (GT-E3300L)
 Samsung Manhattan (GT-E3309)
-Samsung GT-S3350
 Samsung GT-E2530
 Samsung GT-C3530
-Samsung GT-C3222
 Samsung SGH-A187
 Samsung GT-E1225
 Samsung GT-E2152
