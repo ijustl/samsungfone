@@ -5464,6 +5464,16 @@ Samsung SCH-i645
 Samsung SGH-J758
 Samsung SGH-E958
 Samsung SGH-J770
+Samsung SGH-Z728
+Samsung SGH-X838
+Samsung SGH-X828
+Samsung SGH-X818
+Samsung SGH-X808
+Samsung SGH-X688
+Samsung SGH-X678
+Samsung SGH-X668
+Samsung SGH-X658
+Samsung SGH-X648
 Samsung SGH-X461
 Samsung SGH-X461L
 Samsung SGH-X466
