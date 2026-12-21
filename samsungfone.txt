@@ -1,10 +1,12 @@
 1. Samsung Galaxy Beam Series
-Samsung Haptic Beam (SPH-W7900)
-Samsung GT-I7410
-Samsung AMOLED Beam (SPH-W9600)
 Samsung Galaxy Beam (GT-I8520)
 Samsung Galaxy Beam (GT-I8530)
 Samsung Galaxy Beam 2 (SM-G3858)
+
+1.1. Phones not in this series but still have projectors
+Samsung Haptic Beam (SPH-W7900)
+Samsung GT-I7410
+Samsung AMOLED Beam (SPH-W9600)
 
 2. Samsung Galaxy Ace Series
 Samsung Galaxy Ace (GT-S5830)
