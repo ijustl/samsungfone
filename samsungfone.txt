@@ -5551,7 +5551,6 @@ Samsung NEXiO S151
 Samsung SCH-M400
 Samsung SGH-A766
 Samsung SGH-A796
-Samsung SGH-A836
 Samsung SGH-A885
 Samsung GT-C3610
 Samsung SGH-S341
