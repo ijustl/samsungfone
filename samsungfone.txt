@@ -3475,6 +3475,7 @@ Samsung Omnia Vision (940SC)
 33. Samsung Star Series
 Samsung Star (GT-S5230)
 Samsung Star La Fleur (GT-S5230)
+Samsung Star (GT-S5230A)
 Samsung Star (GT-S5233)
 Samsung Star (GT-S5233A)
 Samsung Star (GT-S5233S)
