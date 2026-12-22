@@ -3857,908 +3857,483 @@ Samsung Tocco Icon (GT-S5260)
 Samsung Tocco Lite 2 (GT-S5220)
 
 73. Miscellaneous
-Samsung Galaxy (GT-I7500)
-Samsung Galaxy (GT-I7500U)
-Samsung Galaxy (GT-I7500L)
-Samsung Galaxy (GT-I7500H)
-Samsung Galaxy Spica (GT-I5700)
-Samsung Galaxy Spica (GT-I5700L)
-Samsung Galaxy 5 (GT-I5500)
-Samsung Galaxy 5 (GT-I5500L)
-Samsung Galaxy 5 (GT-I5500B)
-Samsung Galaxy 5 (GT-I5500M)
-Samsung Galaxy 5 (GT-I5503)
-Samsung Galaxy 5 (GT-I5503T)
-Samsung Galaxy 5 (GT-I5508)
-Samsung Galaxy 551 (GT-I5510)
-Samsung Galaxy 551 (GT-I5510L)
-Samsung Galaxy 551 (GT-I5510M)
-Samsung Galaxy 551 (GT-I5510T)
-Samsung Galaxy 551 (GT-I5510B)
-Samsung Galaxy 3 (GT-I5800)
-Samsung Galaxy 3 (GT-I5800L)
-Samsung Galaxy Apollo (GT-I5801)
-Samsung Saturn (GT-I6500U)
-Samsung Galaxy Neo (SHW-M220L)
-Samsung Galaxy Gio (GT-S5660)
-Samsung Galaxy Gio (GT-S5660V)
-Samsung Galaxy Gio (GT-S5660M)
-Samsung Galaxy Gio (GT-S5660L)
-Samsung Galaxy Gio (SHW-M290S)
-Samsung Repp (SCH-R680)
-Samsung Galaxy Fit (GT-S5670)
-Samsung Galaxy Fit (GT-S5670B)
-Samsung Galaxy Fit (GT-S5670L)
-Samsung Galaxy Pro (GT-B7510)
-Samsung Galaxy Pro (GT-B7510B)
-Samsung Galaxy Pro (GT-B7510L)
-Samsung Galaxy Precedent (SCH-M828C)
-Samsung Admire (SCH-R720)
-Samsung Galaxy Admire (SCH-R820)
-Samsung Galaxy Admire 2 (SCH-R830C)
-Samsung Galaxy M Style (SHW-M340S)
-Samsung Galaxy M Style (SHW-M340K)
-Samsung Galaxy M Style (SHW-M340L)
-Samsung Galaxy Reverb (SPH-M950)
-Samsung Galaxy Appeal (SGH-I827)
-Samsung Galaxy Discover (SGH-S730M)
-Samsung Galaxy Stellar 4G (SCH-I200)
-Samsung Galaxy Rush (SPH-M830)
-Samsung Galaxy Centura (SCH-S738C)
-Samsung Galaxy Light (SGH-T399)
-Samsung Galaxy Light (SGH-T399N)
-Samsung Conquer 4G (SPH-D600)
-Samsung Galaxy Infinite (SCH-I759)
-Samsung :) Smiley (SGH-T359)
-Samsung Galaxy M Pro (GT-B7800)
-Samsung Galaxy M Pro 2 (GT-B7810)
-Samsung Galaxy M Pro 2 (GT-B7810L)
-Samsung Galaxy Active Neo (SC-01H)
-Samsung Galaxy J (SC-02F)
-Samsung Galaxy J (SGH-N075T)
-Samsung Galaxy W (GT-I8150)
-Samsung Galaxy W (GT-I8150T)
-Samsung Galaxy W (SGH-T679)
-Samsung Galaxy W (SGH-T679M)
-Samsung Transfix (SCH-R730)
-Samsung Brightside (SCH-U380)
-Samsung Preston (GT-S5600)
-Samsung Preston (GT-S5600B)
-Samsung Preston (GT-S5600L)
-Samsung Preston (GT-S5600H)
-Samsung Preston (GT-S5608U)
-Samsung Preston (GT-S5603)
-Samsung Preston (GT-S5603T)
-Samsung Preston (GT-S5600T)
-Samsung Blade (GT-S5600V)
-Samsung Galaxy Round (SM-G910S)
-Samsung Galaxy (GT-I8250)
-Samsung Galaxy (GT-I8258)
-Samsung Galaxy Victory 4G LTE (SPH-L300)
-Samsung Seek (SPH-M350)
-Samsung Profile (SCH-R580)
-Samsung Hennessy (SCH-W789)
-Samsung Blue Earth (GT-S7550)
-Samsung Replenish (SPH-M580)
-Samsung Evergreen (SGH-A667)
-Samsung INNOV8 (GT-I8510)
-Samsung INNOV8 (GT-I8510L)
-Samsung INNOV8 (GT-I8510C)
-Samsung INNOV8 (GT-I8510H)
-Samsung Galaxy Music (GT-S6010)
-Samsung Galaxy Music (GT-S6010L)
-Samsung Galaxy Music Duos (GT-S6012)
-Samsung Eternity (SGH-A867)
-Samsung Eternity II (SGH-A597)
-Samsung Acclaim (SCH-R880)
-Samsung Renown (SCH-U810)
-Samsung Tobi (GT-S3030)
-Samsung Memoir (SGH-T929)
-Samsung Magnet (SGH-A257)
-Samsung Intrepid (SPH-i350)
-Samsung Moment (SPH-M900)
-Samsung Caliber (SCH-R850)
-Samsung Caliber (SCH-R860)
-Samsung Galaxy Exhilarate (SGH-I577)
-Samsung Galaxy Nexus (GT-I9250)
-Samsung Galaxy Nexus (GT-I9250M)
-Samsung Galaxy Nexus (SCH-I515)
-Samsung Galaxy Nexus (GT-I9250T)
-Samsung Galaxy Nexus LTE (SPH-L700)
-Samsung Galaxy Nexus (SC-04D)
-Samsung Galaxy Nexus (SHW-M420S)
-Samsung Galaxy Nexus (SHW-M420K)
-Samsung Exhibit 4G (SGH-T759)
-Samsung Matrix phone (SPH-N270)
-Samsung Galaxy Avant (SM-G386T)
-Samsung Galaxy Avant (SM-G386T1)
-Samsung Array (SPH-M390)
-Samsung Character (SCH-R640)
-Samsung Contour (SCH-R250)
-Samsung DoubleTime (SGH-I857)
-Samsung Serenata (SGH-F310)
-Samsung Galaxy Axiom (SCH-R830)
-Samsung FlipShot (SCH-U900)
-Samsung Gem (SCH-I100)
-Samsung Trill (SCH-R520)
-Samsung Stunt (SCH-R100)
-Samsung Axle (SCH-R311)
-Samsung Exclaim (SPH-M550)
-Samsung Jitterbug J (SPH-A310)
-Samsung Reality (SCH-U820)
-Samsung Reality (SCH-U370)
-Samsung Exec (SCH-I225)
-Samsung Stride (SCH-R330)
-Samsung Galaxy Style Duos (SCH-I829)
-Samsung Haven (SCH-U320)
-Samsung Intercept (SPH-M910)
-Samsung Dart (SGH-T499)
-Samsung Dart (SGH-T499Y)
-Samsung Dart (SGH-T499V)
-Samsung Trender (SPH-M380)
-Samsung Chrono (SCH-R260)
-Samsung Suede (SCH-R710)
-Samsung Impression (SGH-A877)
-Samsung Forever (SGH-A886)
-Samsung Mythic (SGH-A897)
-Samsung Lindy (GT-M5650)
-Samsung Lindy (GT-M5650U)
-Samsung Propel (SGH-A767)
-Samsung Propel Pro (SGH-i627)
-Samsung Rogue (SCH-U960)
-Samsung Impact (SGH-T746)
-Samsung Comeback (SGH-T559)
-Samsung Instinct (SPH-M800)
-Samsung Instinct S30 (SPH-M810)
-Samsung Restore (SPH-M570)
-Samsung Restore (SPH-M575)
-Samsung Illusion (SCH-I110)
-Samsung Google Nexus S (GT-I9020)
-Samsung Google Nexus S (GT-I9020T)
-Samsung Google Nexus S (GT-I9020A)
-Samsung Google Nexus S (SPH-D720)
-Samsung Google Nexus S (GT-I9023)
-Samsung Google Nexus S (SHW-M200S)
-Samsung Google Nexus S (SHW-M200K)
-Samsung T-Mobile Sidekick 4G (SGH-T839)
-Samsung Galaxy Stardust (SM-S766C)
-Samsung Comment 2 (SCH-R390C)
-Samsung Yepp (YP-MB2)
-Samsung SGH-X427M
-Samsung SGH-X640
-Samsung SGH-X640C
-Samsung SGH-X427
-Samsung SGH-X636
-Samsung SGH-X450
-Samsung SGH-X426
-Samsung SGH-X426M
-Samsung Jet (GT-S8000)
-Samsung Jet (GT-S8003)
-Samsung Jet (GT-S8000C)
-Samsung Jet (GT-S8000H)
-Samsung Jet (GT-S8000L)
-Samsung Jet (GT-S8000B)
-Samsung Jet (SCH-F809)
-Samsung Pixon (GT-M8800)
-Samsung Pixon (GT-M8800B)
-Samsung Pixon (GT-M8800C)
-Samsung Pixon (GT-M8800H)
-Samsung Pixon (GT-M8800J)
-Samsung Pixon (GT-M8800L)
-Samsung Pixon12 (GT-M8910)
-Samsung UltraTOUCH (GT-S8300)
-Samsung UltraTOUCH (GT-S8300C)
-Samsung UltraTOUCH (GT-S8300H)
-Samsung UltraTOUCH (GT-S8300V)
-Samsung Crest Solar (GT-E1107)
-Samsung Crest Solar (GT-E1101C)
-Samsung Crest Solar (GT-E1107L)
-Samsung Craft (SCH-R900)
-Samsung Strive (SGH-A687)
-Samsung Flight (SGH-A727)
-Samsung Flight (SGH-A797)
-Samsung Flight II (SGH-A927)
-Samsung Sunburst (SGH-A697)
-Samsung GT-B9388
-Samsung SGH-D600
-Samsung Soul (SGH-U900)
-Samsung Giorgio Armani (SGH-P520)
-Samsung GT-S3600
-Samsung GT-C5212
-Samsung GT-C5212I
-Samsung SGH-D980
-Samsung SGH-F480V
-Samsung SGH-F488
-Samsung SGH-F480T
-Samsung SGH-F480L
-Samsung SGH-F480R
-Samsung SGH-F480H
-Samsung SGH-F488E
-Samsung GT-S7520U
-Samsung GT-S7520
-Samsung Xplorer (GT-B2100)
-Samsung SGH-D820
-Samsung SGH-A127
-Samsung GT-E1150
-Samsung GT-E1150I
-Samsung GT-E1150C
-Samsung GT-E1151
-Samsung GT-E1153
-Samsung GT-E1153I
-Samsung GT-S8200
-Samsung GT-E1155L
-Samsung GT-E1190
-Samsung GT-B7722
-Samsung GT-B7732
-Samsung GT-B7732U
-Samsung GT-S5820
-Samsung Diva (GT-S7070)
-Samsung SGH-S300
-Samsung Emporio Armani (GT-M7500)
-Samsung Serene (SGH-E910)
-Samsung Stratus (GT-C3050)
-Samsung Vodafone 360 H1 (GT-I8320)
-Samsung Vodafone 360 H2 (GT-I8330)
-Samsung Marvel (GT-S5560)
-Samsung Xcover 271 (GT-B2710)
-Samsung Xcover 271 (GT-B2710D)
-Samsung Ultra b (GT-S7220)
-Samsung Scarlet (SGH-T659)
-Samsung Redwood (GT-I8800)
-Samsung Redwood LTE (GT-I8805)
-Samsung SGH-F210
-Samsung GT-E1100
-Samsung GT-E1105T
-Samsung GT-E1100L
-Samsung GT-E1100C
-Samsung Vodafone 360 M1 (GT-I6410)
-Samsung Vodafone 360 M2 (GT-I6420)
-Samsung SGH-T200
-Samsung GT-S5200
-Samsung GT-E1080T
-Samsung Giorgio Armani (GT-B7620)
-Samsung Diva folder (GT-S5150)
-Samsung Ultra s (GT-S7350)
-Samsung GT-C6625
-Samsung GT-C6625V
-Samsung GT-S5580
-Samsung GT-E1210
-Samsung SGH-810
-Samsung SGH-A300
-Samsung SGH-A300E
-Samsung Galaxy A (SHW-M100S)
-Samsung SGH-E700
-Samsung SGH-D500
-Samsung SGH-C100
-Samsung SGH-C100G
-Samsung SGH-E250
-Samsung SGH-A100
-Samsung SGH-F700
-Samsung SGH-F700V
-Samsung GT-M8000
-Samsung AMOLED 12M (SCH-W880)
-Samsung SGH-D900
-Samsung SGH-S500
-Samsung SGH-F490
-Samsung SGH-F490V
-Samsung SGH-R220
-Samsung SGH-X820
-Samsung SGH-T100
-Samsung SGH-G800
-Samsung SGH-S100
-Samsung SGH-X200
-Samsung SGH-X208
-Samsung SGH-X830
-Samsung SGH-F300
-Samsung SGH-L700
-Samsung SGH-U600
-Samsung SGH-U700
-Samsung SGH-G810
-Samsung SGH-J700
-Samsung SGH-J700I
-Samsung SGH-J700V
-Samsung SGH-2100
-Samsung SGH-A200
-Samsung SGH-R210
-Samsung SGH-X140
-Samsung Soul b (SGH-U800)
-Samsung SGH-A777
-Samsung SGH-G600
-Samsung Ego (GT-S9402)
-Samsung SGH-P930
-Samsung GT-M3310
-Samsung GT-M3310L
-Samsung AMOLED 3D (SCH-W960)
-Samsung SGH-P310
-Samsung SGH-F500
-Samsung SGH-F508
-Samsung SGH-Z720
-Samsung GT-I7110
-Samsung GT-I7680
-Samsung Haptic AMOLED (SCH-W850)
-Samsung Haptic AMOLED (SPH-W8500)
-Samsung Haptic AMOLED (SPH-W8550)
-Samsung SGH-U300
-Samsung GT-S5630C
-Samsung GT-S5680
-Samsung GT-S5611
-Samsung GT-S5611V
-Samsung GT-M3110
-Samsung GT-B2700
-Samsung SGH-P960
-Samsung Eco (GT-S5500)
-Samsung SGH-Z370
-Samsung SGH-E390
-Samsung Xcover (GT-E2370)
-Samsung Xcover 550 (SM-B550H)
-Samsung Code (SCH-I220)
-Samsung Instinct HD (SPH-M850)
-Samsung SGH-A657
-Samsung SCH-B100
-Samsung SGH-B100I
-Samsung SGH-N100
-Samsung SGH-Z110
-Samsung Ace (SPH-I325)
-Samsung Access (SGH-A827)
-Samsung GT-B6620
-Samsung GT-B6625
+
+73.1. Samsung phones whose model numbers use the SGH- prefix
+Samsung SGH-100
+Samsung SGH-200
 Samsung SGH-250
+Samsung SGH-400
 Samsung SGH-500
+Samsung SGH-550
 Samsung SGH-600
+Samsung SGH-600C
+Samsung SGH-600E
+Samsung SGH-601C
 Samsung SGH-800
-Samsung SGH-2200
-Samsung SGH-2400
-Samsung SH-100
-Samsung SPH-1000
-Samsung Glyde (SCH-U940)
-Samsung SPH-W7100
-Samsung SGH-A747N
-Samsung SGH-I788
-Samsung SGH-B130R
-Samsung SGH-C178
-Samsung SGH-C200
-Samsung SGH-C208
-Samsung SGH-N710
-Samsung SGH-C200S
-Samsung SGH-C207
-Samsung SGH-C207L
-Samsung SGH-C268
-Samsung SGH-E848
-Samsung SGH-E848I
-Samsung SGH-F338
-Samsung SGH-L300
-Samsung SGH-L760V
-Samsung SGH-T249R
+Samsung SGH-800C
+Samsung SGH-800C+
+Samsung SGH-810
+Samsung SGH-1840
+Samsung SGH-2100
 Samsung SGH-2100C
-Samsung SGH-E860V
-Samsung SGH-E200
-Samsung SGH-E200B
-Samsung SGH-D780
-Samsung SGH-T199
-Samsung SGH-i321
-Samsung SGH-i321N
-Samsung SGH-A561
-Samsung SGH-S169
-Samsung SGH-Z368
-Samsung SGH-T410
-Samsung SGH-T300
-Samsung SGH-P908
-Samsung SGH-P908T
-Samsung SGH-P210
-Samsung SGH-P108
-Samsung SGH-N707
-Samsung SGH-N350
-Samsung SGH-M118
-Samsung SGH-L750
-Samsung SGH-J160
-Samsung SGH-I610
-Samsung SGH-I568
-Samsung SGH-i688
-Samsung SGH-I330
-Samsung SGH-i326
-Samsung SGH-i326N
-Samsung SGH-i800
-Samsung SGH-H128
-Samsung SGH-F600
-Samsung SGH-F488I
-Samsung SGH-F266
-Samsung SGH-E906
-Samsung SGH-E786
-Samsung SGH-E746
-Samsung SGH-E576
-Samsung SGH-E496
-Samsung SGH-E498
-Samsung SGH-E356
-Samsung SGH-E351L
-Samsung SGH-E351
-Samsung SGH-E110
-Samsung SGH-D836
-Samsung SGH-D806
-Samsung SGH-D610
-Samsung SGH-D406
-Samsung SGH-C506
-Samsung SGH-C426
-Samsung SGH-C425
-Samsung SGH-C421
-Samsung SGH-C420L
-Samsung SGH-C420
-Samsung SGH-C416
-Samsung SGH-C280
-Samsung SGH-C278
-Samsung SGH-C276
-Samsung SGH-C276L
-Samsung SGH-C266
-Samsung SGH-C166
-Samsung SGH-C165
-Samsung SGH-C161
-Samsung SGH-C145
-Samsung SGH-C126
-Samsung SGH-C108
-Samsung SGH-C108T
-Samsung SGH-B460
-Samsung SGH-B310R
-Samsung SGH-B310
-Samsung SGH-B270I
-Samsung SGH-B270
-Samsung SGH-B208
-Samsung SGH-B120
-Samsung SGH-A821
-Samsung SGH-A811
-Samsung SGH-A801
-Samsung SGH-A707C
-Samsung SGH-A226R
-Samsung SGH-A701
-Samsung SGH-A627
-Samsung SGH-A617
-Samsung SGH-A551
-Samsung SGH-A516
-Samsung SGH-A501
-Samsung SGH-A436
-Samsung SGH-A412
-Samsung SGH-A401i
-Samsung SGH-A401
-Samsung SGH-B520B
-Samsung SGH-B520V
-Samsung SGH-A247
+Samsung SGH-2100E
+Samsung SGH-2100P
+Samsung SGH-2200
+Samsung SGH-2200C
+Samsung SGH-2210
+Samsung SGH-2300
+Samsung SGH-2400
+Samsung SGH-2410
+Samsung SGH-2488
+Samsung SGH-A100
+Samsung SGH-A107
+Samsung SGH-A110
+Samsung SGH-A117
+Samsung SGH-A127
+Samsung SGH-A137
 Samsung SGH-A157
 Samsung SGH-A157V
-Samsung SGH-2410
-Samsung SGH-600C
-Samsung SGH-2488
-Samsung SGH-1840
-Samsung SGH-C414Y
-Samsung SGH-C414R
-Samsung SGH-C414W
-Samsung SGH-C414M
-Samsung SGH-C414
-Samsung SGH-CC01
-Samsung SGH-CC01i
-Samsung SGH-D347T
-Samsung SGH-D407T
-Samsung SGH-E258
-Samsung SGH-E258I
-Samsung SGH-E258D
-Samsung SGH-E820N
-Samsung SGH-E820P
-Samsung SGH-E820T
-Samsung SGH-F265
-Samsung SGH-G508E
-Samsung SGH-G818
-Samsung SGH-J708
-Samsung SGH-J708I
-Samsung SGH-L708
-Samsung SGH-L708E
-Samsung SGH-M128
-Samsung SGH-M320
+Samsung SGH-A167
+Samsung SGH-A177
+Samsung SGH-A187
+Samsung SGH-A188
+Samsung SGH-A197
+Samsung SGH-A200
+Samsung SGH-A226
+Samsung SGH-A226R
+Samsung SGH-A227
 Samsung SGH-A237
-Samsung Nori F (SHW-A200S)
-Samsung Nori F (SHW-A200K)
-Samsung Nori F2 (SHW-A280S)
-Samsung Nori F2 (SHW-A280K)
-Samsung Nori F2 (SHW-A280L)
-Samsung SCH-A220
-Samsung F Nori (SHW-A220S)
-Samsung F Nori (SHW-A220K)
-Samsung F Nori (SHW-A220L)
-Samsung SGH-A110
-Samsung SGH-M100
-Samsung SGH-N105
-Samsung SGH-Q100
-Samsung SGH-R200
+Samsung SGH-A247
+Samsung Hype (SGH-A256)
+Samsung Magnet (SGH-A257)
+Samsung SGH-A288
+Samsung SGH-A300
+Samsung SGH-A300E
+Samsung SGH-A301
+Samsung SGH-A308
 Samsung SGH-A400
-Samsung SGH-N300
-Samsung SGH-Q105
-Samsung Master 2G (SM-B510LL)
-Samsung Master 3G (SM-B510S)
-Samsung Master 3G (SM-B510K)
-Samsung Master Dual (SM-B520SL)
-Samsung SGH-N400
-Samsung SGH-N500
-Samsung SGH-N620
-Samsung SGH-Q200
-Samsung SGH-Q208
-Samsung SGH-Q300
-Samsung GT-E1180
-Samsung GT-C3752
-Samsung SGH-T528
-Samsung SGH-T528G
-Samsung GT-C3750
-Samsung SCH-I520
-Samsung GT-E2232
-Samsung GT-C3010
-Samsung GT-C3060
-Samsung GT-C3060R
-Samsung GT-S5296
-Samsung GT-C3110
-Samsung GT-C3212
-Samsung GT-C5130
-Samsung GT-C5510
-Samsung GT-E1070
-Samsung GT-E1085
-Samsung GT-E1085T
-Samsung GT-E1085F
-Samsung GT-E1085L
-Samsung GT-E1086
-Samsung GT-E1086i
-Samsung GT-E1086L
-Samsung GT-E1086W
-Samsung GT-E1087T
-Samsung GT-E1117
-Samsung GT-E1120
-Samsung GT-E1125
-Samsung GT-E1130
-Samsung GT-E1130B
-Samsung GT-E1160
-Samsung GT-E1282
-Samsung GT-E1282T
-Samsung GT-E1310
-Samsung GT-E1310C
-Samsung GT-E1310S
-Samsung GT-E1360
-Samsung GT-E1360B
-Samsung GT-E1390
-Samsung GT-E2100
-Samsung GT-E2100B
-Samsung GT-E2130
-Samsung GT-E2210
-Samsung GT-E2210B
-Samsung GT-E2250
-Samsung SGH-J165
-Samsung SGH-J165L
-Samsung GT-M2310
-Samsung GT-M2510
-Samsung GT-M2513
-Samsung SGH-A500
-Samsung SGH-A800
-Samsung SGH-T400
-Samsung SGH-V100
-Samsung SGH-D100
-Samsung SGH-D410
-Samsung SGH-D700
-Samsung SGH-E100
-Samsung SGH-E105
-Samsung SGH-E400
-Samsung SGH-E600
-Samsung SGH-E715
-Samsung SGH-i700
-Samsung SGH-P100
-Samsung SGH-P400
-Samsung SGH-P500
-Samsung SGH-P705
-Samsung SGH-S200
-Samsung SGH-T500
-Samsung SGH-T700
-Samsung SGH-V200
-Samsung SGH-X100
-Samsung SGH-X400
-Samsung SGH-X410
-Samsung SGH-X430
-Samsung SGH-X600
-Samsung SGH-Z100
-Samsung SGH-C110
-Samsung SGH-D428
-Samsung SGH-D488
-Samsung SGH-D710
-Samsung SGH-E300
-Samsung SGH-E310
-Samsung SGH-E330
-Samsung SGH-E410
-Samsung GT-E1207
-Samsung GT-E1207T
-Samsung SGH-E610
-Samsung SGH-E630
-Samsung SGH-E800
-Samsung SGH-E810
-Samsung SGH-E850
-Samsung SGH-i250
-Samsung SGH-i500
-Samsung SGH-i505
-Samsung SGH-i530
-Samsung SGH-P510
-Samsung SGH-P710
-Samsung SGH-P730
-Samsung SGH-X120
-Samsung SGH-X460
-Samsung SGH-X610
-Samsung SGH-X900
-Samsung SGH-X910
-Samsung SGH-Z105
-Samsung SGH-Z107
-Samsung SGH-C120
-Samsung SGH-C210
-Samsung SGH-C210C
-Samsung SGH-C216
-Samsung SGH-C230
-Samsung SGH-D510
-Samsung SGH-D550
-Samsung SGH-D720
-Samsung SGH-D728
-Samsung SGH-D730
-Samsung SGH-D800
-Samsung SGH-E340
-Samsung SGH-E350
-Samsung SGH-E360
-Samsung SGH-E360E
-Samsung SGH-E530
-Samsung SGH-E620
-Samsung SGH-E640
-Samsung SGH-E720
-Samsung SGH-E730
-Samsung SGH-E750
-Samsung SGH-E760
-Samsung SGH-E770
-Samsung SGH-E860
-Samsung SGH-E880
-Samsung SGH-i300
-Samsung SGH-i750
-Samsung SGH-P300
-Samsung SGH-P850
-Samsung SGH-P860
-Samsung SGH-S342
-Samsung SGH-S342i
-Samsung SGH-S410i
-Samsung SGH-S500i
-Samsung SGH-X150
-Samsung SGH-X480
-Samsung SGH-X490
-Samsung SGH-X620
-Samsung SGH-X660
-Samsung SGH-X700
-Samsung SGH-X800
-Samsung SGH-X810
-Samsung SGH-Z130
-Samsung SGH-Z140
-Samsung SGH-Z300
-Samsung SGH-Z320i
-Samsung SGH-Z500
-Samsung SGH-Z510
-Samsung SGH-Z540
-Samsung SGH-Z540V
-Samsung SGH-Z548
-Samsung SGH-Z700
-Samsung SGH-ZV10
-Samsung SGH-M188
-Samsung SGH-ZV30
-Samsung SGH-C130
-Samsung SGH-C130B
-Samsung SGH-C240
-Samsung SGH-C240L
-Samsung SGH-C300
-Samsung SGH-C308
-Samsung SGH-C400
-Samsung SGH-C400L
-Samsung SGH-D300
-Samsung SGH-D520
-Samsung SGH-D528
-Samsung SGH-D810
-Samsung SGH-D830
-Samsung SGH-D840
-Samsung SGH-D870
-Samsung SGH-E370
-Samsung SGH-E380
-Samsung SGH-E380I
-Samsung SGH-E388
-Samsung SGH-E420
-Samsung SGH-E480
-Samsung SGH-E488
-Samsung SGH-E490
-Samsung SGH-E490L
-Samsung SGH-E500
-Samsung SGH-E570
-Samsung SGH-E570V
-Samsung SGH-E690
-Samsung SGH-E780
-Samsung SGH-E870
-Samsung SGH-E890
-Samsung SGH-E898
-Samsung SGH-E900
-Samsung SGH-E900I
-Samsung SGH-E908
-Samsung SGH-i300X
-Samsung SGH-i308
-Samsung SGH-i310
-Samsung SGH-i320
-Samsung SGH-i320N
-Samsung SGH-i600
-Samsung SGH-i600V
-Samsung SGH-P200
-Samsung SGH-P900
-Samsung SGH-P910
-Samsung SGH-P920
-Samsung SGH-P940
-Samsung SGH-S400
-Samsung SGH-S400i
-Samsung SGH-S401
-Samsung SGH-S401i
-Samsung SGH-S501
-Samsung SGH-S501i
-Samsung SGH-T509
-Samsung SGH-T629
-Samsung SGH-X160
-Samsung SGH-X160L
-Samsung SGH-X210
-Samsung SGH-X300
-Samsung SGH-X500
-Samsung SGH-X510
-Samsung SGH-X510V
-Samsung SGH-X520
-Samsung SGH-X526
-Samsung SGH-X530
-Samsung SGH-X540
-Samsung SGH-X630
-Samsung SGH-X650
-Samsung SGH-X670
-Samsung SGH-X680
-Samsung SGH-X680V
-Samsung SGH-Z150
-Samsung SGH-Z230
-Samsung SGH-Z310
-Samsung SGH-Z330
-Samsung SGH-Z350
-Samsung SGH-Z400
-Samsung SGH-Z520
-Samsung SGH-Z550
-Samsung SGH-Z560
-Samsung SGH-Z560V
-Samsung SGH-Z600
-Samsung SGH-Z620
-Samsung SGH-Z650
-Samsung SGH-Z650i
-Samsung SGH-Z710
-Samsung SGH-ZV40
-Samsung SGH-ZV50
-Samsung SGH-A117
+Samsung SGH-A401
+Samsung SGH-A401i
+Samsung SGH-A408
 Samsung SGH-A411
+Samsung SGH-A412
+Samsung SGH-A436
 Samsung SGH-A437
+Samsung SGH-A500
+Samsung SGH-A501
+Samsung SGH-A511
+Samsung SGH-A516
 Samsung SGH-A517
+Samsung SGH-A551
+Samsung SGH-A561
+Samsung Eternity II (SGH-A597)
+Samsung SGH-A608
+Samsung SGH-A617
+Samsung SGH-A627
+Samsung SGH-A637
+Samsung SGH-A657
+Samsung Evergreen (SGH-A667)
+Samsung Strive (SGH-A687)
+Samsung Sunburst (SGH-A697)
+Samsung SGH-A701
+Samsung SGH-A706
+Samsung SYNC (SGH-A707)
+Samsung SGH-A707C
 Samsung SGH-A711
 Samsung SGH-A717
+Samsung Flight (SGH-A727)
+Samsung SGH-A736
 Samsung SGH-A737
 Samsung SGH-A737N
-Samsung SGH-C140
-Samsung SGH-C160
-Samsung SGH-C160L
-Samsung SGH-C160G
-Samsung SGH-C160B
-Samsung SGH-C160M
-Samsung SGH-C160MB
-Samsung SGH-C170
-Samsung SGH-C180
-Samsung SGH-C250
-Samsung SGH-C258
-Samsung SGH-C260
-Samsung SGH-C260L
-Samsung SGH-C260M
-Samsung SGH-C260B
-Samsung SGH-C450
-Samsung SGH-C500
-Samsung SGH-C500L
-Samsung SGH-C520
-Samsung Duos (SGH-D880)
-Samsung SGH-D900i
-Samsung SGH-E210
-Samsung SGH-E230
-Samsung SGH-E230L
-Samsung SGH-E590
-Samsung SGH-E740
-Samsung SGH-E790
-Samsung SGH-E830
-Samsung SGH-X180
-Samsung SGH-E840
-Samsung SGH-E950
-Samsung SGH-F200
-Samsung SGH-F250
-Samsung SGH-F250L
-Samsung SGH-F330
-Samsung SGH-F510
-Samsung SGH-F520
-Samsung SGH-i400
-Samsung SGH-i450
-Samsung SGH-i520
-Samsung SGH-i550
-Samsung SGH-i560
-Samsung SGH-i560V
-Samsung SGH-i620
-Samsung SGH-i620V
-Samsung SGH-i710
-Samsung SGH-i780
-Samsung SGH-J200
-Samsung SGH-J600
-Samsung SGH-J600V
-Samsung SGH-J610
-Samsung SGH-J618
-Samsung SGH-J750
-Samsung SGH-L600
-Samsung SGH-L608
-Samsung SGH-L760
-Samsung SGH-M300
-Samsung SGH-M300V
-Samsung SGH-M600
-Samsung SGH-M610
-Samsung SGH-P110
-Samsung SGH-P110V
-Samsung SGH-P180
-Samsung SGH-P260
-Samsung SGH-S720
-Samsung SGH-S720i
-Samsung SGH-S730i
-Samsung SGH-T409
-Samsung SGH-T429
-Samsung Keystone II (GT-E1205T)
-Samsung Keystone 3 (SM-B105E)
-Samsung Keystone 3 (SM-B109E)
-Samsung GT-E1205Q
-Samsung GT-E1205
-Samsung GT-E1205Y
-Samsung SGH-T439
-Samsung Beat (SGH-T539)
-Samsung SGH-T639
-Samsung Blast (SGH-T729)
-Samsung Katalyst (SGH-T739)
-Samsung SGH-U100
-Samsung SGH-X550
-Samsung SGH-Z170
-Samsung SGH-Z240
-Samsung SGH-Z240E
-Samsung SGH-Z360
-Samsung SGH-Z630
-Samsung SGH-ZV60
-Samsung SGH-A637
 Samsung SGH-A746
+Samsung SLM (SGH-A747)
+Samsung SGH-A747N
+Samsung SGH-A766
+Samsung Propel (SGH-A767)
+Samsung SGH-A777
+Samsung SGH-A790
+Samsung SGH-A796
+Samsung Flight (SGH-A797)
+Samsung SGH-A800
+Samsung SGH-A801
+Samsung SGH-A808
+Samsung SGH-A811
+Samsung SGH-A821
+Samsung Access (SGH-A827)
+Samsung Eternity (SGH-A867)
+Samsung Impression (SGH-A877)
+Samsung SGH-A885
+Samsung Forever (SGH-A886)
+Samsung Mythic (SGH-A897)
+Samsung Flight II (SGH-A927)
 Samsung SGH-B100
+Samsung SGH-B100I
+Samsung SGH-B100K
 Samsung SGH-B100M
+Samsung SGH-B108
 Samsung SGH-B110
 Samsung SGH-B110L
 Samsung SGH-B110M
+Samsung SGH-B120
 Samsung SGH-B130
 Samsung SGH-B130L
+Samsung SGH-B130R
 Samsung SGH-B130S
+Samsung SGH-B130T
 Samsung SGH-B200
+Samsung SGH-B208
 Samsung SGH-B210
+Samsung Impact b (SGH-B220)
+Samsung SGH-B270
+Samsung SGH-B270I
 Samsung SGH-B300
+Samsung SGH-B310
+Samsung SGH-B310R
 Samsung SGH-B320
 Samsung SGH-B320R
+Samsung SGH-B460
 Samsung SGH-B500
 Samsung SGH-B510
 Samsung SGH-B520
+Samsung SGH-B520B
+Samsung SGH-B520V
+Samsung SGH-C100
+Samsung SGH-C100G
+Samsung SGH-C108
+Samsung SGH-C108T
+Samsung SGH-C110
+Samsung SGH-C120
+Samsung SGH-C126
+Samsung SGH-C128
+Samsung SGH-C130
+Samsung SGH-C130B
+Samsung SGH-C140
+Samsung SGH-C140I
+Samsung SGH-C140L
+Samsung SGH-C145
+Samsung SGH-C158
+Samsung SGH-C158B
+Samsung SGH-C160
+Samsung SGH-C160B
+Samsung SGH-C160G
+Samsung SGH-C160L
+Samsung SGH-C160M
+Samsung SGH-C160MB
+Samsung SGH-C161
+Samsung SGH-C165
+Samsung SGH-C166
+Samsung SGH-C168
+Samsung SGH-C168B
+Samsung SGH-C170
+Samsung SGH-C170B
+Samsung SGH-C178
+Samsung SGH-C180
+Samsung SGH-C188
+Samsung SGH-C200
+Samsung SGH-C200C
+Samsung SGH-C200N
+Samsung SGH-C200S
+Samsung SGH-C207
+Samsung SGH-C207L
+Samsung SGH-C208
+Samsung SGH-C210
+Samsung SGH-C210C
+Samsung SGH-C216
+Samsung SGH-C225
+Samsung SGH-C230
+Samsung SGH-C230C
+Samsung SGH-C238
+Samsung SGH-C240
+Samsung SGH-C240L
+Samsung SGH-C250
+Samsung SGH-C258
+Samsung SGH-C260
+Samsung SGH-C260B
+Samsung SGH-C260L
+Samsung SGH-C260M
+Samsung SGH-C266
+Samsung SGH-C268
 Samsung SGH-C270
 Samsung SGH-C270V
 Samsung SGH-C275
 Samsung SGH-C275L
-Samsung GT-C6620
+Samsung SGH-C276
+Samsung SGH-C276L
+Samsung SGH-C278
+Samsung SGH-C280
+Samsung SGH-C288
+Samsung SGH-C300
+Samsung SGH-C308
+Samsung SGH-C320
+Samsung SGH-C320C
+Samsung SGH-C327
+Samsung SGH-C400
+Samsung SGH-C400L
+Samsung SGH-C406
+Samsung SGH-C406L
+Samsung SGH-C408
+Samsung SGH-C414
+Samsung SGH-C414M
+Samsung SGH-C414R
+Samsung SGH-C414V
+Samsung SGH-C414W
+Samsung SGH-C414Y
+Samsung SGH-C416
+Samsung SGH-C417
+Samsung SGH-C420
+Samsung SGH-C420L
+Samsung SGH-C421
+Samsung SGH-C425
+Samsung SGH-C426
+Samsung SGH-C450
+Samsung SGH-C458
+Samsung SGH-C500
+Samsung SGH-C500L
+Samsung SGH-C506
+Samsung SGH-C510
+Samsung SGH-C510L
+Samsung SGH-C510V
+Samsung SGH-C516
+Samsung SGH-C520
+Samsung SGH-C3610
+Samsung SGH-CC01
+Samsung SGH-CC01i
+Samsung SGH-CC03
+Samsung SGH-D100
+Samsung SGH-D100A
+Samsung SGH-D108
+Samsung SGH-D300
+Samsung SGH-D307
+Samsung SGH-D347
+Samsung SGH-D347T
+Samsung SGH-D357
+Samsung SGH-D406
+Samsung SGH-D407
+Samsung SGH-D407T
+Samsung SGH-D410
+Samsung SGH-D410C
+Samsung SGH-D415
+Samsung SGH-D418
+Samsung SGH-D428
+Samsung SGH-D428F
+Samsung SGH-D488
+Samsung SGH-D500
+Samsung SGH-D500C
+Samsung SGH-D500E
+Samsung SGH-D508
+Samsung SGH-D510
+Samsung SGH-D520
+Samsung SGH-D528
+Samsung SGH-D550
+Samsung SGH-D600
+Samsung SGH-D600E
+Samsung SGH-D600i
+Samsung SGH-D606
+Samsung SGH-D608
+Samsung SGH-D610
+Samsung SGH-D700
+Samsung SGH-D710
+Samsung SGH-D720
+Samsung SGH-D728
+Samsung SGH-D730
+Samsung SGH-D780
+Samsung SGH-D788
+Samsung SGH-D788I
+Samsung SGH-D800
+Samsung SGH-D806
+Samsung SGH-D807
+Samsung SGH-D808
+Samsung SGH-D810
+Samsung SGH-D820
+Samsung SGH-D828
+Samsung SGH-D828E
+Samsung SGH-D830
+Samsung SGH-D836
+Samsung SGH-D838
+Samsung SGH-D840
+Samsung SGH-D870
+Samsung Duos (SGH-D880)
+Samsung SGH-D888
+Samsung SGH-D900
+Samsung SGH-D900E
+Samsung SGH-D900i
+Samsung SGH-D908
+Samsung SGH-D908I
+Samsung SGH-D980
+Samsung SGH-D988
+Samsung SGH-E100
+Samsung SGH-E100A
+Samsung SGH-E105
+Samsung SGH-E105T
+Samsung SGH-E108
+Samsung SGH-E110
+Samsung SGH-E116
+Samsung SGH-E200
 Samsung SGH-E200 ECO
+Samsung SGH-E200B
+Samsung SGH-E208
+Samsung SGH-E208B
+Samsung SGH-E210
 Samsung SGH-E215
 Samsung SGH-E215L
+Samsung SGH-E217
+Samsung SGH-E218
+Samsung SGH-E230
+Samsung SGH-E230L
+Samsung SGH-E236
+Samsung SGH-E250
+Samsung SGH-E250D
+Samsung SGH-E250i
+Samsung SGH-E250L
+Samsung SGH-E250V
 Samsung SGH-E251
-Samsung SGH-E251L
 Samsung SGH-E251C
+Samsung SGH-E251L
 Samsung SGH-E256
-Samsung GT-E1110
-Samsung GT-E1113
-Samsung GT-E1113C
-Samsung GT-E1410
-Samsung GT-E2510
+Samsung SGH-E258
+Samsung SGH-E258D
+Samsung SGH-E258I
+Samsung SGH-E300
+Samsung SGH-E308
+Samsung SGH-E310
+Samsung SGH-E310C
+Samsung SGH-E315
+Samsung SGH-E316
+Samsung SGH-E317
+Samsung SGH-E318
+Samsung SGH-E320
+Samsung SGH-E330
+Samsung SGH-E330C
+Samsung SGH-E330N
+Samsung SGH-E330S
+Samsung SGH-E335
+Samsung SGH-E338
+Samsung SGH-E340
+Samsung SGH-E340E
+Samsung SGH-E348
+Samsung SGH-E350
+Samsung SGH-E350E
+Samsung SGH-E350V
+Samsung SGH-E351
+Samsung SGH-E351L
+Samsung SGH-E356
+Samsung SGH-E358
+Samsung SGH-E360
+Samsung SGH-E360E
+Samsung SGH-E368
+Samsung SGH-E370
+Samsung SGH-E370L
+Samsung SGH-E376
+Samsung SGH-E378
+Samsung SGH-E378L
+Samsung SGH-E380
+Samsung SGH-E380I
+Samsung SGH-E388
+Samsung SGH-E390
+Samsung SGH-E398
+Samsung SGH-E400
+Samsung SGH-E410
+Samsung SGH-E418
+Samsung SGH-E420
+Samsung SGH-E428
+Samsung SGH-E480
+Samsung SGH-E488
+Samsung SGH-E490
+Samsung SGH-E490L
+Samsung SGH-E496
+Samsung SGH-E498
+Samsung SGH-E500
+Samsung SGH-E530
+Samsung SGH-E530C
+Samsung SGH-E568
+Samsung SGH-E570
+Samsung SGH-E570L
+Samsung SGH-E570V
+Samsung SGH-E576
+Samsung SGH-E578
+Samsung SGH-E590
+Samsung SGH-E600
+Samsung SGH-E600C
+Samsung SGH-E608
+Samsung SGH-E610
+Samsung SGH-E618
+Samsung SGH-E620
+Samsung SGH-E630
+Samsung SGH-E630C
+Samsung SGH-E635
+Samsung SGH-E638
+Samsung SGH-E640
+Samsung SGH-E680V
+Samsung SGH-E690
+Samsung SGH-E700
+Samsung SGH-E700A
+Samsung SGH-E708
+Samsung SGH-E710
+Samsung SGH-E710i
+Samsung SGH-E715
+Samsung SGH-E720
+Samsung SGH-E720C
+Samsung SGH-E720i
+Samsung SGH-E728
+Samsung SGH-E730
+Samsung SGH-E736
+Samsung SGH-E738
+Samsung SGH-E740
+Samsung SGH-E746
+Samsung SGH-E747
+Samsung SGH-E750
+Samsung SGH-E758
+Samsung SGH-E760
+Samsung SGH-E768
+Samsung SGH-E770
+Samsung SGH-E780
+Samsung SGH-E786
+Samsung SGH-E788
+Samsung SGH-E788E
+Samsung SGH-E790
+Samsung SGH-E800
+Samsung SGH-E800C
+Samsung SGH-E800N
+Samsung SGH-E808
+Samsung SGH-E810
+Samsung SGH-E810C
+Samsung SGH-E818
+Samsung SGH-E820
+Samsung SGH-E820N
+Samsung SGH-E820P
+Samsung SGH-E820T
+Samsung SGH-E830
+Samsung SGH-E838
+Samsung SGH-E840
+Samsung SGH-E848
+Samsung SGH-E848I
+Samsung SGH-E850
+Samsung SGH-E860
+Samsung SGH-E860V
+Samsung SGH-E865
+Samsung SGH-E870
+Samsung SGH-E878
+Samsung SGH-E880
+Samsung SGH-E890
+Samsung SGH-E898
+Samsung SGH-E900
+Samsung SGH-E900I
+Samsung SGH-E906
+Samsung SGH-E908
+Samsung Serene (SGH-E910)
+Samsung SGH-E950
+Samsung SGH-E958
 Samsung SGH-F110
+Samsung SGH-F200
+Samsung SGH-F210
+Samsung SGH-F210L
+Samsung SGH-F218
+Samsung SGH-F250
+Samsung SGH-F250L
+Samsung SGH-F258
+Samsung SGH-F265
+Samsung SGH-F265L
+Samsung SGH-F266
 Samsung SGH-F268
 Samsung Beat (SGH-F270)
 Samsung SGH-F270I
@@ -4767,563 +4342,1317 @@ Samsung SGH-F275I
 Samsung SGH-F275L
 Samsung SGH-F278
 Samsung SGH-F278I
+Samsung SGH-F300
+Samsung SGH-F308
+Samsung Serenata (SGH-F310)
+Samsung SGH-F330
+Samsung SGH-F338
 Samsung SGH-F400
+Samsung SGH-F406
+Samsung SGH-F408
+Samsung SGH-F480H
+Samsung SGH-F480L
+Samsung SGH-F480R
+Samsung SGH-F480T
+Samsung SGH-F480V
+Samsung SGH-F488
+Samsung SGH-F488E
+Samsung SGH-F488I
+Samsung SGH-F490
+Samsung SGH-F490V
+Samsung SGH-F500
+Samsung SGH-F508
+Samsung SGH-F510
+Samsung SGH-F520
+Samsung SGH-F600
+Samsung SGH-F700
+Samsung SGH-F700V
+Samsung SGH-F900
+Samsung SGH-G100
 Samsung Soul (SGH-G400)
+Samsung SGH-G400F
 Samsung Soul (SGH-G400L)
+Samsung SGH-G508
+Samsung SGH-G508E
+Samsung SGH-G600
+Samsung SGH-G600E
+Samsung SGH-G608
+Samsung SGH-G618
+Samsung SGH-G800
+Samsung SGH-G808
+Samsung SGH-G808E
+Samsung SGH-G810
+Samsung SGH-G818
+Samsung SGH-G818E
+Samsung SGH-H128
 Samsung SGH-i200
+Samsung SGH-i220
+Samsung SGH-i250
+Samsung SGH-i270
+Samsung SGH-i300
+Samsung SGH-i300X
+Samsung SGH-i308
+Samsung SGH-i310
+Samsung SGH-i320
+Samsung SGH-i320N
+Samsung SGH-i320V
+Samsung SGH-i321
+Samsung SGH-i321N
+Samsung SGH-i326
+Samsung SGH-i326N
+Samsung SGH-I330
+Samsung SGH-i400
+Samsung SGH-i408
+Samsung SGH-i450
+Samsung SGH-i450B
+Samsung SGH-i450V
+Samsung SGH-i455
+Samsung SGH-i455L
+Samsung SGH-i458
+Samsung SGH-I458B
+Samsung SGH-i500
+Samsung SGH-i505
+Samsung SGH-i520
+Samsung SGH-i520V
+Samsung SGH-i530
+Samsung SGH-i550
+Samsung SGH-I550V
+Samsung SGH-i550W
+Samsung SGH-i560
+Samsung SGH-i560V
+Samsung SGH-I568
+Samsung Galaxy Exhilarate (SGH-I577)
+Samsung SGH-I590
+Samsung SGH-i600
+Samsung SGH-i600V
+Samsung SGH-I601
+Samsung SGH-i608
+Samsung SGH-I610
+Samsung SGH-i620
+Samsung SGH-i620V
+Samsung Propel Pro (SGH-i627)
 Samsung SGH-i640
 Samsung SGH-i640V
+Samsung SGH-i688
+Samsung SGH-i700
+Samsung SGH-I707
+Samsung SGH-i710
+Samsung SGH-i718
+Samsung SGH-i720
+Samsung SGH-i728
 Samsung SGH-i740
 Samsung SGH-i740C
-Samsung Saga (SCH-i770)
+Samsung SGH-i750
+Samsung SGH-i760
+Samsung SGH-i780
+Samsung SGH-I788
+Samsung SGH-i800
+Samsung Galaxy Appeal (SGH-I827)
+Samsung SGH-i839
+Samsung DoubleTime (SGH-I857)
+Samsung SGH-i858
+Samsung SGH-i900I
 Samsung Epix (SGH-i907)
-Samsung GT-I6210
-Samsung Impact b (SGH-B220)
 Samsung SGH-J150
 Samsung SGH-J150B
+Samsung SGH-J160
+Samsung SGH-J165
+Samsung SGH-J165L
+Samsung SGH-J200
+Samsung SGH-J208
 Samsung SGH-J210
+Samsung SGH-J218
 Samsung SGH-J400
+Samsung SGH-J408
+Samsung SGH-J600
+Samsung SGH-J600E
+Samsung SGH-J600V
+Samsung SGH-J608
+Samsung SGH-J610
+Samsung SGH-J618
 Samsung SGH-J630
+Samsung SGH-J638
+Samsung SGH-J700
+Samsung SGH-J700I
+Samsung SGH-J700L
+Samsung SGH-J700V
+Samsung SGH-J706
+Samsung SGH-J708
+Samsung SGH-J708I
+Samsung SGH-J750
+Samsung SGH-J758
+Samsung SGH-J770
 Samsung Luxe (SGH-J800)
+Samsung SGH-J808
+Samsung SGH-J808E
 Samsung SGH-L170
+Samsung SGH-L258
+Samsung SGH-L288
+Samsung SGH-L300
 Samsung SGH-L310
 Samsung SGH-L320
+Samsung SGH-L400
+Samsung SGH-L400V
+Samsung SGH-L600
+Samsung SGH-L608
+Samsung SGH-L700
+Samsung SGH-L708
+Samsung SGH-L708E
+Samsung SGH-L750
+Samsung SGH-L760
+Samsung SGH-L760V
+Samsung SGH-L768
+Samsung SGH-L768N
 Samsung SGH-L770
 Samsung SGH-L770S
 Samsung SGH-L770T
 Samsung SGH-L770V
+Samsung SGH-L778
+Samsung SGH-L810
+Samsung Steel (SGH-L810V)
+Samsung SGH-L811
 Samsung SGH-L870
+Samsung SGH-L878
+Samsung SGH-L878E
+Samsung SGH-M100
 Samsung SGH-M110
+Samsung SGH-M118
+Samsung SGH-M120
+Samsung SGH-M128
 Samsung SGH-M130
 Samsung SGH-M130L
 Samsung SGH-M140
 Samsung SGH-M140L
 Samsung SGH-M150
 Samsung SGH-M150N
+Samsung SGH-M158
+Samsung SGH-M188
 Samsung SGH-M200
+Samsung SGH-M300
+Samsung SGH-M300V
 Samsung SGH-M310
 Samsung SGH-M310L
 Samsung SGH-M310V
+Samsung SGH-M320
+Samsung SGH-M320L
+Samsung SGH-M600
+Samsung SGH-M610
+Samsung SGH-M618
 Samsung SGH-M620
+Samsung SGH-M620N
 Samsung SGH-M628
+Samsung SGH-M628N
+Samsung Galaxy J (SGH-N075T)
+Samsung SGH-N100
+Samsung SGH-N105
+Samsung SGH-N188
+Samsung SGH-N200
+Samsung SGH-N219
+Samsung SGH-N288
+Samsung SGH-N300
+Samsung SGH-N350
+Samsung SGH-N400
+Samsung SGH-N500
+Samsung SGH-N600
+Samsung SGH-N618
+Samsung SGH-N620
+Samsung SGH-N620E
+Samsung SGH-N625
+Samsung SGH-N628
+Samsung SGH-N628E
+Samsung SGH-N700
+Samsung SGH-N707
+Samsung SGH-N710
+Samsung SGH-P100
+Samsung SGH-P107
+Samsung SGH-P108
+Samsung SGH-P110
+Samsung SGH-P110V
+Samsung SGH-P180
+Samsung SGH-P200
+Samsung SGH-P207
+Samsung SGH-P210
 Samsung SGH-P220
+Samsung SGH-P240
+Samsung SGH-P250
+Samsung SGH-P260
 Samsung SGH-P270
-Samsung GT-S7330
+Samsung SGH-P300
+Samsung SGH-P308
+Samsung SGH-P310
+Samsung SGH-P318
+Samsung SGH-P400
+Samsung SGH-P400T
+Samsung SGH-P400V
+Samsung SGH-P408
+Samsung SGH-P408+
+Samsung SGH-P500
+Samsung SGH-P510
+Samsung SGH-P518
+Samsung Giorgio Armani (SGH-P520)
+Samsung SGH-P700
+Samsung SGH-P705
+Samsung SGH-P710
+Samsung SGH-P716
+Samsung SGH-P720
+Samsung SGH-P730
+Samsung SGH-P730C
+Samsung SGH-P735
+Samsung SGH-P738
+Samsung SGH-P777
+Samsung SGH-P850
+Samsung SGH-P858
+Samsung SGH-P860
+Samsung SGH-P900
+Samsung SGH-P906
+Samsung SGH-P908
+Samsung SGH-P908T
+Samsung SGH-P910
+Samsung SGH-P920
+Samsung SGH-P930
+Samsung SGH-P940
+Samsung SGH-P960
+Samsung SGH-Q100
+Samsung SGH-Q105
+Samsung SGH-Q200
+Samsung SGH-Q208
+Samsung SGH-Q300
+Samsung SGH-R200
+Samsung SGH-R200S
+Samsung SGH-R208
+Samsung SGH-R210
+Samsung SGH-R210S
+Samsung SGH-R220
+Samsung SGH-R220S
+Samsung SGH-R225
+Samsung SGH-R225M
+Samsung SGH-S100
+Samsung SGH-S105
+Samsung SGH-S108
+Samsung SGH-S169
+Samsung SGH-S200
+Samsung SGH-S205
+Samsung SGH-S208
+Samsung SGH-S275
+Samsung SGH-S275G
+Samsung SGH-S275M
+Samsung SGH-S275R
+Samsung SGH-S300
+Samsung SGH-S300M
+Samsung SGH-S307
+Samsung SGH-S308
+Samsung SGH-S341
+Samsung SGH-S341I
+Samsung SGH-S342
+Samsung SGH-S342i
+Samsung SGH-S366
+Samsung SGH-S400
+Samsung SGH-S400i
+Samsung SGH-S401
+Samsung SGH-S401i
+Samsung SGH-S408
+Samsung SGH-S410i
+Samsung SGH-S500
+Samsung SGH-S500i
+Samsung SGH-S501
+Samsung SGH-S501i
+Samsung SGH-S508
+Samsung SGH-S710
+Samsung SGH-S710I
+Samsung SGH-S720
+Samsung SGH-S720i
+Samsung SGH-S730i
+Samsung Galaxy Discover (SGH-S730M)
+Samsung SGH-SV60
+Samsung SGH-T100
+Samsung SGH-T101
+Samsung SGH-T101G
+Samsung SGH-T105
+Samsung SGH-T105G
+Samsung SGH-T108
+Samsung SGH-T108+
 Samsung SGH-T109
 Samsung SGH-T119
+Samsung SGH-T139
+Samsung SGH-T155
+Samsung SGH-T155G
+Samsung SGH-T199
+Samsung SGH-T200
+Samsung SGH-T201
+Samsung SGH-T201G
+Samsung SGH-T208
+Samsung SGH-T209
+Samsung SGH-T209R
 Samsung SGH-T219
 Samsung SGH-T219S
 Samsung SGH-T219V
 Samsung SGH-T229
-Samsung SGH-T339
-Samsung SGH-T819
-Samsung SGH-V820
-Samsung SGH-V820L
-Samsung SGH-A167
-Samsung SGH-A177
-Samsung GT-B5702
-Samsung GT-B5712
-Samsung GT-B5712C
-Samsung GT-B5722
-Samsung GT-C5220
-Samsung SGH-P250
-Samsung GT-S3100
-Samsung GT-S3110
-Samsung GT-S3110C
-Samsung GT-S3500
-Samsung GT-S3500I
-Samsung GT-S3970
-Samsung GT-S5050
-Samsung GT-S5510
-Samsung GT-S6700
-Samsung GT-S6888
-Samsung SGH-T139
-Samsung SGH-T349
-Samsung SGH-T401
-Samsung SGH-T401G
-Samsung SCH-W259
-Samsung SCH-W299
-Samsung SPH-A460
-Samsung SCH-A310
-Samsung SGH-S105
-Samsung SPH-i330
-Samsung SPH-S100
-Samsung SPH-A400
-Samsung SGH-N625
-Samsung SGH-R225
-Samsung SGH-R225M
-Samsung SCH-N370
-Samsung SPH-N300
-Samsung SPH-i300
-Samsung SPH-A250
-Samsung SCH-N150
-Samsung SCH-T300
-Samsung SPH-N200
-Samsung SPH-N290
-Samsung SCH-A670
-Samsung SGH-X105
-Samsung SCH-A690
-Samsung SPH-A620
-Samsung SGH-P408
-Samsung SGH-S307
-Samsung SCH-A610
-Samsung SPH-A600
-Samsung SGH-S300M
-Samsung SCH-A530
-Samsung SGH-V205
-Samsung SGH-V206
-Samsung SPH-i700
-Samsung SPH-i500
-Samsung SCH-i600
-Samsung SPH-i600
-Samsung SPH-A540
-Samsung SPH-A520
-Samsung SPH-A500
-Samsung SPH-N240
-Samsung SPH-N400
-Samsung SGH-E335
-Samsung SPH-A740
-Samsung SGH-E635
-Samsung SCH-N330
-Samsung SGH-E315
-Samsung SGH-C225
-Samsung SPH-A700
-Samsung SCH-A770
-Samsung SGH-P716
-Samsung SGH-P735
-Samsung SPH-i550
-Samsung SGH-E316
-Samsung SGH-E317
-Samsung SPH-A760
-Samsung SGH-D415
-Samsung SGH-P107
-Samsung SPH-A680
-Samsung SCH-A685
-Samsung SCH-A790
-Samsung SCH-A795
-Samsung SCH-A650
-Samsung SPH-A660
-Samsung SGH-D307
+Samsung SGH-T239
+Samsung SGH-T245
+Samsung SGH-T245G
+Samsung SGH-T249R
+Samsung SGH-T255
+Samsung SGH-T255G
+Samsung SGH-T259
+Samsung SGH-T279
+Samsung SGH-T300
+Samsung SGH-T301
+Samsung SGH-T301G
 Samsung SGH-T309
 Samsung SGH-T309H
 Samsung SGH-T319
-Samsung SCH-A950
-Samsung SGH-D357
-Samsung VI-A820 (SPH-A820)
-Samsung SCH-A850
-Samsung PM-A840 (SPH-A840)
-Samsung SPH-A560
-Samsung SPH-A860
-Samsung SGH-T209
+Samsung SGH-T319R
+Samsung Stripe (SGH-T329)
+Samsung SGH-T329S
+Samsung SGH-T330
+Samsung SGH-T336
+Samsung SGH-T339
+Samsung SGH-T340
+Samsung SGH-T340G
+Samsung SGH-T349
+Samsung :) Smiley (SGH-T359)
+Samsung SGH-T369
+Samsung Galaxy Light (SGH-T399)
+Samsung Galaxy Light (SGH-T399N)
+Samsung SGH-T400
+Samsung SGH-T401
+Samsung SGH-T401G
+Samsung SGH-T404
+Samsung SGH-T404G
+Samsung SGH-T408
+Samsung SGH-T409
+Samsung SGH-T410
+Samsung SGH-T419
+Samsung SGH-T429
+Samsung SGH-T439
+Samsung SGH-T441G
+Samsung SGH-T469V
+Samsung SGH-T469W
+Samsung Dart (SGH-T499)
+Samsung Dart (SGH-T499V)
+Samsung Dart (SGH-T499Y)
+Samsung SGH-T500
+Samsung SGH-T508
+Samsung SGH-T509
+Samsung SGH-T509S
+Samsung Trace (SGH-T519)
+Samsung SGH-T528
+Samsung SGH-T528G
+Samsung Beat (SGH-T539)
+Samsung SGH-T555
+Samsung Comeback (SGH-T559)
+Samsung SGH-T600
+Samsung SGH-T608
+Samsung SGH-T609
+Samsung SGH-T619
+Samsung SGH-T629
+Samsung SGH-T629R
+Samsung SGH-T639
+Samsung Scarlet (SGH-T659)
+Samsung Galaxy W (SGH-T679)
+Samsung Galaxy W (SGH-T679M)
+Samsung SGH-T700
+Samsung SGH-T708
+Samsung SGH-T709
+Samsung SGH-T719
+Samsung Blast (SGH-T729)
+Samsung Katalyst (SGH-T739)
+Samsung Impact (SGH-T746)
+Samsung Highlight (SGH-T749)
+Samsung Exhibit 4G (SGH-T759)
+Samsung SGH-T809
+Samsung SGH-T819
+Samsung SGH-T829
+Samsung T-Mobile Sidekick 4G (SGH-T839)
+Samsung Memoir (SGH-T929)
+Samsung SGH-U100
+Samsung SGH-U106
+Samsung SGH-U108
+Samsung SGH-U200
+Samsung SGH-U300
+Samsung SGH-U308
+Samsung SGH-U600
+Samsung SGH-U608
+Samsung SGH-U700
+Samsung SGH-U700EVO
+Samsung SGH-U700V
+Samsung SGH-U708
+Samsung SGH-U708E
+Samsung Soul b (SGH-U800)
+Samsung SGH-U800E
+Samsung SGH-U800F
+Samsung SGH-U808
+Samsung SGH-U808E
+Samsung Soul (SGH-U900)
+Samsung SGH-U900F
+Samsung SGH-U900L
+Samsung SGH-U900T
+Samsung SGH-U900U
+Samsung SGH-U900V
+Samsung SGH-U908
+Samsung SGH-U908E
+Samsung SGH-V100
+Samsung SGH-V200
+Samsung SGH-V200C
+Samsung SGH-V205
+Samsung SGH-V206
+Samsung SGH-V208
+Samsung SGH-V804
+Samsung SGH-V820
+Samsung SGH-V820L
+Samsung SGH-W109
+Samsung SGH-W850
+Samsung SGH-X100
+Samsung SGH-X100A
+Samsung SGH-X105
+Samsung SGH-X108
+Samsung SGH-X120
+Samsung SGH-X140
+Samsung SGH-X150
+Samsung SGH-X150C
+Samsung SGH-X150L
+Samsung SGH-X156
+Samsung SGH-X160
+Samsung SGH-X160L
+Samsung SGH-X166
+Samsung SGH-X168
+Samsung SGH-X180
+Samsung SGH-X200
+Samsung SGH-X208
+Samsung SGH-X210
+Samsung SGH-X218
+Samsung SGH-X300
+Samsung SGH-X339
+Samsung SGH-X359
+Samsung SGH-X369
+Samsung SGH-X400
+Samsung SGH-X410
+Samsung SGH-X426
+Samsung SGH-X426M
+Samsung SGH-X427
+Samsung SGH-X427M
+Samsung SGH-X430
+Samsung SGH-X438
+Samsung SGH-X450
+Samsung SGH-X458
+Samsung SGH-X460
+Samsung SGH-X460C
+Samsung SGH-X461
+Samsung SGH-X461L
+Samsung SGH-X466
+Samsung SGH-X467
+Samsung SGH-X468
+Samsung SGH-X475
+Samsung SGH-X478
+Samsung SGH-X480
+Samsung SGH-X480C
+Samsung SGH-X480L
+Samsung SGH-X481
+Samsung SGH-X486
+Samsung SGH-X488
+Samsung SGH-X490
 Samsung SGH-X495
 Samsung SGH-X495H
 Samsung SGH-X496
 Samsung SGH-X497
-Samsung SCH-A970
-Samsung SCH-A630
-Samsung MM-A880 (SPH-A880)
-Samsung SGH-E340E
-Samsung SCH-A570
-Samsung SCH-i730
-Samsung SPH-A800
-Samsung SGH-P207
-Samsung SGH-X475
-Samsung SGH-P777
-Samsung SGH-T609
-Samsung SCH-A930
-Samsung SGH-P858
-Samsung SPH-A960
-Samsung SPH-A580
-Samsung SGH-X507
+Samsung SGH-X500
 Samsung SGH-X506
-Samsung SGH-ZX10
-Samsung SGH-T809
-Samsung SPH-A900
-Samsung IP-830W (SCH-i830)
-Samsung MM-A940 (SPH-A940)
-Samsung Upstage (SPH-M620)
-Samsung SCH-U540
-Samsung Drift (SPH-A503)
-Samsung Heat (SPH-A303)
-Samsung Stripe (SGH-T329)
-Samsung SGH-T329S
-Samsung Snap (SCH-U340)
-Samsung SCH-U620
-Samsung SCH-U520
-Samsung SPH-M610
-Samsung SYNC (SGH-A707)
-Samsung SGH-T709
-Samsung SPH-M500
-Samsung SGH-T619
-Samsung Trace (SGH-T519)
-Samsung Nimbus (SCH-U420)
-Samsung SGH-C417
-Samsung Siren (SCH-A870)
-Samsung SCH-A645
-Samsung SGH-ZX20
-Samsung SPH-A420
-Samsung SCH-A990
-Samsung SPH-A640
-Samsung SGH-E320
-Samsung SLM (SGH-A747)
-Samsung SGH-A736
-Samsung Juke (SCH-U470)
-Samsung Gleam (SCH-U700)
-Samsung SCH-i760
-Samsung SCH-U410
-Samsung SCH-R200
-Samsung SCH-R400
-Samsung Fin (SPH-A513)
-Samsung SPH-M520
-Samsung GT-S5320
-Samsung Hue (SCH-R500)
-Samsung SPH-M300
-Samsung SPH-M510
-Samsung Wafer (SCH-R510)
-Samsung JetSet (SCH-R550)
-Samsung Sway (SCH-U650)
-Samsung Rant (SPH-M540)
-Samsung Highnote (SPH-M630)
-Samsung Knack (SCH-U310)
-Samsung Muse (SCH-U706)
-Samsung Factor (SPH-M260)
-Samsung SPH-M320
-Samsung SGH-A227
-Samsung SGH-A226
-Samsung SGH-T336
-Samsung SPH-Z400
-Samsung Slash (SPH-M310)
-Samsung MyShot (SCH-R430)
-Samsung Spex (SCH-R210)
-Samsung Spex (SCH-R210A)
-Samsung SCH-U550
-Samsung SCH-R300
-Samsung SCH-R610
-Samsung Mysto (SPH-A523)
-Samsung SCH-R410
-Samsung SCH-U430
-Samsung Tint (SCH-R420)
-Samsung Smooth (SCH-U350)
-Samsung Trance (SCH-U490)
-Samsung SGH-T301
-Samsung SGH-T301G
-Samsung SGH-T201
-Samsung SGH-T201G
-Samsung SGH-T101
-Samsung SGH-T101G
-Samsung Finesse (SCH-R810)
-Samsung SCH-R211
-Samsung TwoStep (SCH-R470)
-Samsung Byline (SCH-R310)
-Samsung Hue II (SCH-R600)
-Samsung Delve (SCH-R800)
-Samsung SGH-A137
-Samsung SPH-M330
-Samsung SPH-M240
-Samsung Vice (SCH-R560)
-Samsung SGH-T404
-Samsung SGH-T404G
-Samsung Reclaim (SPH-M560)
-Samsung Highlight (SGH-T749)
-Samsung MyShot II (SCH-R460)
-Samsung Mantra (SPH-M340)
-Samsung SGH-T239
-Samsung Gloss (SCH-U440)
-Samsung GT-B5210U
-Samsung SC-1000
-Samsung SH-770
-Samsung SCH-100
-Samsung SCH-100S
-Samsung SCH-1100
-Samsung SCH-811
-Samsung SCH-811S
-Samsung SCH-6200
-Samsung SCH-S230
-Samsung SPH-S2300
-Samsung Anycall Folder (SCH-800)
-Samsung Anycall Mini Folder (SCH-A100)
-Samsung SCH-3500
-Samsung SCH-3500S
-Samsung SCH-8500
-Samsung Anycall Dual Folder (SCH-A2000)
-Samsung UpRoar (SPH-M100)
-Samsung SCH-X420
-Samsung SCH-X430
-Samsung SPH-A2100
-Samsung Anycall Benz (SPH-E3200)
-Samsung Anycall Benz (SPH-E3200A)
-Samsung Anycall Benz (SCH-E470)
-Samsung Anycall Benz (SCH-E470A)
-Samsung Anycall Benz (SPH-E3250)
-Samsung Anycall Benz (SPH-E3250A)
-Samsung SCH-V420
-Samsung SCH-V490
-Samsung SCH-V500
-Samsung SCH-V600
-Samsung SCH-V650
-Samsung SCH-V700
-Samsung SCH-V740
-Samsung SCH-V745
-Samsung SCH-V840
-Samsung SCH-F363
-Samsung SPH-G1000
-Samsung GT-C3250
-Samsung SCH-S270
-Samsung SCH-S310
-Samsung SPH-B2550
-Samsung SCH-B450
-Samsung SCH-V870
-Samsung SCH-V940
-Samsung SCH-B890
-Samsung SCH-B900
-Samsung SPH-B6550
-Samsung SPH-S4850
-Samsung SCH-B490
-Samsung SCH-V850
-Samsung SGH-i270
-Samsung SPH-B2300
-Samsung SPH-B2350
-Samsung SCH-B660
-Samsung SPH-B6650
-Samsung SPH-B6600
-Samsung SCH-B600
-Samsung SCH-B680
-Samsung SPH-B8250
-Samsung SCH-B820
-Samsung SCH-B850
-Samsung SCH-V410
-Samsung SCH-V540
-Samsung SCH-W270
-Samsung SPH-W2700
-Samsung SPH-W2900
-Samsung SCH-W330
-Samsung SCH-W390
-Samsung SCH-W410
-Samsung SCH-W420
-Samsung SCH-W460
-Samsung SCH-W579
-Samsung SPH-W5000
-Samsung SCH-W690
-Samsung SCH-W720
-Samsung SCH-W750
-Samsung SCH-W770
-Samsung SPH-W8300
-Samsung SPH-W8400
-Samsung SCH-W860
-Samsung SCH-W890
-Samsung SCH-W900
-Samsung SPH-W9000
-Samsung SPH-W9050
-Samsung SCH-S250
-Samsung SCH-S380
-Samsung SPH-S3900
-Samsung SH-700
-Samsung SH-710
-Samsung SH-810
-Samsung SGH-100
-Samsung SCH-700
-Samsung SCH-1500
-Samsung SCH-1000
-Samsung SGH-601C
-Samsung SGH-2100E
-Samsung STH-N271
-Samsung SGH-R200S
-Samsung SGH-R210S
-Samsung SGH-N288
-Samsung SGH-N600
-Samsung SPH-N195
-Samsung SGH-V200C
-Samsung SGH-X100A
+Samsung SGH-X507
+Samsung SGH-X508
+Samsung SGH-X510
+Samsung SGH-X510V
+Samsung SGH-X518
+Samsung SGH-X520
+Samsung SGH-X526
+Samsung SGH-X530
+Samsung SGH-X540
+Samsung SGH-X550
+Samsung SGH-X560
+Samsung SGH-X560L
+Samsung SGH-X566
+Samsung SGH-X568
+Samsung SGH-X576
+Samsung SGH-X600
 Samsung SGH-X600A
-Samsung SGH-X710
-Samsung SGH-T708
-Samsung SGH-E708
-Samsung SGH-D410C
-Samsung SGH-D418
-Samsung SGH-W109
-Samsung SGH-Z105U
-Samsung SGH-E310C
-Samsung SGH-D500E
-Samsung SGH-D508
-Samsung SGH-D500C
-Samsung SCH-E319
-Samsung SGH-D600E
-Samsung SGH-E330N
-Samsung SGH-E350E
-Samsung SGH-Z500V
-Samsung SGH-X700N
-Samsung SGH-E250V
-Samsung SGH-E250D
-Samsung SGH-E250L
-Samsung SGH-J600E
-Samsung SCH-U410T
-Samsung SCH-U510
-Samsung SPH-M210
-Samsung SGH-E250i
-Samsung GT-E1050
-Samsung GT-E1080i
-Samsung GT-E1080W
-Samsung GT-E1080
-Samsung GT-E1080C
-Samsung GT-E1080F
-Samsung GT-E1081T
-Samsung GT-E1083C
-Samsung GT-E2121B
-Samsung GT-E2122
-Samsung 740SC
-Samsung SGH-200
-Samsung SGH-2100P
-Samsung SGH-2200C
-Samsung SCH-F679
-Samsung SGH-2210
-Samsung SGH-2300
-Samsung SCH-W110
-Samsung SCH-W120
-Samsung SGH-400
-Samsung SGH-550
-Samsung SGH-600E
-Samsung SGH-800C
-Samsung SGH-800C+
-Samsung SGH-A188
-Samsung SGH-A288
-Samsung SGH-A308
-Samsung SGH-A408
-Samsung SGH-A608
-Samsung SGH-A790
-Samsung SGH-A808
-Samsung SGH-D100A
-Samsung SGH-D108
-Samsung SCH-E100A
-Samsung SGH-E108
-Samsung SGH-E308
-Samsung SGH-E318
-Samsung SGH-E418
-Samsung SGH-E700A
-Samsung SGH-E710
-Samsung SGH-N188
-Samsung SGH-N200
-Samsung SGH-N618
-Samsung SGH-N620E
-Samsung SGH-N628
-Samsung SGH-N628E
-Samsung SGH-P400T
-Samsung SGH-P400V
-Samsung SGH-P408+
-Samsung SGH-P518
-Samsung SGH-P730C
-Samsung SGH-R208
-Samsung SGH-S108
-Samsung SGH-S208
-Samsung SGH-S308
-Samsung SGH-S408
-Samsung SGH-S508
-Samsung SGH-T108
-Samsung SGH-T108+
-Samsung SGH-T208
-Samsung SGH-T408
-Samsung SGH-T508
-Samsung SGH-T600
-Samsung SGH-T608
-Samsung SGH-V208
-Samsung SGH-X108
-Samsung SGH-X458
 Samsung SGH-X605
 Samsung SGH-X608
-Samsung SH-310
-Samsung SH-300
-Samsung SH-400
-Samsung SH-500
-Samsung SH-600
-Samsung SH-800
-Samsung SH-870
-Samsung SPH-W1100
-Samsung SPH-W1200
-Samsung SCH-A562
+Samsung SGH-X610
+Samsung SGH-X619
+Samsung SGH-X620
+Samsung SGH-X620C
+Samsung SGH-X628
+Samsung SGH-X630
+Samsung SGH-X636
+Samsung SGH-X638
+Samsung SGH-X640
+Samsung SGH-X640C
+Samsung SGH-X648
+Samsung SGH-X650
+Samsung SGH-X650C
+Samsung SGH-X656
+Samsung SGH-X658
+Samsung SGH-X660
+Samsung SGH-X660V
+Samsung SGH-X668
+Samsung SGH-X670
+Samsung SGH-X678
+Samsung SGH-X680
+Samsung SGH-X680V
+Samsung SGH-X686
+Samsung SGH-X688
+Samsung SGH-X700
+Samsung SGH-X700N
+Samsung SGH-X708
+Samsung SGH-X710
+Samsung SGH-X718
+Samsung SGH-X720
+Samsung SGH-X800
+Samsung SGH-X808
+Samsung SGH-X810
+Samsung SGH-X818
+Samsung SGH-X820
+Samsung SGH-X820N
+Samsung SGH-X828
+Samsung SGH-X830
+Samsung SGH-X836
+Samsung SGH-X838
+Samsung SGH-X900
+Samsung SGH-X910
+Samsung SGH-Z100
+Samsung SGH-Z105
+Samsung SGH-Z105M
+Samsung SGH-Z105U
+Samsung SGH-Z105V
+Samsung SGH-Z107
+Samsung SGH-Z107V
+Samsung SGH-Z110
+Samsung SGH-Z110V
+Samsung SGH-Z130
+Samsung SGH-Z140
+Samsung SGH-Z140C
+Samsung SGH-Z140V
+Samsung SGH-Z150
+Samsung SGH-Z170
+Samsung SGH-Z220
+Samsung SGH-Z230
+Samsung SGH-Z240
+Samsung SGH-Z240E
+Samsung SGH-Z248
+Samsung SGH-Z300
+Samsung SGH-Z308
+Samsung SGH-Z310
+Samsung SGH-Z320i
+Samsung SGH-Z330
+Samsung SGH-Z350
+Samsung SGH-Z360
+Samsung SGH-Z368
+Samsung SGH-Z370
+Samsung SGH-Z400
+Samsung SGH-Z400V
+Samsung SGH-Z500
+Samsung SGH-Z500V
+Samsung SGH-Z508
+Samsung SGH-Z510
+Samsung SGH-Z520
+Samsung SGH-Z520V
+Samsung SGH-Z540
+Samsung SGH-Z540V
+Samsung SGH-Z548
+Samsung SGH-Z550
+Samsung SGH-Z560
+Samsung SGH-Z560V
+Samsung SGH-Z600
+Samsung SGH-Z610
+Samsung SGH-Z620
+Samsung SGH-Z630
+Samsung SGH-Z630B
+Samsung SGH-Z650
+Samsung SGH-Z650i
+Samsung SGH-Z700
+Samsung SGH-Z710
+Samsung SGH-Z720
+Samsung SGH-Z720M
+Samsung SGH-Z720V
+Samsung SGH-Z728
+Samsung SGH-Z800
+Samsung SGH-ZM60
+Samsung SGH-ZV10
+Samsung SGH-ZV30
+Samsung SGH-ZV40
+Samsung SGH-ZV50
+Samsung SGH-ZV60
+Samsung SGH-ZX10
+Samsung SGH-ZX20
+
+73.2. Samsung phones whose model numbers use the SCH- prefix
+Samsung SCH-100
+Samsung SCH-100S
+Samsung SCH-200F
+Samsung SCH-370
+Samsung SCH-579
+Samsung SCH-700
+Samsung Anycall Folder (SCH-800)
+Samsung SCH-811
+Samsung SCH-811S
+Samsung SCH-870
+Samsung SCH-1000
+Samsung SCH-1100
+Samsung SCH-1500
+Samsung SCH-3500
+Samsung SCH-3500S
+Samsung SCH-6100
+Samsung SCH-6200
+Samsung SCH-8500
+Samsung Anycall Mini Folder (SCH-A100)
+Samsung SCH-A105
+Samsung SCH-A105G
+Samsung SCH-A105S
+Samsung SCH-A130
+Samsung SCH-A150
+Samsung SCH-A200
+Samsung SCH-A220
+Samsung SCH-A300
+Samsung SCH-A310
+Samsung SCH-A350
+Samsung SCH-A410
+Samsung SCH-A530
+Samsung SCH-A539
 Samsung SCH-A561
+Samsung SCH-A562
 Samsung SCH-A563
 Samsung SCH-A564
 Samsung SCH-A565
-Samsung SCH-A539
-Samsung SCH-X199
-Samsung SPH-A505
-Samsung SPH-E430
-Samsung SPH-E3300
-Samsung SGH-L768
-Samsung SGH-L768N
-Samsung SGH-i450V
-Samsung SGH-i450B
-Samsung SGH-i455L
-Samsung SGH-i458
-Samsung SCH-W340
-Samsung SCH-B250
-Samsung SPH-M250
-Samsung SGH-i608
-Samsung SCH-M620
-Samsung SCH-A150
-Samsung SCH-A410
+Samsung SCH-A570
+Samsung SCH-A600
+Samsung SCH-A610
+Samsung SCH-A630
+Samsung SCH-A645
+Samsung SCH-A650
+Samsung SCH-A655
+Samsung SCH-A670
+Samsung SCH-A685
+Samsung SCH-A690
+Samsung SCH-A770
+Samsung SCH-A790
+Samsung SCH-A795
 Samsung SCH-A815
+Samsung SCH-A845
+Samsung SCH-A850
+Samsung Siren (SCH-A870)
+Samsung SCH-A890
 Samsung SCH-A915
-Samsung SPH-A920
-Samsung SPH-A920M
-Samsung SPH-A920B
+Samsung SCH-A930
+Samsung SCH-A950
+Samsung SCH-A970
+Samsung SCH-A990
+Samsung Anycall Dual Folder (SCH-A2000)
+Samsung SCH-A7300
+Samsung SCH-A8000
+Samsung SCH-B100
+Samsung SCH-B130
 Samsung SCH-B179
-Samsung SPH-C2350
+Samsung SCH-B200
+Samsung SCH-B250
+Samsung SCH-B299
+Samsung SCH-B300
+Samsung SCH-B330
+Samsung SCH-B340
+Samsung SCH-B360
+Samsung SCH-B410
+Samsung SCH-B450
+Samsung SCH-B470
+Samsung SCH-B490
+Samsung SCH-B500
+Samsung SCH-B510
+Samsung SCH-B540
+Samsung SCH-B550
+Samsung SCH-B560
+Samsung SCH-B570
+Samsung SCH-B590
+Samsung SCH-B600
+Samsung SCH-B630
+Samsung SCH-B640
+Samsung SCH-B649
+Samsung SCH-B660
+Samsung SCH-B680
+Samsung SCH-B710
+Samsung SCH-B750
+Samsung SCH-B820
+Samsung SCH-B840
+Samsung SCH-B850
+Samsung SCH-B850D
+Samsung SCH-B890
+Samsung SCH-B900
+Samsung SCH-C210
+Samsung SCH-C220
+Samsung SCH-C225
 Samsung SCH-C230
-Samsung SPH-C2300
-Samsung SPH-C3250
-Samsung SGH-C200N
-Samsung SGH-C200C
+Samsung SCH-C250
+Samsung SCH-C260
+Samsung SCH-C280
+Samsung SCH-C330
+Samsung SCH-C330D
+Samsung SCH-E100
+Samsung SCH-E100A
+Samsung SCH-E110
+Samsung SCH-E120
 Samsung SCH-E130
+Samsung SCH-E135
+Samsung SCH-E140
+Samsung SCH-E150
+Samsung SCH-E150M
+Samsung SCH-E159
+Samsung SCH-E160
+Samsung SCH-E170
+Samsung SCH-E200
+Samsung SCH-E250
+Samsung SCH-E300
+Samsung SCH-E319
+Samsung SCH-E329
 Samsung SCH-E350
-Samsung SPH-E3900
+Samsung SCH-E370
+Samsung SCH-E380
+Samsung SCH-E410
+Samsung SCH-E430
+Samsung Anycall Benz (SCH-E470)
+Samsung Anycall Benz (SCH-E470A)
+Samsung SCH-E510
+Samsung SCH-E560
+Samsung SCH-E580
+Samsung SCH-F299
 Samsung SCH-F309
-Samsung SGH-G100
+Samsung SCH-F363
+Samsung SCH-F519
+Samsung SCH-F609
+Samsung SCH-F659
+Samsung SCH-F679
+Samsung SCH-F689
+Samsung Jet (SCH-F809)
+Samsung SCH-G100
+Samsung Gem (SCH-I100)
+Samsung Illusion (SCH-I110)
+Samsung Galaxy Stellar 4G (SCH-I200)
+Samsung Code (SCH-I220)
+Samsung Exec (SCH-I225)
+Samsung SCH-i329
 Samsung SCH-i509
+Samsung Galaxy Nexus (SCH-I515)
+Samsung SCH-I520
+Samsung SCH-i600
+Samsung SCH-i645
+Samsung SCH-i700
+Samsung SCH-i730
+Samsung Galaxy Infinite (SCH-I759)
+Samsung SCH-i760
+Samsung Saga (SCH-i770)
+Samsung Galaxy Style Duos (SCH-I829)
+Samsung IP-830W (SCH-i830)
+Samsung SCH-I839
+Samsung SCH-L210
+Samsung SCH-L310
+Samsung SCH-M100
+Samsung SCH-M200
+Samsung SCH-M210
+Samsung SCH-M220
+Samsung SCH-M330
+Samsung SCH-M400
+Samsung SCH-M420
+Samsung SCH-M430
+Samsung SCH-M450
+Samsung SCH-M470
+Samsung SCH-M480
+Samsung SCH-M500
+Samsung SCH-M509
+Samsung SCH-M569
+Samsung SCH-M600
+Samsung SCH-M620
+Samsung SCH-M772
+Samsung Galaxy Precedent (SCH-M828C)
+Samsung SCH-M830
+Samsung SCH-N150
+Samsung SCH-N170
+Samsung SCH-N171
+Samsung SCH-N191
+Samsung SCH-N255
+Samsung SCH-N330
+Samsung SCH-N362
+Samsung SCH-N370
+Samsung SCH-N391
+Samsung SCH-N395
+Samsung SCH-N415
+Samsung SCH-N480
+Samsung SCH-N485
+Samsung Stunt (SCH-R100)
+Samsung SCH-R200
+Samsung Spex (SCH-R210)
+Samsung Spex (SCH-R210A)
+Samsung SCH-R211
+Samsung Jitterbug Plus (SCH-R220)
+Samsung Contour (SCH-R250)
+Samsung Chrono (SCH-R260)
+Samsung SCH-R300
+Samsung Byline (SCH-R310)
+Samsung Axle (SCH-R311)
+Samsung Stride (SCH-R330)
+Samsung SCH-R335C
+Samsung SCH-R350C
+Samsung SCH-R355
+Samsung Comment 2 (SCH-R390C)
+Samsung SCH-R400
+Samsung SCH-R410
+Samsung Tint (SCH-R420)
+Samsung MyShot (SCH-R430)
+Samsung MyShot II (SCH-R460)
+Samsung TwoStep (SCH-R470)
+Samsung Hue (SCH-R500)
+Samsung Wafer (SCH-R510)
+Samsung Trill (SCH-R520)
+Samsung JetSet (SCH-R550)
+Samsung Vice (SCH-R560)
+Samsung Profile (SCH-R580)
+Samsung Hue II (SCH-R600)
+Samsung SCH-R610
+Samsung Character (SCH-R640)
+Samsung Repp (SCH-R680)
+Samsung Suede (SCH-R710)
+Samsung Admire (SCH-R720)
+Samsung Transfix (SCH-R730)
+Samsung Delve (SCH-R800)
+Samsung Finesse (SCH-R810)
+Samsung Galaxy Admire (SCH-R820)
+Samsung Galaxy Axiom (SCH-R830)
+Samsung Galaxy Admire 2 (SCH-R830C)
+Samsung Caliber (SCH-R850)
+Samsung Caliber (SCH-R860)
+Samsung Acclaim (SCH-R880)
+Samsung Craft (SCH-R900)
+Samsung SCH-S109
+Samsung SCH-S130
+Samsung SCH-S139
+Samsung SCH-S140
+Samsung SCH-S159
+Samsung SCH-S169
+Samsung SCH-S170
+Samsung SCH-S179
+Samsung SCH-S200
+Samsung SCH-S209
+Samsung SCH-S219
+Samsung SCH-S230
+Samsung SCH-S239
+Samsung SCH-S250
+Samsung SCH-S259
+Samsung SCH-S260
+Samsung SCH-S270
+Samsung SCH-S310
+Samsung SCH-S350
+Samsung SCH-S360
+Samsung SCH-S370
+Samsung SCH-S380
+Samsung SCH-S390
+Samsung SCH-S400
+Samsung SCH-S470
+Samsung SCH-S480
+Samsung SCH-S500
+Samsung SCH-S510
+Samsung SCH-S530
+Samsung SCH-S530D
+Samsung SCH-S540
+Samsung SCH-S569
+Samsung Galaxy Centura (SCH-S738C)
+Samsung SCH-T300
+Samsung SCH-T649
+Samsung SCH-U02
+Samsung Knack (SCH-U310)
+Samsung Haven (SCH-U320)
+Samsung Snap (SCH-U340)
+Samsung Smooth (SCH-U350)
+Samsung Reality (SCH-U370)
+Samsung Brightside (SCH-U380)
+Samsung SCH-U410
+Samsung SCH-U410T
+Samsung Nimbus (SCH-U420)
+Samsung SCH-U430
+Samsung Gloss (SCH-U440)
+Samsung Juke (SCH-U470)
+Samsung Trance (SCH-U490)
+Samsung SCH-U510
+Samsung SCH-U520
+Samsung SCH-U540
+Samsung SCH-U550
+Samsung SCH-U620
+Samsung Sway (SCH-U650)
+Samsung Gleam (SCH-U700)
+Samsung Muse (SCH-U706)
+Samsung Renown (SCH-U810)
+Samsung Reality (SCH-U820)
+Samsung FlipShot (SCH-U900)
+Samsung Glyde (SCH-U940)
+Samsung Rogue (SCH-U960)
+Samsung SCH-V122
+Samsung SCH-V200
+Samsung SCH-V300
+Samsung SCH-V310
+Samsung SCH-V330
+Samsung SCH-V410
+Samsung SCH-V420
+Samsung SCH-V440
+Samsung SCH-V450
+Samsung SCH-V490
+Samsung SCH-V500
+Samsung SCH-V530
+Samsung SCH-V540
+Samsung SCH-V600
+Samsung SCH-V650
+Samsung SCH-V670
+Samsung SCH-V690
+Samsung SCH-V700
+Samsung SCH-V720
+Samsung SCH-V730
+Samsung SCH-V740
+Samsung SCH-V745
 Samsung SCH-V770
+Samsung SCH-V840
+Samsung SCH-V850
+Samsung SCH-V870
+Samsung SCH-V890
+Samsung SCH-V900
+Samsung SCH-V910
+Samsung SCH-V920
+Samsung SCH-V940
+Samsung SCH-V960
+Samsung SCH-V8900
+Samsung SCH-W109
+Samsung SCH-W110
+Samsung SCH-W120
+Samsung SCH-W169
+Samsung SCH-W200
+Samsung SCH-W210
+Samsung SCH-W219
+Samsung SCH-W240
+Samsung SCH-W259
+Samsung SCH-W270
+Samsung SCH-W279
+Samsung SCH-W289
+Samsung SCH-W290
+Samsung SCH-W299
+Samsung SCH-W300
+Samsung SCH-W300C
+Samsung SCH-W320
+Samsung SCH-W330
+Samsung SCH-W339
+Samsung SCH-W340
+Samsung SCH-W350
+Samsung SCH-W360
+Samsung SCH-W380
+Samsung SCH-W390
+Samsung SCH-W390M
+Samsung SCH-W410
+Samsung SCH-W420
+Samsung SCH-W450
+Samsung SCH-W460
+Samsung SCH-W480
+Samsung SCH-W509
+Samsung SCH-W510
+Samsung SCH-W520
 Samsung SCH-W531
-Samsung SPH-W7700
-Samsung SPH-W7750
-Samsung SGH-X566
-Samsung SGH-i408
-Samsung SGH-i550W
-Samsung 705SC
-Samsung Aladino Wi-Fi (WIP-6000m)
-Samsung SGH-C140I
-Samsung SGH-C140L
-Samsung SGH-F210L
-Samsung SGH-C128
-Samsung SGH-C158
-Samsung SGH-C158B
-Samsung SGH-C168
-Samsung SGH-C168B
-Samsung SGH-C188
-Samsung SGH-C238
-Samsung SGH-C288
-Samsung SGH-CC03
-Samsung SGH-D788
-Samsung SGH-D788I
-Samsung SGH-D808
-Samsung SGH-E378
-Samsung SGH-E808
-Samsung SGH-E820
-Samsung SGH-E838
-Samsung SGH-J706
-Samsung SGH-L288
-Samsung SGH-L878
-Samsung SGH-L878E
-Samsung SGH-P308
-Samsung SGH-X708
-Samsung SGH-i455
-Samsung SGH-i718
-Samsung SGH-U800E
-Samsung SGH-U900L
-Samsung SGH-U908
-Samsung SGH-U908E
-Samsung SGH-Z400V
-Samsung SGH-Z720V
-Samsung SGH-i520V
-Samsung SGH-R220S
-Samsung SGH-T509S
+Samsung SCH-W550
+Samsung SCH-W555
+Samsung SCH-W559
+Samsung SCH-W560
+Samsung SCH-W566
+Samsung SCH-W569
+Samsung SCH-W570
+Samsung SCH-W579
+Samsung SCH-W589
+Samsung SCH-W590
+Samsung SCH-W590IL
+Samsung SCH-W599
+Samsung SCH-W599C
+Samsung Haptic ON (SCH-W600)
+Samsung SCH-W609
+Samsung SCH-W619
+Samsung SCH-W620
+Samsung SCH-W629
+Samsung SCH-W689
+Samsung SCH-W690
+Samsung SCH-W709
+Samsung SCH-W720
+Samsung Haptic 8M (SCH-W740)
+Samsung SCH-W750
+Samsung SCH-W754
+Samsung SCH-W760
+Samsung SCH-W770
+Samsung SCH-W780
+Samsung Hennessy (SCH-W789)
+Samsung SCH-W820
+Samsung SCH-W830
+Samsung Haptic AMOLED (SCH-W850)
+Samsung SCH-W860
+Samsung AMOLED 12M (SCH-W880)
+Samsung SCH-W890
+Samsung SCH-W900
+Samsung SCH-W910
+Samsung SCH-W920
+Samsung AMOLED 3D (SCH-W960)
+Samsung SCH-X100
+Samsung SCH-X110
+Samsung SCH-X120
+Samsung SCH-X127
+Samsung SCH-X130
+Samsung SCH-X137
+Samsung SCH-X140
+Samsung SCH-X147
+Samsung SCH-X150
+Samsung SCH-X199
+Samsung SCH-X200
+Samsung SCH-X210
+Samsung SCH-X217
+Samsung SCH-X230
+Samsung SCH-X250
+Samsung SCH-X270
+Samsung SCH-X290
+Samsung SCH-X300
+Samsung SCH-X350
+Samsung SCH-X400
+Samsung SCH-X420
+Samsung SCH-X430
+Samsung SCH-X430S
+Samsung SCH-X460
+Samsung SCH-X570
+Samsung SCH-X580
+Samsung SCH-X590
+Samsung SCH-X600
+Samsung SCH-X600D
+Samsung SCH-X609
+SAmsung SCH-X650
+Samsung SCH-X659
+Samsung SCH-X700
+Samsung SCH-X720
+Samsung SCH-X730
+Samsung SCH-X750
+Samsung SCH-X780
+Samsung SCH-X799
+Samsung SCH-X800
+Samsung SCH-X820
+Samsung SCH-X839
+Samsung SCH-X850
+Samsung SCH-X859
+Samsung SCH-X939
+Samsung SCH-X969
+Samsung SCH-X979
+
+73.3. Samsung phones whose model numbers use the SPH- prefix
+Samsung SPH-1000
+Samsung SPH-1100
+Samsung SPH-2000
+Samsung SPH-3000
+Samsung SPH-4000
+Samsung SPH-5000
+Samsung SPH-7000
+Samsung SPH-7700
+Samsung SPH-8100
+Samsung SPH-8500
+Samsung SPH-8700
+Samsung SPH-8750
+Samsung Jitterbug OneTouch (SPH-A110)
+Samsung Jitterbug Dial (SPH-A120)
+Samsung SPH-A250
+Samsung Heat (SPH-A303)
+Samsung Jitterbug J (SPH-A310)
+Samsung SPH-A400
+Samsung SPH-A420
+Samsung SPH-A460
+Samsung SPH-A500
+Samsung Drift (SPH-A503)
+Samsung SPH-A505
+Samsung Fin (SPH-A513)
+Samsung SPH-A520
+Samsung Mysto (SPH-A523)
+Samsung SPH-A540
+Samsung SPH-A560
+Samsung SPH-A580
+Samsung SPH-A600
+Samsung SPH-A620
+Samsung SPH-A640
+Samsung SPH-A660
+Samsung SPH-A680
+Samsung SPH-A700
+Samsung SPH-A740
+Samsung SPH-A760
+Samsung SPH-A800
+Samsung VI-A820 (SPH-A820)
+Samsung PM-A840 (SPH-A840)
+Samsung SPH-A860
+Samsung MM-A880 (SPH-A880)
+Samsung SPH-A900
+Samsung SPH-A920
+Samsung SPH-A920B
+Samsung SPH-A920M
+Samsung MM-A940 (SPH-A940)
+Samsung SPH-A960
+Samsung SPH-A1000
+Samsung SPH-A1400
+Samsung SPH-A2100
+Samsung SPH-A3000
+Samsung SPH-A3016
+Samsung SPH-A3018
+Samsung SPH-A4000
+Samsung SPH-A5000
+Samsung SPH-A5019
+Samsung SPH-A8000
+Samsung SPH-B2000
+Samsung SPH-B2050
+Samsung SPH-B2300
+Samsung SPH-B2350
+Samsung SPH-B2500
+Samsung SPH-B2550
+Samsung SPH-B3000
+Samsung SPH-B3100
+Samsung SPH-B3200
+Samsung SPH-B3400
+Samsung SPH-B3600
+Samsung SPH-B3650
+Samsung SPH-B4100
+Samsung SPH-B4150
+Samsung SPH-B5000
+Samsung SPH-B5050
+Samsung SPH-B5100
+Samsung SPH-B5150
+Samsung SPH-B5600
+Samsung SPH-B5650
+Samsung SPH-B5800
+Samsung SPH-B5850
+Samsung SPH-B6400
+Samsung SPH-B6481
+Samsung SPH-B6499
+Samsung SPH-B6550
+Samsung SPH-B6600
+Samsung SPH-B6650
+Samsung SPH-B6700
+Samsung SPH-B8250
+Samsung SPH-B8650
+Samsung SPH-B8850
+Samsung SPH-B8850D
+Samsung SPH-C2000
+Samsung SPH-C2200
+Samsung SPH-C2205
+SAmsung SPH-C2250
+Samsung SPH-C2255
+Samsung SPH-C2300
+Samsung SPH-C2350
+Samsung SPH-C3250
+Samsung SPH-C3450
+Samsung Conquer 4G (SPH-D600)
+Samsung Google Nexus S (SPH-D720)
+Samsung SPH-E430
+Samsung SPH-E1000
+Samsung SPH-E1100
+Samsung SPH-E1700
+Samsung SPH-E1800
+Samsung SPH-E2000
+Samsung SPH-E2309
+Samsung SPH-E2500
+Samsung SPH-E3000
+Samsung Anycall Benz (SPH-E3200)
+Samsung Anycall Benz (SPH-E3200A)
+Samsung Anycall Benz (SPH-E3250)
+Samsung Anycall Benz (SPH-E3250A)
+Samsung SPH-E3300
+Samsung SPH-E3330
+Samsung SPH-E3350
+Samsung SPH-E3700
+Samsung SPH-E3900
+Samsung SPH-E4200
+Samsung SPH-G1000
+Samsung SPH-H1300
+Samsung SPH-i300
+Samsung Ace (SPH-I325)
+Samsung SPH-i330
+Samsung Intrepid (SPH-i350)
+Samsung SPH-i500
+Samsung SPH-i550
+Samsung SPH-i600
+Samsung SPH-i700
+Samsung SPH-I1050
+Samsung Galaxy Victory 4G LTE (SPH-L300)
+Samsung Galaxy Nexus LTE (SPH-L700)
+Samsung UpRoar (SPH-M100)
+Samsung SPH-M210
+Samsung SPH-M220
+Samsung SPH-M240
+Samsung SPH-M250
+Samsung Factor (SPH-M260)
+Samsung Entro (SPH-M270)
+Samsung SPH-M300
+Samsung Slash (SPH-M310)
+Samsung SPH-M320
+Samsung SPH-M330
+Samsung Mantra (SPH-M340)
+Samsung Seek (SPH-M350)
+Samsung SPH-M360
+Samsung Trender (SPH-M380)
+Samsung Array (SPH-M390)
+Samsung SPH-M500
+Samsung SPH-M510
+Samsung SPH-M520
+Samsung Rant (SPH-M540)
+Samsung Exclaim (SPH-M550)
+Samsung Reclaim (SPH-M560)
+Samsung Restore (SPH-M570)
+Samsung Restore (SPH-M575)
+Samsung Replenish (SPH-M580)
+Samsung SPH-M610
+Samsung Upstage (SPH-M620)
+Samsung Highnote (SPH-M630)
+Samsung Instinct (SPH-M800)
+Samsung Instinct S30 (SPH-M810)
+Samsung Galaxy Rush (SPH-M830)
+Samsung Instinct HD (SPH-M850)
+Samsung Moment (SPH-M900)
+Samsung Intercept (SPH-M910)
+Samsung Galaxy Reverb (SPH-M950)
+Samsung SPH-M1000
+Samsung SPH-M1100
+Samsung SPH-M2000
+Samsung SPH-M2100
+SAmsung SPH-M4300
+Samsung SPH-M4500
+Samsung Multi-Touch (SPH-M4650)
+Samsung Multi-Touch II (SPH-M4655)
+Samsung Ultra Messaging II (SPH-M4800)
+Samsung Ultra Messaging (SPH-M6200)
+Samsung SPH-M7720
+Samsung SPH-M8100
+Samsung SPH-M8200
+Samsung SPH-N195
+Samsung SPH-N200
+Samsung SPH-N240
+Samsung Matrix phone (SPH-N270)
+Samsung SPH-N290
+Samsung SPH-N300
+Samsung SPH-N400
+Samsung SPH-N2000
+Samsung SPH-S100
+Samsung SPH-S270
+Samsung SPH-S1000
+Samsung SPH-S1100
+Samsung SPH-S1300
+Samsung SPH-S1350
+Samsung SPH-S1400
+Samsung SPH-S1450
+Samsung SPH-S2300
+Samsung SPH-S2700
+Samsung SPH-S3500
+Samsung SPH-S3750
+Samsung SPH-S3900
+Samsung SPH-S3950
+Samsung SPH-S4000
+Samsung SPH-S4300
+Samsung SPH-S4700
+Samsung SPH-S4750
+Samsung SPH-S4850
+Samsung SPH-S5350
+Samsung SPH-V200
 Samsung SPH-V3000
 Samsung SPH-V3000SV
 Samsung SPH-V4200
@@ -5344,6 +5673,7 @@ Samsung SPH-V7400
 Samsung SPH-V7450
 Samsung SPH-V7800
 Samsung SPH-V7900
+Samsung SPH-V8200
 Samsung SPH-V8400
 Samsung SPH-V8450
 Samsung SPH-V8900
@@ -5357,48 +5687,477 @@ Samsung SPH-V9550
 Samsung SPH-V9600
 Samsung SPH-V9850
 Samsung SPH-V9900
-Samsung SGH-F258
-Samsung SPH-H1300
-Samsung SPH-B3100
-Samsung SCH-R335C
+Samsung SPH-W569
+Samsung SPH-W1000
+Samsung SPH-W1100
+Samsung SPH-W1200
+Samsung SPH-W1300
+Samsung SPH-W2100
+Samsung SPH-W2400
+Samsung SPH-W2500
+Samsung SPH-W2700
+Samsung SPH-W2900
+Samsung SPH-W3000
+Samsung SPH-W3150
+Samsung SPH-W3300
+Samsung SPH-W3500
+Samsung SPH-W3600
+Samsung SPH-W4100
+Samsung SPH-W4150
+Samsung SPH-W4200
+Samsung SPH-W4450
+Samsung SPH-W4700
+Samsung SPH-W4950
+Samsung SPH-W5000
+Samsung SPH-W5100
+Samsung SPH-W5200
+Samsung SPH-W5300
+Samsung SPH-W5310
+Samsung SPH-W5500
+Samsung SPH-W5700
+Samsung SPH-W5900
+Samsung SPH-W5900IL
+SAmsung SPH-W5950
+Samsung SPH-W5950IL
+Samsung SPH-W6300
+Samsung SPH-W6310
+Samsung SPH-W6450
+Samsung SPH-W6450D
+Samsung SPH-W6900
+Samsung SPH-W7100
+Samsung SPH-W7500
+Samsung SPH-W7700
+Samsung SPH-W7750
+Samsung SPH-W8100
+Samsung SPH-W8200
+Samsung SPH-W8300
+Samsung SPH-W8350
+Samsung SPH-W8400
+Samsung Haptic AMOLED (SPH-W8500)
+Samsung Haptic AMOLED (SPH-W8550)
+Samsung SPH-W8700
+Samsung SPH-W9000
+Samsung SPH-W9050
+Samsung SPH-WP10
+Samsung SPH-X1000
+Samsung SPH-X1100
+Samsung SPH-X1200
+Samsung SPH-X1300
+Samsung SPH-X2000
+Samsung SPH-X2500
+Samsung SPH-X2509
+Samsung SPH-X2700
+Samsung SPH-X3000
+Samsung SPH-X3500
+Samsung SPH-X4000
+Samsung SPH-X4019
+Samsung SPH-X4200
+Samsung SPH-X4209
+Samsung SPH-X4500
+Samsung SPH-X4900
+Samsung SPH-X4909
+Samsung SPH-X5900
+Samsung SPH-X6000
+Samsung SPH-X7000
+SAmsung SPH-X7019
+Samsung SPH-X7500
+SAmsung SPH-X7509
+Samsung SPH-X7700
+Samsung SPH-X7800
+Samsung SPH-X7809
+Samsung SPH-X8000
+Samsung SPH-X8100
+Samsung SPH-X8200
+Samsung SPH-X8300
+Samsung SPH-X8309
+Samsung SPH-X8500
+Samsung SPH-X9000
+Samsung SPH-X9019
+Samsung SPH-X9019M
+Samsung SPH-X9100
+Samsung SPH-X9300
+Samsung SPH-X9500
+Samsung SPH-X9600
+Samsung SPH-X9700
+Samsung SPH-X9750
+Samsung SPH-X9850
+Samsung SPH-Z400
+
+73.4. Samsung phones whose model numbers use the STH- prefix
+Samsung STH-A225
+Samsung STH-A225G
+Samsung STH-A225S
+Samsung STH-A255
+Samsung STH-A255G
+Samsung STH-A255S
+Samsung STH-A325
+Samsung STH-N255
+Samsung STH-N270
+Samsung STH-N271
+Samsung STH-N275
+Samsung STH-N275C
+Samsung STH-N275D
+Samsung STH-N275M
+Samsung STH-N275S
+Samsung STH-N275T
+Samsung STH-N375
+Samsung STH-N395
+
+73.5. Samsung phones whose model numbers use the SWD- prefix
+Samsung Mondi (SWD-M100)
+Samsung Mondi (SWD-M100D)
+Samsung SWD-V100
+Samsung SWD-V300
+
+73.6. Samsung phones whose model numbers use the GT- prefix
+Samsung Xplorer (GT-B2100)
+Samsung GT-B2700
+Samsung Xcover 271 (GT-B2710)
+Samsung Xcover 271 (GT-B2710D)
 Samsung GT-B3710
-Samsung GT-E2600
-Samsung SGH-T155
-Samsung SGH-T155G
-Samsung SGH-T105
-Samsung SGH-T105G
-Samsung SGH-T255
-Samsung SGH-T255G
-Samsung SCH-R355
-Samsung SGH-T330
-Samsung SGH-T340
-Samsung SGH-T340G
-Samsung SGH-T245
-Samsung SGH-T245G
+Samsung GT-B5210U
+Samsung GT-B5702
+Samsung GT-B5712
+Samsung GT-B5712C
+Samsung GT-B5722
+Samsung GT-B6620
+Samsung GT-B6625
+Samsung Galaxy Pro (GT-B7510)
+Samsung Galaxy Pro (GT-B7510B)
+Samsung Galaxy Pro (GT-B7510L)
+Samsung Giorgio Armani (GT-B7620)
+Samsung GT-B7722
+Samsung GT-B7732
+Samsung GT-B7732U
+Samsung Galaxy M Pro (GT-B7800)
+Samsung Galaxy M Pro 2 (GT-B7810)
+Samsung Galaxy M Pro 2 (GT-B7810L)
+Samsung GT-B9062
+Samsung GT-B9388
+Samsung GT-C3010
+Samsung GT-C3011
+Samsung Stratus (GT-C3050)
+Samsung GT-C3053
+Samsung GT-C3060
+Samsung GT-C3060R
+Samsung GT-C3110
+Samsung GT-C3212
+Samsung GT-C3250
 Samsung GT-C3520
-Samsung GT-S5610
-Samsung GT-S5610K
-Samsung SCH-W279
-Samsung GT-S3778
-Samsung GT-S3778V
-Samsung GT-S3710
-Samsung GT-E1230
+Samsung GT-C3530
 Samsung GT-C3560
+Samsung GT-C3610
+Samsung GT-C3750
+Samsung GT-C3752
+Samsung GT-C5130
+Samsung GT-C5212
+Samsung GT-C5212I
+Samsung GT-C5220
+Samsung GT-C5510
+Samsung GT-C6112
+Samsung GT-C6620
+Samsung GT-C6625
+Samsung GT-C6625V
+Samsung GT-E1050
+Samsung GT-E1070
+Samsung GT-E1080
+Samsung GT-E1080C
+Samsung GT-E1080F
+Samsung GT-E1080i
+Samsung GT-E1080T
+Samsung GT-E1080W
+Samsung GT-E1081T
+Samsung GT-E1083C
+Samsung GT-E1085
+Samsung GT-E1085F
+Samsung GT-E1085L
+Samsung GT-E1085T
+Samsung GT-E1086
+Samsung GT-E1086i
+Samsung GT-E1086L
+Samsung GT-E1086W
+Samsung GT-E1087T
+Samsung GT-E1100
+Samsung GT-E1100C
+Samsung GT-E1100L
+Samsung Crest Solar (GT-E1101C)
+Samsung GT-E1105T
+Samsung Crest Solar (GT-E1107)
+Samsung Crest Solar (GT-E1107L)
+Samsung GT-E1110
+Samsung GT-E1113
+Samsung GT-E1113C
+Samsung GT-E1117
+Samsung GT-E1120
+Samsung GT-E1125
+Samsung GT-E1130
+Samsung GT-E1130B
+Samsung GT-E1150
+Samsung GT-E1150C
+Samsung GT-E1150I
+Samsung GT-E1151
+Samsung GT-E1153
+Samsung GT-E1153I
+Samsung GT-E1155L
+Samsung GT-E1160
+Samsung GT-E1180
 Samsung GT-E1182
-Samsung SPH-M360
+Samsung GT-E1190
+Samsung GT-E1205
+Samsung GT-E1205Q
+Samsung Keystone II (GT-E1205T)
+Samsung GT-E1205Y
+Samsung GT-E1207
+Samsung GT-E1207T
+Samsung GT-E1210
+Samsung GT-E1225
+Samsung GT-E1230
+Samsung GT-E1282
+Samsung GT-E1282T
+Samsung GT-E1310
+Samsung GT-E1310C
+Samsung GT-E1310S
+Samsung GT-E1360
+Samsung GT-E1360B
+Samsung GT-E1390
+Samsung GT-E1410
+Samsung GT-E2100
+Samsung GT-E2100B
+Samsung GT-E2120
+Samsung GT-E2121B
+Samsung GT-E2122
+Samsung GT-E2130
+Samsung GT-E2152
+Samsung GT-E2210
+Samsung GT-E2210B
 Samsung GT-E2230
-Samsung SGH-T259
+Samsung GT-E2232
+Samsung GT-E2250
 Samsung GT-E2330
+Samsung Xcover (GT-E2370)
+Samsung GT-E2510
+Samsung GT-E2530
+Samsung GT-E2600
 Samsung GT-E3210
-Samsung GT-E3309I
 Samsung Manhattan (GT-E3300)
 Samsung Manhattan (GT-E3300L)
 Samsung Manhattan (GT-E3309)
-Samsung GT-E2530
-Samsung GT-C3530
-Samsung SGH-A187
-Samsung GT-E1225
-Samsung GT-E2152
+Samsung GT-E3309I
+Samsung Galaxy 5 (GT-I5500)
+Samsung Galaxy 5 (GT-I5500B)
+Samsung Galaxy 5 (GT-I5500L)
+Samsung Galaxy 5 (GT-I5500M)
+Samsung Galaxy 5 (GT-I5503)
+Samsung Galaxy 5 (GT-I5503T)
+Samsung Galaxy 5 (GT-I5508)
+Samsung Galaxy 551 (GT-I5510)
+Samsung Galaxy 551 (GT-I5510B)
+Samsung Galaxy 551 (GT-I5510L)
+Samsung Galaxy 551 (GT-I5510M)
+Samsung Galaxy 551 (GT-I5510T)
+Samsung Galaxy Spica (GT-I5700)
+Samsung Galaxy Spica (GT-I5700L)
+Samsung Galaxy 3 (GT-I5800)
+Samsung Galaxy 3 (GT-I5800L)
+Samsung Galaxy Apollo (GT-I5801)
+Samsung GT-I6210
+Samsung GT-i6320U
+Samsung GT-i6330C
+Samsung Vodafone 360 M1 (GT-I6410)
+Samsung Vodafone 360 M2 (GT-I6420)
+Samsung Saturn (GT-I6500U)
+Samsung GT-I7110
+Samsung Galaxy (GT-I7500)
+Samsung Galaxy (GT-I7500H)
+Samsung Galaxy (GT-I7500L)
+Samsung Galaxy (GT-I7500U)
+Samsung GT-I7680
+Samsung Galaxy W (GT-I8150)
+Samsung Galaxy W (GT-I8150T)
+Samsung Galaxy (GT-I8250)
+Samsung Galaxy (GT-I8258)
+Samsung Vodafone 360 H1 (GT-I8320)
+Samsung Vodafone 360 H2 (GT-I8330)
+Samsung INNOV8 (GT-I8510)
+Samsung INNOV8 (GT-I8510C)
+Samsung INNOV8 (GT-I8510H)
+Samsung INNOV8 (GT-I8510L)
+Samsung Redwood (GT-I8800)
+Samsung Redwood LTE (GT-I8805)
+Samsung Google Nexus S (GT-I9020)
+Samsung Google Nexus S (GT-I9020A)
+Samsung Google Nexus S (GT-I9020T)
+Samsung Google Nexus S (GT-I9023)
+Samsung Galaxy Nexus (GT-I9250)
+Samsung Galaxy Nexus (GT-I9250M)
+Samsung Galaxy Nexus (GT-I9250T)
+Samsung GT-M2310
+Samsung GT-M2510
+Samsung GT-M2513
+Samsung GT-M3110
+Samsung GT-M3310
+Samsung GT-M3310L
+Samsung Lindy (GT-M5650)
+Samsung Lindy (GT-M5650U)
+Samsung Emporio Armani (GT-M7500)
+Samsung GT-M8000
+Samsung Pixon (GT-M8800)
+Samsung Pixon (GT-M8800B)
+Samsung Pixon (GT-M8800C)
+Samsung Pixon (GT-M8800H)
+Samsung Pixon (GT-M8800J)
+Samsung Pixon (GT-M8800L)
+Samsung Pixon12 (GT-M8910)
+Samsung Tobi (GT-S3030)
+Samsung GT-S3100
+Samsung GT-S3110
+Samsung GT-S3110C
+Samsung GT-S3500
+Samsung GT-S3500I
+Samsung GT-S3600
+Samsung GT-S3710
+Samsung GT-S3778
+Samsung GT-S3778V
+Samsung GT-S3970
+Samsung GT-S5050
+Samsung Diva folder (GT-S5150)
+Samsung GT-S5200
+Samsung GT-S5296
+Samsung GT-S5320
+Samsung Eco (GT-S5500)
+Samsung GT-S5510
+Samsung Nori (GT-S5520)
+Samsung Marvel (GT-S5560)
+Samsung GT-S5580
+Samsung Preston (GT-S5600)
+Samsung Preston (GT-S5600B)
+Samsung Preston (GT-S5600H)
+Samsung Preston (GT-S5600L)
+Samsung Preston (GT-S5600T)
+Samsung Blade (GT-S5600V)
+Samsung Preston (GT-S5603)
+Samsung Preston (GT-S5603T)
+Samsung Preston (GT-S5608U)
+Samsung GT-S5610
+Samsung GT-S5610K
+Samsung GT-S5611
+Samsung GT-S5611V
+Samsung GT-S5630C
+Samsung Galaxy Gio (GT-S5660)
+Samsung Galaxy Gio (GT-S5660L)
+Samsung Galaxy Gio (GT-S5660M)
+Samsung Galaxy Gio (GT-S5660V)
+Samsung Galaxy Fit (GT-S5670)
+Samsung Galaxy Fit (GT-S5670B)
+Samsung Galaxy Fit (GT-S5670L)
+Samsung GT-S5680
+Samsung GT-S5820
+Samsung Galaxy Music (GT-S6010)
+Samsung Galaxy Music (GT-S6010L)
+Samsung Galaxy Music Duos (GT-S6012)
+Samsung GT-S6700
+Samsung GT-S6888
+Samsung Diva (GT-S7070)
+Samsung Ultra b (GT-S7220)
+Samsung GT-S7330
+Samsung Ultra s (GT-S7350)
+Samsung GT-S7520
+Samsung GT-S7520U
+Samsung Blue Earth (GT-S7550)
+Samsung Jet (GT-S8000)
+Samsung Jet (GT-S8000B)
+Samsung Jet (GT-S8000C)
+Samsung Jet (GT-S8000H)
+Samsung Jet (GT-S8000L)
+Samsung Jet (GT-S8003)
+Samsung GT-S8200
+Samsung UltraTOUCH (GT-S8300)
+Samsung UltraTOUCH (GT-S8300C)
+Samsung UltraTOUCH (GT-S8300H)
+Samsung UltraTOUCH (GT-S8300V)
+Samsung GT-S9110
+Samsung Ego (GT-S9402)
+
+73.7. Samsung phones whose model numbers use the SC- prefix
+Samsung Galaxy Active Neo (SC-01H)
+Samsung Galaxy J (SC-02F)
+Samsung Galaxy Nexus (SC-04D)
+Samsung SC-1000
+
+73.8. Samsung phones whose model numbers use the SH- prefix
+Samsung SH-100
+Samsung SH-300
+Samsung SH-310
+Samsung SH-400
+Samsung SH-500
+Samsung SH-600
+Samsung SH-700
+Samsung SH-710
+Samsung SH-770
+Samsung SH-800
+Samsung SH-810
+Samsung SH-870
+
+73.9. Samsung phones whose model numbers use the SHC- prefix
+Samsung Wise Classic (SHC-Z100S)
+Samsung SHC-Z120L
+Samsung Wise Modern (SHC-Z140S)
+Samsung SHC-Z160S
+
+73.10. Samsung phones whose model numbers use the SHW- prefix
+Samsung SHW-A110K
+Samsung SHW-A110S
+Samsung SHW-A130K
+Samsung SHW-A130S
+Samsung SHW-A180S
+Samsung Nori F (SHW-A200K)
+Samsung Nori F (SHW-A200S)
+Samsung Anycall Shape (SHW-A210S)
+Samsung F Nori (SHW-A220K)
+Samsung F Nori (SHW-A220L)
+Samsung F Nori (SHW-A220S)
+Samsung SHW-A240S
+Samsung Nori F2 (SHW-A280K)
+Samsung Nori F2 (SHW-A280L)
+Samsung Nori F2 (SHW-A280S)
+Samsung SHW-A300K
+Samsung SHW-A300S
+Samsung SHW-A301S
+Samsung SHW-A305D
+Samsung Galaxy A (SHW-M100S)
+Samsung SHW-M115S
+Samsung Google Nexus S (SHW-M200K)
+Samsung Google Nexus S (SHW-M200S)
+Samsung Galaxy Neo (SHW-M220L)
+Samsung Galaxy Gio (SHW-M290S)
+Samsung Galaxy M Style (SHW-M340K)
+Samsung Galaxy M Style (SHW-M340L)
+Samsung Galaxy M Style (SHW-M340S)
+Samsung Galaxy Nexus (SHW-M420K)
+Samsung Galaxy Nexus (SHW-M420S)
+
+73.11. Samsung phones whose model numbers use the SM- prefix
+Samsung Keystone 3 (SM-B105E)
+Samsung Keystone 3 (SM-B109E)
+Samsung Master 3G (SM-B510K)
+Samsung Master 2G (SM-B510LL)
+Samsung Master 3G (SM-B510S)
+Samsung Master Dual (SM-B520SL)
+Samsung Xcover 550 (SM-B550H)
+Samsung Galaxy Avant (SM-G386T)
+Samsung Galaxy Avant (SM-G386T1)
+Samsung Galaxy Round (SM-G910S)
+Samsung Galaxy Stardust (SM-S766C)
+
+73.12. Samsung phones whose model numbers use the WIP- prefix
+Samsung Aladino Wi-Fi (WIP-6000m)
+
+73.13. Samsung phones whose model numbers use the YP- prefix
+Samsung Yepp (YP-MB2)
+
+73.14. Samsung phones without a standard prefix (SoftBank/NEXiO devices)
+Samsung 001SC
+Samsung 705SC
 Samsung 706SC
 Samsung 707SC
 Samsung 707SCII
@@ -5406,6 +6165,7 @@ Samsung 708SC
 Samsung 709SC
 Samsung 730SC
 Samsung 731SC
+Samsung 740SC
 Samsung 804SS
 Samsung 805SC
 Samsung 820SC
@@ -5415,741 +6175,9 @@ Samsung 840SC
 Samsung 920SC
 Samsung 921SC
 Samsung 941SC
-Samsung Haptic 8M (SCH-W740)
-Samsung Haptic ON (SCH-W600)
-Samsung GT-C3053
-Samsung Multi-Touch (SPH-M4650)
-Samsung Multi-Touch II (SPH-M4655)
-Samsung Ultra Messaging II (SPH-M4800)
-Samsung Ultra Messaging (SPH-M6200)
-Samsung SPH-M8100
-Samsung SPH-M8200
-Samsung Mondi (SWD-M100)
-Samsung Mondi (SWD-M100D)
-Samsung Entro (SPH-M270)
-Samsung SHC-Z120L
-Samsung SPH-W4700
-Samsung SPH-B3200
-Samsung SCH-S200
-Samsung SCH-V450
-Samsung SPH-X9000
-Samsung SPH-X9300
-Samsung SCH-W920
-Samsung SHW-A180S
-Samsung SCH-X290
-Samsung SPH-X4900
-Samsung SPH-X4909
-Samsung SHW-A110S
-Samsung SHW-A110K
-Samsung Wise Classic (SHC-Z100S)
-Samsung Wise Modern (SHC-Z140S)
-Samsung SHC-Z160S
-Samsung SHW-A130S
-Samsung SHW-A130K
-Samsung SHW-M115S
-Samsung SWD-V100
-Samsung SWD-V300
-Samsung Anycall Shape (SHW-A210S)
-Samsung SHW-A240S
-Samsung SHW-A300K
-Samsung SHW-A300S
-Samsung SHW-A301S
-Samsung SHW-A305D
-Samsung SCH-200F
-Samsung SCH-370
-Samsung SPH-2000
-Samsung SPH-3000
-Samsung SPH-4000
-Samsung SPH-5000
-Samsung SPH-A1000
-Samsung SCH-S170
-Samsung SCH-M100
-Samsung SPH-M1000
-Samsung SPH-M1100
-Samsung SPH-8100
-Samsung SPH-8500
-Samsung SPH-8700
-Samsung SPH-8750
-Samsung SCH-870
-Samsung SPH-7000
-Samsung SPH-7700
-Samsung SCH-M210
-Samsung SPH-M2100
-Samsung SCH-A8000
-Samsung SPH-WP10
-Samsung SCH-M220
-Samsung SCH-U02
-Samsung SPH-I1050
-Samsung SCH-A7300
-Samsung SPH-A3000
-Samsung SPH-A3016
-Samsung SCH-V200
-Samsung SCH-X100
-Samsung SPH-A4000
-Samsung SPH-X1000
-Samsung SPH-A3018
-Samsung SPH-A5000
-Samsung SPH-A5019
-Samsung SCH-X130
-Samsung SCH-X137
-Samsung SCH-X150
-Samsung SCH-X350
-Samsung SPH-X1300
-Samsung SPH-X3500
-Samsung SCH-X460
-Samsung SPH-X4500
-Samsung SCH-X600
-Samsung SCH-X600D
-Samsung SPH-X6000
-Samsung SCH-X730
-Samsung SPH-X7700
-Samsung SPH-X8500
-Samsung SPH-W1000
-Samsung SCH-E135
-Samsung SCH-E140
-Samsung SCH-E200
-Samsung SPH-E2000
-Samsung SCH-E150
-Samsung SCH-E150M
-Samsung SCH-V330
-Samsung SCH-E160
-Samsung SCH-X800
-Samsung SPH-X9100
-Samsung SCH-X820
-Samsung SCH-E250
-Samsung SPH-E2500
-Samsung SPH-X4019
-Samsung SPH-X4200
-Samsung SPH-X4209
-Samsung SGH-T369
-Samsung SGH-T829
-Samsung SCH-i645
-Samsung SGH-J758
-Samsung SGH-E958
-Samsung SGH-J770
-Samsung SGH-Z728
-Samsung SGH-X838
-Samsung SGH-X828
-Samsung SGH-X818
-Samsung SGH-X808
-Samsung SGH-X688
-Samsung SGH-X678
-Samsung SGH-X668
-Samsung SGH-X658
-Samsung SGH-X648
-Samsung SGH-X461
-Samsung SGH-X461L
-Samsung SGH-X466
-Samsung SGH-X576
-Samsung SGH-L258
-Samsung SGH-D888
-Samsung SGH-T419
-Samsung SGH-L400
-Samsung SGH-L400V
-Samsung SGH-E218
-Samsung SGH-E236
-Samsung SGH-M158
-Samsung SCH-B330
-Samsung SGH-J608
-Samsung SGH-E768
-Samsung SGH-U708
-Samsung SGH-U708E
-Samsung SGH-i858
-Samsung SGH-i839
-Samsung SGH-i760
-Samsung SGH-P318
-Samsung SGH-E736
-Samsung SGH-A706
-Samsung SGH-U608
-Samsung SGH-E116
-Samsung SGH-F308
-Samsung SGH-Z248
-Samsung SGH-C327
-Samsung SGH-Z720M
-Samsung SCH-579
-Samsung SGH-E428
-Samsung SGH-P738
-Samsung SGH-D606
-Samsung SGH-X481
-Samsung SGH-Z308
-Samsung SGH-ZM60
-Samsung Hype (SGH-A256)
-Samsung SGH-A301
-Samsung SGH-i728
-Samsung SCH-i329
-Samsung SCH-M830
-Samsung SCH-M470
-Samsung SCH-M480
-Samsung SCH-M600
-Samsung NEXiO XP40
-Samsung NEXiO XP30
-Samsung NEXiO S160
-Samsung NEXiO S165
 Samsung NEXiO S150
 Samsung NEXiO S151
-Samsung SCH-M400
-Samsung SGH-A766
-Samsung SGH-A796
-Samsung SGH-A885
-Samsung GT-C3610
-Samsung SGH-S341
-Samsung SGH-S341I
-Samsung SGH-U808
-Samsung SGH-SV60
-Samsung SGH-J808
-Samsung SGH-J808E
-Samsung SGH-Z610
-Samsung SGH-X560
-Samsung SGH-X560L
-Samsung SGH-S275
-Samsung SGH-S275M
-Samsung SGH-S275R
-Samsung SGH-S275G
-Samsung STH-N270
-Samsung STH-N275
-Samsung STH-N275C
-Samsung STH-N275D
-Samsung STH-N275M
-Samsung STH-N275S
-Samsung STH-N275T
-Samsung STH-N375
-Samsung STH-N395
-Samsung SGH-X156
-Samsung SGH-V804
-Samsung SGH-U200
-Samsung SGH-T279
-Samsung SGH-S710
-Samsung SGH-S710I
-Samsung SGH-P720
-Samsung SGH-P240
-Samsung SGH-J638
-Samsung SGH-C510
-Samsung SGH-C510L
-Samsung SGH-C510V
-Samsung SGH-C516
-Samsung GT-C3011
-Samsung SGH-A107
-Samsung GT-C6112
-Samsung GT-B9062
-Samsung Nori (GT-S5520)
-Samsung SCH-W509
-Samsung SGH-L810
-Samsung Steel (SGH-L810V)
-Samsung SGH-L811
-Samsung SCH-A105
-Samsung SCH-A105S
-Samsung SCH-A105G
-Samsung STH-A225
-Samsung STH-A225S
-Samsung STH-A225G
-Samsung STH-A255
-Samsung STH-A255S
-Samsung STH-A255G
-Samsung STH-A325
-Samsung STH-N255
-Samsung SCH-N255
-Samsung SGH-A197
-Samsung SCH-W559
-Samsung SCH-W569
-Samsung SCH-W599
-Samsung SCH-W599C
-Samsung 001SC
-Samsung Jitterbug OneTouch (SPH-A110)
-Samsung Jitterbug Dial (SPH-A120)
-Samsung Jitterbug Plus (SCH-R220)
-Samsung SPH-A1400
-Samsung SCH-X110
-Samsung SPH-X1100
-Samsung SCH-X147
-Samsung SCH-X300
-Samsung SPH-X3000
-Samsung SCH-X120
-Samsung SCH-X127
-Samsung SPH-X1200
-Samsung SCH-X140
-Samsung SCH-X200
-Samsung SPH-X2000
-Samsung SCH-X210
-Samsung SCH-X217
-Samsung SCH-X230
-Samsung SCH-X250
-Samsung SCH-X270
-Samsung SPH-X2500
-Samsung SPH-X2509
-Samsung SPH-X2700
-Samsung SPH-N2000
-Samsung SCH-X400
-Samsung SPH-X4000
-Samsung SCH-N191
-Samsung SCH-i700
-Samsung SCH-A890
-Samsung SCH-N362
-Samsung SCH-N391
-Samsung SCH-N395
-Samsung SGH-E338
-Samsung SGH-E608
-Samsung SGH-E638
-Samsung SGH-X468
-Samsung SGH-D807
-Samsung SGH-E358
-Samsung SGH-E738
-Samsung SGH-E865
-Samsung SGH-T719
-Samsung SGH-X478
-Samsung SGH-X486
-Samsung SGH-X488
-Samsung SGH-X720
-Samsung SCH-A130
-Samsung SCH-A845
-Samsung SGH-D838
-Samsung SGH-E376
-Samsung SGH-X166
-Samsung SGH-X467
-Samsung SGH-X568
-Samsung SGH-X638
-Samsung SGH-X836
-Samsung SGH-C408
-Samsung SGH-C458
-Samsung SGH-E578
-Samsung SGH-E747
-Samsung SGH-G608
-Samsung SGH-U106
-Samsung SGH-F218
-Samsung SGH-F406
-Samsung SPH-M220
-Samsung GT-E2120
-Samsung GT-S9110
-Samsung SCH-W709
-Samsung SGH-T555
-Samsung SGH-W850
-Samsung SGH-i220
-Samsung SCH-I839
-Samsung SGH-A511
-Samsung SGH-C3610
-Samsung SGH-D608
-Samsung SGH-D988
-Samsung SGH-E217
-Samsung SGH-E348
-Samsung SGH-E398
-Samsung SGH-E568
-Samsung SGH-E618
-Samsung SGH-E758
-Samsung SGH-E818
-Samsung SGH-F900
-Samsung SGH-G618
-Samsung SGH-I590
-Samsung SGH-I601
-Samsung SGH-I707
-Samsung SGH-J208
-Samsung SGH-J218
-Samsung SGH-J408
-Samsung SGH-L778
-Samsung SGH-M120
-Samsung SGH-N219
-Samsung SGH-N700
-Samsung SGH-P700
-Samsung SGH-P906
-Samsung SGH-S205
-Samsung SGH-S366
-Samsung SGH-X339
-Samsung SGH-X359
-Samsung SGH-X369
-Samsung SGH-X508
-Samsung SGH-X619
-Samsung SGH-X656
-Samsung SGH-X686
-Samsung SGH-X718
-Samsung SGH-Z220
-Samsung SGH-Z508
-Samsung SGH-Z800
-Samsung SGH-i720
-Samsung SGH-D407
-Samsung SGH-D347
-Samsung SGH-D828
-Samsung SGH-D908
-Samsung SGH-C406
-Samsung SGH-E208
-Samsung SGH-G808
-Samsung SGH-C320
-Samsung SCH-A200
-Samsung SCH-A350
-Samsung SPH-V200
-Samsung SCH-A300
-Samsung SCH-M200
-Samsung SPH-M2000
-Samsung SCH-V122
-Samsung SCH-E100
-Samsung SPH-E1000
-Samsung SCH-E110
-Samsung SPH-E1100
-Samsung SCH-E120
-Samsung SPH-X7500
-SAmsung SPH-X7509
-Samsung SCH-M330
-Samsung SCH-V300
-Samsung SCH-X570
-Samsung SCH-X580
-Samsung SCH-X720
-Samsung SCH-X590
-Samsung SPH-X5900
-SAmsung SCH-X650
-Samsung SCH-X750
-Samsung SCH-X700
-Samsung SPH-X7000
-SAmsung SPH-X7019
-Samsung SCH-X780
-Samsung SPH-X7800
-Samsung SPH-X7809
-Samsung SPH-X8000
-Samsung SCH-E170
-Samsung SPH-E1700
-Samsung SPH-E1800
-Samsung SCH-E300
-Samsung SCH-E370
-Samsung SCH-N480
-Samsung SCH-V310
-Samsung SPH-X8100
-Samsung SPH-X8200
-Samsung SPH-X8300
-Samsung SPH-X8309
-Samsung SPH-X9019
-Samsung SPH-X9019M
-Samsung SCH-B649
-Samsung SPH-B6499
-Samsung SCH-E410
-Samsung SCH-E430
-Samsung SCH-E510
-Samsung SCH-E560
-Samsung SCH-E580
-Samsung SCH-M500
-Samsung SCH-S140
-Samsung SPH-S1400
-Samsung SPH-S1450
-Samsung SCH-T649
-Samsung SCH-V440
-Samsung SCH-V530
-Samsung SCH-X799
-Samsung SCH-X850
-Samsung SGH-X438
-Samsung SPH-B6481
-Samsung SPH-E2309
-Samsung SPH-E3000
-Samsung SCH-E380
-Samsung SPH-E3330
-Samsung SPH-E3350
-Samsung SPH-E3700
-Samsung SPH-E4200
-Samsung SPH-S1000
-Samsung SPH-X9500
-Samsung SPH-X9600
-Samsung SPH-X9700
-Samsung SPH-X9850
-Samsung SPH-X9750
-Samsung SCH-B130
-Samsung SCH-B200
-Samsung SPH-B2000
-Samsung SPH-B2050
-Samsung SCH-G100
-Samsung SCH-M420
-Samsung SCH-M430
-SAmsung SPH-M4300
-Samsung SCH-N415
-Samsung SCH-S130
-Samsung SCH-S260
-Samsung SCH-S350
-Samsung SCH-S360
-Samsung SCH-S370
-Samsung SCH-S390
-Samsung SPH-S3950
-Samsung SCH-V670
-Samsung SCH-V690
-Samsung SCH-V720
-Samsung SCH-V730
-Samsung SCH-W754
-Samsung SCH-W520
-Samsung SGH-E368
-Samsung SGH-E728
-Samsung SGH-X628
-Samsung SPH-B2500
-Samsung SPH-S1100
-Samsung SPH-S1300
-Samsung SPH-S1350
-Samsung SPH-S2700
-Samsung SPH-S3500
-Samsung SPH-S3750
-Samsung SPH-V8200
-Samsung SPH-W1300
-Samsung SCH-B300
-Samsung SPH-B3000
-Samsung SCH-B340
-Samsung SCH-B360
-Samsung SPH-B3600
-Samsung SPH-B3650
-Samsung SCH-B410
-Samsung SPH-B4100
-Samsung SPH-B4150
-Samsung SCH-B470
-Samsung SCH-B500
-Samsung SPH-B5000
-Samsung SPH-B5050
-Samsung SCH-B510
-Samsung SPH-B5100
-Samsung SPH-B5150
-Samsung SCH-B540
-Samsung SCH-B550
-Samsung SCH-B560
-Samsung SPH-B5600
-Samsung SPH-B5650
-Samsung SCH-B570
-Samsung SCH-B590
-Samsung SCH-B630
-Samsung SCH-F519
-Samsung SCH-F609
-Samsung SCH-M450
-Samsung SPH-M4500
-Samsung SCH-S109
-Samsung SCH-S139
-Samsung SCH-S400
-Samsung SPH-S4000
-Samsung SCH-V890
-Samsung SCH-V8900
-Samsung SCH-V900
-Samsung SCH-V910
-Samsung SCH-V920
-Samsung SCH-V960
-Samsung SCH-W200
-Samsung SCH-W210
-Samsung SPH-W2100
-Samsung SCH-X939
-Samsung SCH-X969
-Samsung SGH-E788
-Samsung SGH-E878
-Samsung SGH-X168
-Samsung SGH-X218
-Samsung SGH-X518
-Samsung SPH-B3400
-Samsung SPH-S4300
-Samsung SPH-W569
-Samsung SCH-B640
-Samsung SPH-B6400
-Samsung SCH-B710
-Samsung SCH-B750
-Samsung SCH-B840
-Samsung SCH-C210
-Samsung SCH-C220
-Samsung SPH-C2200
-SAmsung SPH-C2250
-Samsung SCH-C260
-Samsung SCH-S209
-Samsung SCH-S259
-Samsung SCH-S470
-Samsung SPH-S4700
-Samsung SPH-S4750
-Samsung SCH-S480
-Samsung SCH-S500
-Samsung SCH-W240
-Samsung SPH-W2400
-Samsung SCH-W290
-Samsung SCH-W300
-Samsung SCH-W300C
-Samsung SPH-W3000
-Samsung SCH-W380
-Samsung SGH-M618
-Samsung SGH-U108
-Samsung SGH-U308
-Samsung SPH-B5800
-Samsung SPH-B5850
-Samsung SPH-B6700
-Samsung SPH-C2000
-Samsung SPH-W2500
-Samsung SPH-W3150
-Samsung SPH-W3300
-Samsung SCH-C225
-Samsung SPH-C2205
-Samsung SPH-C2255
-Samsung SCH-C250
-Samsung SCH-C280
-Samsung SCH-F659
-Samsung SCH-L210
-Samsung SCH-L310
-Samsung SCH-S510
-Samsung SCH-S530
-Samsung SCH-S530D
-Samsung SPH-S5350
-Samsung SCH-W320
-Samsung SCH-W350
-Samsung SPH-W3500
-Samsung SCH-W360
-Samsung SPH-W3600
-Samsung SCH-W450
-Samsung SCH-W480
-Samsung SCH-W510
-Samsung SCH-W550
-Samsung SPH-W5500
-Samsung SCH-W555
-Samsung SCH-W560
-Samsung SCH-W566
-Samsung SCH-W570
-Samsung SPH-W5700
-Samsung SCH-W590
-Samsung SPH-W5900
-SAmsung SPH-W5950
-Samsung SCH-W629
-Samsung SGH-B108
-Samsung SGH-F408
-Samsung SGH-G508
-Samsung SPH-B8650
-Samsung SPH-W4100
-Samsung SPH-W4150
-Samsung SPH-W4200
-Samsung SPH-W4450
-Samsung SPH-W4950
-Samsung SPH-W5100
-Samsung SPH-W5200
-Samsung SPH-W5300
-Samsung SPH-W5310
-Samsung SPH-W6300
-Samsung SPH-W6310
-Samsung SCH-C330
-Samsung SCH-C330D
-Samsung SCH-M509
-Samsung SCH-M772
-Samsung SCH-S179
-Samsung SCH-S219
-Samsung SCH-S540
-Samsung SCH-W589
-Samsung SCH-W620
-Samsung SCH-W760
-Samsung SCH-W780
-Samsung SCH-W820
-Samsung SPH-W8200
-Samsung SPH-W8350
-Samsung SCH-W830
-Samsung SCH-W910
-Samsung SCH-X659
-Samsung SCH-X839
-Samsung SCH-X979
-Samsung SPH-B8850
-Samsung SPH-B8850D
-Samsung SPH-C3450
-Samsung SPH-M7720
-Samsung SPH-W6450
-Samsung SPH-W6450D
-Samsung SPH-W6900
-Samsung SPH-W7500
-Samsung SPH-W8100
-Samsung SPH-W8700
-Samsung SCH-A600
-Samsung SCH-A655
-Samsung SCH-B299
-Samsung SCH-E159
-Samsung SCH-E329
-Samsung SCH-F299
-Samsung SCH-F689
-Samsung SCH-M569
-Samsung SCH-N170
-Samsung SCH-N171
-Samsung SCH-N485
-Samsung SCH-S159
-Samsung SCH-S169
-Samsung SCH-S239
-Samsung SCH-S569
-Samsung SCH-W109
-Samsung SCH-W169
-Samsung SCH-W219
-Samsung SCH-W289
-Samsung SCH-W339
-Samsung SCH-W609
-Samsung SCH-W619
-Samsung SCH-W689
-Samsung SCH-X609
-Samsung SCH-X859
-Samsung SPH-A8000
-Samsung SPH-S270
-Samsung SGH-E100A
-Samsung SCH-W390M
-Samsung SCH-B850D
-Samsung SGH-C320C
-Samsung SGH-C414V
-Samsung SGH-D900E
-Samsung SGH-D908I
-Samsung SGH-E330C
-Samsung SGH-E330S
-Samsung SGH-E350V
-Samsung SGH-E530C
-Samsung SGH-E570L
-Samsung SGH-E600C
-Samsung SGH-E630C
-Samsung SGH-E680V
-Samsung SGH-E710i
-Samsung SGH-E720C
-Samsung SGH-E800C
-Samsung SGH-E800N
-Samsung SGH-E810C
-Samsung SGH-F265L
-Samsung SGH-G818E
-Samsung SGH-I458B
-Samsung SGH-I550V
-Samsung SGH-i900I
-Samsung SGH-J700L
-Samsung SGH-M320L
-Samsung SGH-T209R
-Samsung SGH-T319R
-Samsung SGH-T469V
-Samsung SGH-T469W
-Samsung SGH-T629R
-Samsung SGH-U700V
-Samsung SGH-U808E
-Samsung SGH-U900T
-Samsung SGH-U900V
-Samsung SGH-X150L
-Samsung SGH-X460C
-Samsung SGH-X480C
-Samsung SGH-X650C
-Samsung SGH-X660V
-Samsung SGH-Z105V
-Samsung SGH-Z107V
-Samsung SGH-Z520V
-Samsung SGH-Z630B
-Samsung SCH-6100
-Samsung SPH-1100
-Samsung SCH-X430S
-Samsung SGH-i320V
-Samsung SGH-G600E
-Samsung SCH-W590IL
-Samsung SPH-W5900IL
-Samsung SPH-W5950IL
-Samsung GT-i6320U
-Samsung GT-i6330C
-Samsung SGH-T441G
-Samsung SGH-D428F
-Samsung SGH-E105T
-Samsung SGH-Z105M
-Samsung SGH-Z110V
-Samsung SGH-C230C
-Samsung SGH-E720i
-Samsung SGH-X480L
-Samsung SGH-X620C
-Samsung SGH-Z140C
-Samsung SGH-Z140V
-Samsung SGH-D600i
-Samsung SGH-D828E
-Samsung SGH-E370L
-Samsung SGH-E378L
-Samsung SGH-E788E
-Samsung SGH-X150C
-Samsung SGH-X820N
-Samsung SGH-C170B
-Samsung SGH-C406L
-Samsung SGH-E208B
-Samsung SGH-U700EVO
-Samsung SGH-B100K
-Samsung SGH-B130T
-Samsung SGH-G400F
-Samsung SGH-G808E
-Samsung SGH-M620N
-Samsung SGH-M628N
-Samsung SGH-U800F
-Samsung SGH-U900F
-Samsung SGH-U900U
-Samsung SCH-R350C
+Samsung NEXiO S160
+Samsung NEXiO S165
+Samsung NEXiO XP30
+Samsung NEXiO XP40
