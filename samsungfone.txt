@@ -3842,7 +3842,20 @@ Samsung Metro TV (SCH-M519)
 Samsung Daqi II (GT-B9120)
 Samsung Daqi III (SM-G9092)
 
-71. Miscellaneous
+71. Samsung World Flagship Series
+Samsung World Flagship II (SM-G9098)
+Samsung World Flagship III (SM-G9198)
+Samsung World Flagship 8 (SM-G9298)
+
+72. Samsung Tocco Series
+Samsung Tocco (SGH-F480)
+Samsung Tocco (SGH-F480i)
+Samsung Tocco Ultra (GT-S8300)
+Samsung Tocco Lite (GT-S5230)
+Samsung Tocco Icon (GT-S5260)
+Samsung Tocco Lite 2 (GT-S5220)
+
+73. Miscellaneous
 Samsung Galaxy (GT-I7500)
 Samsung Galaxy (GT-I7500U)
 Samsung Galaxy (GT-I7500L)
@@ -4046,9 +4059,6 @@ Samsung Flight (SGH-A797)
 Samsung Flight II (SGH-A927)
 Samsung Sunburst (SGH-A697)
 Samsung GT-B9388
-Samsung SM-G9098
-Samsung SM-G9198
-Samsung Leadership 8 (SM-G9298)
 Samsung SGH-D600
 Samsung Soul (SGH-U900)
 Samsung Giorgio Armani (SGH-P520)
@@ -4056,10 +4066,8 @@ Samsung GT-S3600
 Samsung GT-C5212
 Samsung GT-C5212I
 Samsung SGH-D980
-Samsung SGH-F480I
 Samsung SGH-F480V
 Samsung SGH-F488
-Samsung SGH-F480
 Samsung SGH-F480T
 Samsung SGH-F480L
 Samsung SGH-F480R
