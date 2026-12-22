@@ -4911,7 +4911,7 @@ Samsung SCH-A950
 Samsung SGH-D357
 Samsung VI-A820 (SPH-A820)
 Samsung SCH-A850
-Samsung PM-A840
+Samsung PM-A840 (SPH-A840)
 Samsung SPH-A560
 Samsung SPH-A860
 Samsung SGH-T209
