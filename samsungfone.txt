@@ -5424,7 +5424,7 @@ Samsung SCH-X590
 Samsung SCH-X600
 Samsung SCH-X600D
 Samsung SCH-X609
-SAmsung SCH-X650
+Samsung SCH-X650
 Samsung SCH-X659
 Samsung SCH-X700
 Samsung SCH-X720
@@ -5536,7 +5536,7 @@ Samsung SPH-B8850D
 Samsung SPH-C2000
 Samsung SPH-C2200
 Samsung SPH-C2205
-SAmsung SPH-C2250
+Samsung SPH-C2250
 Samsung SPH-C2255
 Samsung SPH-C2300
 Samsung SPH-C2350
@@ -5615,7 +5615,7 @@ Samsung SPH-M1000
 Samsung SPH-M1100
 Samsung SPH-M2000
 Samsung SPH-M2100
-SAmsung SPH-M4300
+Samsung SPH-M4300
 Samsung SPH-M4500
 Samsung Multi-Touch (SPH-M4650)
 Samsung Multi-Touch II (SPH-M4655)
@@ -5717,7 +5717,7 @@ Samsung SPH-W5500
 Samsung SPH-W5700
 Samsung SPH-W5900
 Samsung SPH-W5900IL
-SAmsung SPH-W5950
+Samsung SPH-W5950
 Samsung SPH-W5950IL
 Samsung SPH-W6300
 Samsung SPH-W6310
@@ -5759,9 +5759,9 @@ Samsung SPH-X4909
 Samsung SPH-X5900
 Samsung SPH-X6000
 Samsung SPH-X7000
-SAmsung SPH-X7019
+Samsung SPH-X7019
 Samsung SPH-X7500
-SAmsung SPH-X7509
+Samsung SPH-X7509
 Samsung SPH-X7700
 Samsung SPH-X7800
 Samsung SPH-X7809
