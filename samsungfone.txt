@@ -3873,6 +3873,7 @@ Samsung SGH-100
 Samsung SGH-200
 Samsung SGH-250
 Samsung SGH-400
+Samsung SGH-466
 Samsung SGH-500
 Samsung SGH-550
 Samsung SGH-600
@@ -4007,6 +4008,7 @@ Samsung SGH-B510
 Samsung SGH-B520
 Samsung SGH-B520B
 Samsung SGH-B520V
+Samsung SGH-BC01
 Samsung SGH-C100
 Samsung SGH-C100G
 Samsung SGH-C108
@@ -5065,9 +5067,11 @@ Samsung SCH-B200
 Samsung SCH-B250
 Samsung SCH-B299
 Samsung SCH-B300
+Samsung SCH-B320
 Samsung SCH-B330
 Samsung SCH-B340
 Samsung SCH-B360
+Samsung SCH-B380
 Samsung SCH-B410
 Samsung SCH-B450
 Samsung SCH-B470
@@ -5184,6 +5188,7 @@ Samsung SCH-N170
 Samsung SCH-N171
 Samsung SCH-N191
 Samsung SCH-N255
+Samsung SCH-N300
 Samsung SCH-N330
 Samsung SCH-N362
 Samsung SCH-N370
@@ -5264,6 +5269,7 @@ Samsung SCH-S470
 Samsung SCH-S480
 Samsung SCH-S500
 Samsung SCH-S510
+Samsung SCH-S510D
 Samsung SCH-S530
 Samsung SCH-S530D
 Samsung SCH-S540
@@ -5272,6 +5278,7 @@ Samsung Galaxy Centura (SCH-S738C)
 Samsung SCH-T300
 Samsung SCH-T649
 Samsung SCH-U02
+Samsung SCH-U05
 Samsung Knack (SCH-U310)
 Samsung Haven (SCH-U320)
 Samsung Snap (SCH-U340)
@@ -5373,6 +5380,7 @@ Samsung SCH-W566
 Samsung SCH-W569
 Samsung SCH-W570
 Samsung SCH-W579
+Samsung SCH-W580
 Samsung SCH-W589
 Samsung SCH-W590
 Samsung SCH-W590IL
@@ -5403,6 +5411,7 @@ Samsung SCH-W890
 Samsung SCH-W900
 Samsung SCH-W910
 Samsung SCH-W920
+Samsung Blue Earth (SCH-W940)
 Samsung AMOLED 3D (SCH-W960)
 Samsung SCH-X100
 Samsung SCH-X110
@@ -5662,6 +5671,8 @@ Samsung SPH-S4300
 Samsung SPH-S4700
 Samsung SPH-S4750
 Samsung SPH-S4850
+Samsung SPH-S5150
+Samsung SPH-S5150D
 Samsung SPH-S5350
 Samsung SPH-V200
 Samsung SPH-V3000
@@ -5711,6 +5722,7 @@ Samsung SPH-W2900
 Samsung SPH-W3000
 Samsung SPH-W3150
 Samsung SPH-W3300
+Samsung SPH-W3400
 Samsung SPH-W3500
 Samsung SPH-W3600
 Samsung SPH-W4100
@@ -5730,6 +5742,8 @@ Samsung SPH-W5900
 Samsung SPH-W5900IL
 Samsung SPH-W5950
 Samsung SPH-W5950IL
+Samsung Haptic ON (SPH-W6000)
+Samsung Haptic ON (SPH-W6050)
 Samsung SPH-W6300
 Samsung SPH-W6310
 Samsung SPH-W6450
@@ -5749,6 +5763,8 @@ Samsung Haptic AMOLED (SPH-W8550)
 Samsung SPH-W8700
 Samsung SPH-W9000
 Samsung SPH-W9050
+Samsung Gemstone (SPH-W9100)
+Samsung Clutch (SPH-W9500)
 Samsung SPH-WP10
 Samsung SPH-X1000
 Samsung SPH-X1100
@@ -6029,6 +6045,7 @@ Samsung GT-S3600
 Samsung GT-S3710
 Samsung GT-S3778
 Samsung GT-S3778V
+Samsung GT-S3830U
 Samsung GT-S3970
 Samsung GT-S5050
 Samsung Diva folder (GT-S5150)
@@ -6181,6 +6198,8 @@ Samsung 804SS
 Samsung 805SC
 Samsung 820SC
 Samsung 821SC
+Samsung 823SC
+Samsung 824SC
 Samsung 830SC
 Samsung 840SC
 Samsung 920SC
