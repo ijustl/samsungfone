@@ -5637,11 +5637,12 @@ Samsung SPH-M8200
 Samsung SPH-N195
 Samsung SPH-N200
 Samsung SPH-N240
-Samsung Matrix phone (SPH-N270)
+Samsung Matrix Phone (SPH-N270)
 Samsung SPH-N290
 Samsung SPH-N300
 Samsung SPH-N400
 Samsung SPH-N2000
+Samsung SPH-P9200
 Samsung SPH-S100
 Samsung SPH-S270
 Samsung SPH-S1000
