@@ -6087,6 +6087,7 @@ Samsung GT-S5820
 Samsung Galaxy Music (GT-S6010)
 Samsung Galaxy Music (GT-S6010L)
 Samsung Galaxy Music Duos (GT-S6012)
+Samsung Galaxy Music Duos (GT-S6012B)
 Samsung GT-S6700
 Samsung GT-S6888
 Samsung Diva (GT-S7070)
