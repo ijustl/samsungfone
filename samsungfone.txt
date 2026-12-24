@@ -3135,6 +3135,7 @@ Samsung Champ 2 (GT-C3330)
 Samsung Champ 2 Duos (GT-C3332)
 Samsung Champ Deluxe (GT-C3310)
 Samsung Champ Deluxe Duos (GT-C3312)
+Samsung Champ Deluxe Duos (GT-C3312K)
 Samsung Champ Neo (GT-C3260)
 Samsung Champ Neo Duos (GT-C3262)
 
