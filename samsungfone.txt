@@ -5713,7 +5713,6 @@ Samsung SPH-V9550
 Samsung SPH-V9600
 Samsung SPH-V9850
 Samsung SPH-V9900
-Samsung SPH-W569
 Samsung SPH-W1000
 Samsung SPH-W1100
 Samsung SPH-W1200
