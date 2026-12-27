@@ -5063,6 +5063,7 @@ Samsung SCH-A990
 Samsung Anycall Dual Folder (SCH-A2000)
 Samsung SCH-A7300
 Samsung SCH-A8000
+Samsung SCH-A8100
 Samsung SCH-B100
 Samsung SCH-B130
 Samsung SCH-B179
