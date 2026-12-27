@@ -5879,6 +5879,9 @@ Samsung Xcover 2 (GT-C3350)
 Samsung GT-C3520
 Samsung GT-C3530
 Samsung GT-C3560
+Samsung GT-C3590
+Samsung GT-C3592
+Samsung GT-C3595
 Samsung GT-C3610
 Samsung GT-C3750
 Samsung GT-C3752
