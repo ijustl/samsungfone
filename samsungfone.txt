@@ -6118,6 +6118,7 @@ Samsung Galaxy Active Neo (SC-01H)
 Samsung Galaxy J (SC-02F)
 Samsung Galaxy Nexus (SC-04D)
 Samsung SC-1000
+Samsung SC-2000
 
 73.8. Samsung phones whose model numbers use the SH- prefix
 Samsung SH-100
