@@ -4417,7 +4417,7 @@ Samsung SGH-i321
 Samsung SGH-i321N
 Samsung SGH-i326
 Samsung SGH-i326N
-Samsung SGH-I330
+Samsung SGH-i330
 Samsung SGH-i400
 Samsung SGH-i408
 Samsung SGH-i450
@@ -4426,7 +4426,7 @@ Samsung SGH-i450V
 Samsung SGH-i455
 Samsung SGH-i455L
 Samsung SGH-i458
-Samsung SGH-I458B
+Samsung SGH-i458B
 Samsung SGH-i500
 Samsung SGH-i505
 Samsung SGH-i520
@@ -4439,10 +4439,10 @@ Samsung SGH-i560
 Samsung SGH-i560V
 Samsung SGH-I568
 Samsung Galaxy Exhilarate (SGH-I577)
-Samsung SGH-I590
+Samsung SGH-i590
 Samsung SGH-i600
 Samsung SGH-i600V
-Samsung SGH-I601
+Samsung SGH-i601
 Samsung SGH-i608
 Samsung SGH-I610
 Samsung SGH-i620
@@ -4452,7 +4452,7 @@ Samsung SGH-i640
 Samsung SGH-i640V
 Samsung SGH-i688
 Samsung SGH-i700
-Samsung SGH-I707
+Samsung SGH-i707
 Samsung SGH-i710
 Samsung SGH-i718
 Samsung SGH-i720
@@ -4462,13 +4462,13 @@ Samsung SGH-i740C
 Samsung SGH-i750
 Samsung SGH-i760
 Samsung SGH-i780
-Samsung SGH-I788
+Samsung SGH-i788
 Samsung SGH-i800
 Samsung Galaxy Appeal (SGH-I827)
 Samsung SGH-i839
 Samsung DoubleTime (SGH-I857)
 Samsung SGH-i858
-Samsung SGH-i900I
+Samsung SGH-i900i
 Samsung Epix (SGH-i907)
 Samsung SGH-J150
 Samsung SGH-J150B
