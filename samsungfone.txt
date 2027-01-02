@@ -5157,7 +5157,7 @@ Samsung Exec (SCH-I225)
 Samsung SCH-i329
 Samsung SCH-i509
 Samsung Galaxy Nexus (SCH-I515)
-Samsung SCH-I520
+Samsung SCH-i520
 Samsung SCH-i539
 Samsung SCH-i600
 Samsung SCH-i645
@@ -5168,7 +5168,7 @@ Samsung SCH-i760
 Samsung Saga (SCH-i770)
 Samsung Galaxy Style Duos (SCH-I829)
 Samsung IP-830W (SCH-i830)
-Samsung SCH-I839
+Samsung SCH-i839
 Samsung SCH-L210
 Samsung SCH-L310
 Samsung SCH-M100
